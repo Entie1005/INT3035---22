@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>K-Graph Chatbot</title>
+<script src="https://unpkg.com/vis-network@9.1.9/standalone/umd/vis-network.min.js"></script>
+<style>
+:root{
+  --bg:#0f1115;--panel:#171a21;--panel2:#1e222b;--line:#2a2f3a;--text:#e7e9ee;--muted:#9aa1ad;
+  --accent:#ff5c8a;--accent2:#7c8cff;--ok:#3ecf8e;--warn:#f5a524;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:14px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;height:100vh;display:flex;flex-direction:column}
+header{display:flex;align-items:center;gap:18px;padding:12px 20px;border-bottom:1px solid var(--line);background:var(--panel)}
+header h1{font-size:17px;margin:0;font-weight:650;letter-spacing:.2px}
+header h1 span{color:var(--accent)}
+.stats{display:flex;gap:10px;margin-left:auto;flex-wrap:wrap}
+.stat{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:4px 10px;font-size:12px;color:var(--muted)}
+.stat b{color:var(--text);font-variant-numeric:tabular-nums}
+main{flex:1;display:grid;grid-template-columns:minmax(360px,42%) 1fr;min-height:0}
+#chat{display:flex;flex-direction:column;border-right:1px solid var(--line);min-height:0}
+#log{flex:1;overflow:auto;padding:18px}
+.msg{margin-bottom:14px;max-width:96%}
+.user{margin-left:auto;background:var(--accent2);color:#fff;padding:9px 13px;border-radius:14px 14px 4px 14px;width:fit-content}
+.bot{background:var(--panel2);border:1px solid var(--line);padding:12px 14px;border-radius:14px 14px 14px 4px}
+.bot .meta{font-size:11.5px;color:var(--muted);margin-top:8px;display:flex;gap:10px;flex-wrap:wrap}
+.bot a.cite{color:var(--accent);text-decoration:none;font-weight:600;cursor:pointer}
+.chip{display:inline-block;font-size:11.5px;padding:2px 8px;border-radius:99px;background:#262b36;margin:2px 4px 2px 0;color:var(--text)}
+.sugg{padding:0 18px 10px;display:flex;flex-wrap:wrap;gap:6px}
+.sugg button{background:transparent;border:1px solid var(--line);color:var(--muted);border-radius:99px;padding:5px 11px;font-size:12px;cursor:pointer}
+.sugg button:hover{border-color:var(--accent);color:var(--text)}
+form{display:flex;gap:8px;padding:12px 18px;border-top:1px solid var(--line);background:var(--panel)}
+input{flex:1;background:var(--panel2);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:11px 13px;font-size:14px;outline:none}
+input:focus{border-color:var(--accent2)}
+form button{background:var(--accent);border:0;color:#fff;border-radius:10px;padding:0 18px;font-weight:600;cursor:pointer}
+form button:disabled{opacity:.5}
+#side{display:flex;flex-direction:column;min-height:0}
+.tabs{display:flex;gap:4px;padding:10px 14px 0;border-bottom:1px solid var(--line)}
+.tab{padding:8px 14px;cursor:pointer;color:var(--muted);border-bottom:2px solid transparent}
+.tab.on{color:var(--text);border-color:var(--accent)}
+.pane{flex:1;min-height:0;display:none;overflow:auto}
+.pane.on{display:block}
+#graph{width:100%;height:100%}
+#pane-graph{position:relative;overflow:hidden}
+.legend{position:absolute;left:12px;bottom:12px;background:rgba(23,26,33,.9);border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:11.5px;display:flex;flex-wrap:wrap;gap:8px;max-width:70%}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;vertical-align:-1px}
+.pad{padding:16px 18px}
+.step{border-left:2px solid var(--accent2);padding:2px 0 10px 12px;margin-left:4px}
+.step b{display:block}
+.step span{color:var(--muted)}
+pre{background:#0b0d11;border:1px solid var(--line);border-radius:8px;padding:12px;overflow:auto;font-size:12.5px;white-space:pre-wrap}
+table{border-collapse:collapse;width:100%;font-size:12.5px}
+th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600}
+.ev{border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:10px;background:var(--panel)}
+.ev.hl{border-color:var(--accent)}
+.ev .h{font-size:12px;color:var(--muted);margin-bottom:4px}
+.ev .h b{color:var(--text)}
+.ev a{color:var(--accent2);font-size:12px;word-break:break-all}
+.card{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px;margin-bottom:14px}
+.card div{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.card small{color:var(--muted);display:block}
+.path{font-size:13px;margin:6px 0;padding:8px 10px;background:var(--panel2);border-radius:8px}
+.path em{color:var(--accent);font-style:normal;font-size:11.5px}
+.empty{color:var(--muted);padding:40px;text-align:center}
+.typing{color:var(--muted);font-style:italic}
+@media (max-width:860px){main{grid-template-columns:1fr;grid-template-rows:55% 45%}#chat{border-right:0;border-bottom:1px solid var(--line)}}
+</style>
+</head>
+<body>
+<header>
+  <h1>K-Graph <span>Chatbot</span> · Hỏi đáp mạng lưới nghệ sĩ – công ty – nhãn hàng</h1>
+  <div class="stats" id="stats"></div>
+</header>
+<main>
+  <section id="chat">
+    <div id="log"><div class="msg bot">Xin chào! Hãy hỏi về nghệ sĩ K-pop/US-UK, công ty giải trí hoặc nhãn hàng. Mỗi câu trả lời được suy luận trên đồ thị tri thức Neo4j (xây dựng từ 33.118 bài báo) và kèm dẫn chứng báo chí.</div></div>
+    <div class="sugg" id="sugg"></div>
+    <form id="f"><input id="q" placeholder="Ví dụ: Nhãn hàng nào có đại sứ cùng công ty với Jennie?" autocomplete="off"><button id="send">Hỏi</button></form>
+  </section>
+  <section id="side">
+    <div class="tabs">
+      <div class="tab on" data-p="graph">Đồ thị con</div>
+      <div class="tab" data-p="reason">Suy luận</div>
+      <div class="tab" data-p="ev">Dẫn chứng</div>
+    </div>
+    <div class="pane on" id="pane-graph"><div id="graph"><div class="empty">Đồ thị con của câu trả lời sẽ hiện ở đây.</div></div><div class="legend" id="legend"></div></div>
+    <div class="pane pad" id="pane-reason"><div class="empty">Chưa có câu hỏi.</div></div>
+    <div class="pane pad" id="pane-ev"><div class="empty">Chưa có câu hỏi.</div></div>
+  </section>
+</main>
+<script>
+const COLORS={Artist:"#ff5c8a",Group:"#7c8cff",Company:"#f5a524",Brand:"#3ecf8e",Award:"#e879f9",Event:"#22d3ee",Song:"#6b7280",Album:"#9ca3af"};
+const SUGG=["Nhãn hàng nào có đại sứ cùng công ty với Jennie?","Những ai từng rời HYBE và sau đó ký với công ty nào?",
+ "BLACKPINK và Dior liên hệ với nhau như thế nào?","Các công ty con của HYBE quản lý những nhóm nào?",
+ "Ai có PageRank cao nhất trong cộng đồng của BTS?","NewJeans có quan hệ gì với ADOR?"];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let net=null;
+
+fetch("/api/overview").then(r=>r.json()).then(o=>{
+  $("#stats").innerHTML=[["Nút",o.nodes],["Cạnh",o.edges],["Loại quan hệ",o.rel_types],["Cộng đồng Louvain",o.communities],["SLM",o.model]]
+    .map(([k,v])=>`<div class="stat">${k}: <b>${typeof v==="number"?v.toLocaleString("vi-VN"):esc(v)}</b></div>`).join("");
+});
+$("#legend").innerHTML=Object.entries(COLORS).map(([k,c])=>`<span><i style="background:${c}"></i>${k}</span>`).join("");
+$("#sugg").innerHTML=SUGG.map(s=>`<button type="button">${esc(s)}</button>`).join("");
+$("#sugg").onclick=e=>{if(e.target.tagName==="BUTTON"){$("#q").value=e.target.textContent;ask();}};
+document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>show(t.dataset.p));
+function show(p){
+  document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("on",x.dataset.p===p));
+  document.querySelectorAll(".pane").forEach(x=>x.classList.toggle("on",x.id==="pane-"+p));
+  if(p==="graph"&&net)net.fit();
+}
+$("#f").onsubmit=e=>{e.preventDefault();ask();};
+
+function add(html,cls){const d=document.createElement("div");d.className="msg "+cls;d.innerHTML=html;$("#log").appendChild(d);$("#log").scrollTop=1e9;return d;}
+
+async function ask(){
+  const q=$("#q").value.trim(); if(!q)return;
+  $("#q").value=""; $("#send").disabled=true;
+  add(esc(q),"user");
+  const w=add('<span class="typing">Đang nhận dạng thực thể, sinh Cypher và suy luận trên đồ thị…</span>',"bot");
+  try{
+    const r=await fetch("/api/ask",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({question:q})});
+    const d=await r.json(); if(d.error)throw new Error(d.error);
+    render(w,d);
+  }catch(err){w.innerHTML="Lỗi: "+esc(err.message);}
+  $("#send").disabled=false; $("#q").focus();
+}
+
+function fmtAnswer(t){
+  return esc(t).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/\[(\d+)\]/g,'<a class="cite" data-n="$1">[$1]</a>').replace(/\n/g,"<br>");
+}
+
+function render(w,d){
+  const ents=d.entities.map(e=>`<span class="chip" style="border-left:3px solid ${COLORS[e.type]}">${esc(e.name)} · ${e.type}</span>`).join("");
+  w.innerHTML=`<div>${fmtAnswer(d.answer)}</div><div class="meta"><span>${ents}</span><span>${d.graph.nodes.length} nút · ${d.graph.edges.length} cạnh · ${d.evidence.length} dẫn chứng · ${d.seconds}s</span></div>`;
+  w.querySelectorAll("a.cite").forEach(a=>a.onclick=()=>{show("ev");const el=document.getElementById("ev"+a.dataset.n);if(el){el.scrollIntoView({block:"center"});el.classList.add("hl");setTimeout(()=>el.classList.remove("hl"),1600);}});
+  drawGraph(d.graph); drawReason(d); drawEvidence(d);
+  $("#log").scrollTop=1e9;
+}
+
+function drawGraph(g){
+  const nodes=g.nodes.map(n=>({id:n.id,label:n.label,title:`${n.label} (${n.type})${n.rank?" · hạng PageRank "+n.rank:""}`,
+    color:{background:COLORS[n.type]||"#888",border:n.focus?"#fff":n.result?"#ffd166":"#0f1115"},borderWidth:n.focus?4:n.result?3:1,
+    size:n.focus?30:n.rank?Math.max(10,28-Math.log2(n.rank)*2.2):10,font:{color:"#e7e9ee",size:n.focus?16:12,strokeWidth:3,strokeColor:"#0f1115"}}));
+  const edges=g.edges.map((e,i)=>({id:i,from:e.from,to:e.to,label:e.label,arrows:e.label==="COLLABORATED_WITH"?"":"to",
+    width:e.path?3.5:Math.min(1+Math.log2(e.support||1),4),color:{color:e.path?"#ff5c8a":"#4b5263"},
+    font:{color:"#9aa1ad",size:9,strokeWidth:0,align:"middle"},title:`${e.label} · support ${e.support}`}));
+  const el=$("#graph"); el.innerHTML="";
+  net=new vis.Network(el,{nodes:new vis.DataSet(nodes),edges:new vis.DataSet(edges)},{
+    physics:{solver:"forceAtlas2Based",forceAtlas2Based:{gravitationalConstant:-60,springLength:110},stabilization:{iterations:200}},
+    interaction:{hover:true,tooltipDelay:120},nodes:{shape:"dot"},edges:{smooth:{type:"continuous"}}});
+}
+
+function drawReason(d){
+  let h=d.steps.map((s,i)=>`<div class="step"><b>${i+1}. ${esc(s.title)}</b><span>${esc(s.detail)}</span></div>`).join("");
+  const pf=Object.entries(d.profiles);
+  if(pf.length){
+    h+=`<h3>Chỉ số mạng của thực thể</h3><div class="card">`+pf.map(([id,p])=>{
+      const e=d.entities.find(x=>x.id===id);
+      return `<div><b>${esc(e.name)}</b><small>${e.type}</small><small>PageRank ${p.pagerank} · hạng ${p.rank??"-"}</small><small>Bậc ${p.degree}</small><small>Cộng đồng #${p.community} (${p.community_size} nút)</small></div>`;}).join("")+`</div>`;
+  }
+  if(d.paths.length){
+    h+=`<h3>Đường đi ngắn nhất (multi-hop)</h3>`+d.paths.map(p=>`<div class="path">`+p.nodes.map((n,i)=>esc(n)+(i<p.rels.length?` <em>—${p.rels[i]}—</em> `:"")).join("")+`</div>`).join("");
+  }
+  h+=`<h3>Truy vấn Cypher do SLM sinh</h3><pre>${esc(d.cypher||"(không có)")}</pre>`;
+  if(d.cypher_error)h+=`<p style="color:var(--warn)">${esc(d.cypher_error)}</p>`;
+  if(d.rows.length){
+    const cols=Object.keys(d.rows[0]);
+    h+=`<table><tr>${cols.map(c=>`<th>${esc(c)}</th>`).join("")}</tr>`+d.rows.map(r=>`<tr>${cols.map(c=>`<td>${esc(Array.isArray(r[c])?r[c].join(" → "):typeof r[c]==="string"&&r[c].length>160?r[c].slice(0,160)+"…":r[c])}</td>`).join("")}</tr>`).join("")+`</table>`;
+  }
+  $("#pane-reason").innerHTML=h;
+}
+
+function drawEvidence(d){
+  $("#pane-ev").innerHTML=d.evidence.length?d.evidence.map(e=>`<div class="ev" id="ev${e.n}"><div class="h">[${e.n}] <b>${esc(e.s)}</b> —${e.rel}→ <b>${esc(e.t)}</b> · ${e.support} bài báo · ${esc(e.date||"")}</div>
+    <div>“${esc(e.sentence)}”</div>${e.url?`<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.url)}</a>`:""}</div>`).join(""):'<div class="empty">Không có dẫn chứng.</div>';
+}
+</script>
+</body>
+</html>

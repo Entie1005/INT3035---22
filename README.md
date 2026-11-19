@@ -72,6 +72,23 @@ cd src
 cd .. && sh report/make_report.sh
 ```
 
+## Ứng dụng cuối kỳ: chatbot hỏi đáp GraphRAG
+
+Chatbot trả lời câu hỏi về mạng lưới nghệ sĩ – công ty – nhãn hàng bằng suy luận multi-hop trên đồ thị Neo4j, dùng mô hình ngôn ngữ nhỏ **Qwen2.5-7B** (≤ 9 tỷ tham số, chạy cục bộ qua Ollama).
+
+1. **Nhận dạng thực thể** trong câu hỏi (Aho–Corasick trên bí danh các nút của đồ thị).
+2. **Text-to-Cypher:** SLM sinh truy vấn Cypher chỉ đọc (few-shot + lược đồ), chạy trên Neo4j để suy luận nhiều bước.
+3. **GraphRAG:** truy xuất đồ thị con quanh thực thể, đường đi ngắn nhất giữa các cặp thực thể, chỉ số PageRank/bậc/cộng đồng.
+4. **Sinh câu trả lời** chỉ từ dữ kiện đồ thị, kèm số dẫn chứng [n] trỏ tới câu báo gốc.
+
+Giao diện hiển thị câu trả lời, đồ thị con (vis-network), chuỗi suy luận/Cypher và bảng dẫn chứng.
+
+```bash
+brew install ollama && ollama serve &   # cửa sổ khác
+ollama pull qwen2.5:7b
+cd app && ../.venv/bin/python server.py  # mở http://localhost:8501
+```
+
 ## Ví dụ truy vấn Cypher
 
 ```cypher
