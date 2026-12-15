@@ -12,6 +12,7 @@ Quy tắc hợp nhất:
 """
 import csv
 import json
+import re
 from collections import Counter, defaultdict
 
 from common import DATA, OUT_DIR, read_jsonl, write_jsonl
@@ -25,6 +26,117 @@ KEEP_SUPPORT = 5
 LLM_RELS_ALLOWED = {"MEMBER_OF", "DEBUTED_UNDER", "SIGNED_WITH", "RENEWED_CONTRACT", "LEFT_COMPANY", "LEFT_GROUP",
                     "COLLABORATED_WITH", "BRAND_AMBASSADOR", "WON_AWARD", "NOMINATED_FOR", "PERFORMED_AT",
                     "SUBSIDIARY_OF", "ACQUIRED_STAKE", "PRODUCED_FOR", "LEGAL_ACTION"}
+
+
+WORK_TYPES = {"Song", "Album"}
+
+
+def _norm_title(t):
+    import unicodedata
+    t = unicodedata.normalize("NFKD", t.lower())
+    t = "".join(c for c in t if not unicodedata.combining(c))
+    return "".join(c for c in t if c.isalnum())
+
+
+def clean_works(out, evid, nodes, log):
+    """Làm sạch lớp bài hát/album:
+    (a) gộp các nút tác phẩm trùng tên (khác hoa/thường, dấu chấm, khoảng trắng: APT / Apt. / APT.) cùng loại và cùng
+        "gia đình" nghệ sĩ (nhóm + thành viên); cạnh trùng sau khi gộp được cộng support;
+    (b) quy đúng chủ thể RELEASED giữa nhóm và thành viên: nếu cả nhóm G và thành viên m cùng "phát hành" tác phẩm X thì
+        X là bài solo của m khi support(m) >= support(G) hoặc mọi câu dẫn chứng của cạnh G có nhắc tên m
+        (mẫu "Jennie (BLACKPINK) phát hành SOLO"); ngược lại X là bài của nhóm và cạnh thành viên bị loại."""
+    members = defaultdict(set)  # nhóm -> thành viên
+    group_of = defaultdict(set)
+    for (s, r, d) in out:
+        if r == "MEMBER_OF":
+            members[d].add(s)
+            group_of[s].add(d)
+
+    def family(a):
+        return frozenset(group_of[a]) or frozenset([a])
+
+    # (a) gộp nút trùng
+    buckets = defaultdict(set)
+    for (s, r, d) in out:
+        if r == "RELEASED" and nodes.get(d, {}).get("type") in WORK_TYPES:
+            for fam in family(s):
+                buckets[(fam, nodes[d]["type"], _norm_title(nodes[d]["name"]))].add(d)
+    parent = {}
+
+    def find(x):
+        while parent.get(x, x) != x:
+            x = parent[x]
+        return x
+    for ids in buckets.values():
+        ids = sorted(ids)
+        for x in ids[1:]:
+            a, b = find(ids[0]), find(x)
+            if a != b:
+                parent[b] = a
+    groups = defaultdict(list)
+    for x in list(parent):
+        groups[find(x)].append(x)
+    sup_in = Counter()
+    for (s, r, d), e in out.items():
+        sup_in[d] += int(e["support"] or 0)
+    canon = {}
+    for root, xs in groups.items():
+        allx = set(xs) | {root}
+        best = max(allx, key=lambda i: (sup_in[i], nodes[i]["name"].isupper(), i))
+        for x in allx:
+            canon[x] = best
+        log["works_merged"] += len(allx) - 1
+    if canon:
+        new_out, new_ev = {}, {}
+        for (s, r, d), e in out.items():
+            key = (canon.get(s, s), r, canon.get(d, d))
+            if key[0] == key[2]:
+                continue
+            if key in new_out:
+                ne = new_out[key]
+                ne["support"] = str(int(ne["support"] or 0) + int(e["support"] or 0))
+                ne["first_date"] = min(x for x in (ne["first_date"], e["first_date"]) if x) if (ne["first_date"] or e["first_date"]) else ""
+                ne["last_date"] = max(ne["last_date"] or "", e["last_date"] or "")
+                new_ev[key]["evidence"] = (new_ev[key]["evidence"] + evid.get((s, r, d), {}).get("evidence", []))[:3]
+                new_ev[key]["support"] = int(ne["support"])
+            else:
+                new_out[key] = dict(e, src=key[0], dst=key[2])
+                ev = dict(evid.get((s, r, d)) or {"support": int(e["support"] or 0), "evidence": []})
+                new_ev[key] = dict(ev, src=key[0], rel=r, dst=key[2])
+        out.clear(); out.update(new_out)
+        evid.update(new_ev)
+
+    # (b) nhóm hay thành viên phát hành
+    releasers = defaultdict(dict)
+    for (s, r, d), e in out.items():
+        if r == "RELEASED":
+            releasers[d][s] = int(e["support"] or 0)
+    aliases = defaultdict(set)
+    for nid in {m for ms in members.values() for m in ms}:
+        aliases[nid].add(nodes[nid]["name"].lower())
+    for g in read_jsonl(DATA / "gazetteer/entities.jsonl"):
+        if g["id"] in aliases:
+            aliases[g["id"]] |= {a.lower() for a in g["aliases"] if len(a) >= 3}
+
+    def mentions(sent, m):
+        low = sent.lower()
+        return any(a in low for a in aliases[m])
+    for w, rs in releasers.items():
+        for g in [x for x in rs if x in members]:
+            ms = [m for m in rs if m in members[g]]
+            if not ms:
+                continue
+            top = max(ms, key=lambda m: rs[m])
+            ev_g = [x["sentence"] for x in evid.get((g, "RELEASED", w), {}).get("evidence", [])]
+            memberish = lambda sn: any(mentions(sn, m) for m in ms) or re.search(r"\bsolo\b|thành viên|\bmember", sn, re.I)  # noqa: E731
+            solo = rs[top] >= rs[g] or (ev_g and all(memberish(sn) for sn in ev_g))
+            if solo:
+                out.pop((g, "RELEASED", w), None)
+                log["released_group_to_member"] += 1
+            else:
+                for m in ms:
+                    out.pop((m, "RELEASED", w), None)
+                    log["released_member_dropped"] += 1
 
 
 def main():
@@ -115,6 +227,7 @@ def main():
     log["new_nodes"] = len(new_nodes)
     log["new_nodes_not_in_gazetteer"] = sum(1 for n in new_nodes if n.startswith("NEW:"))
 
+    clean_works(out, evid, nodes, log)
     used = {k[0] for k in out} | {k[2] for k in out}
     mentions = Counter()
     for k in out:

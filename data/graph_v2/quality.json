@@ -1,6 +1,6 @@
 {
   "precision_before": 0.8189971216482352,
-  "precision_after": 0.906168938528307,
+  "precision_after": 0.9047197272773226,
   "by_rel": {
     "ACQUIRED_STAKE": {
       "before": 0.5,
@@ -70,9 +70,9 @@
     },
     "RELEASED": {
       "before": 0.8857142857142857,
-      "after": 0.9277791116446578,
+      "after": 0.9304389599471565,
       "edges_before": 2979,
-      "edges": 2975
+      "edges": 2379
     },
     "RENEWED_CONTRACT": {
       "before": 0.7428571428571429,

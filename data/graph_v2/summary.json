@@ -1,10 +1,10 @@
 {
-  "nodes": 4356,
-  "edges": 5117,
+  "nodes": 3772,
+  "edges": 4521,
   "node_types": {
-    "Song": 1792,
-    "Album": 1154,
+    "Song": 1498,
     "Artist": 932,
+    "Album": 864,
     "Group": 286,
     "Company": 75,
     "Brand": 51,
@@ -12,7 +12,7 @@
     "Award": 26
   },
   "edge_types": {
-    "RELEASED": 2975,
+    "RELEASED": 2379,
     "MEMBER_OF": 708,
     "WON_AWARD": 368,
     "PERFORMED_AT": 348,
@@ -30,16 +30,16 @@
     "LEGAL_ACTION": 6
   },
   "origin": {
-    "rule": 5028,
+    "rule": 4432,
     "rule+llm": 37,
     "llm": 52
   },
   "verified": {
-    "rule_policy": 1052,
+    "rule_policy": 896,
     "wikidata": 659,
     "yes": 1102,
-    "unverified": 1880,
-    "human": 355,
+    "unverified": 1448,
+    "human": 347,
     "no_kept": 17,
     "llm": 52
   },
@@ -64,6 +64,9 @@
     "llm_new_LEGAL_ACTION": 6,
     "llm_new_ACQUIRED_STAKE": 2,
     "new_nodes": 27,
-    "new_nodes_not_in_gazetteer": 23
+    "new_nodes_not_in_gazetteer": 23,
+    "works_merged": 584,
+    "released_group_to_member": 93,
+    "released_member_dropped": 98
   }
 }

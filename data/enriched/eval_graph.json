@@ -22,13 +22,13 @@
   },
   "final": {
     "structure": {
-      "nodes": 4356,
-      "edges": 5117,
+      "nodes": 3772,
+      "edges": 4521,
       "type_violations": 0,
       "self_loops": 0,
       "subsidiary_2cycles": 2,
       "isolated_nodes": 0,
-      "support_ge2_ratio": 0.42993941762751614,
+      "support_ge2_ratio": 0.47179827471798275,
       "evidence_coverage": 1.0,
       "contradictions": 0
     },
@@ -43,7 +43,7 @@
   },
   "estimated_precision": {
     "before": 0.8189971216482352,
-    "after": 0.906168938528307,
+    "after": 0.9047197272773226,
     "by_rel": {
       "ACQUIRED_STAKE": {
         "before": 0.5,
@@ -113,9 +113,9 @@
       },
       "RELEASED": {
         "before": 0.8857142857142857,
-        "after": 0.9277791116446578,
+        "after": 0.9304389599471565,
         "edges_before": 2979,
-        "edges": 2975
+        "edges": 2379
       },
       "RENEWED_CONTRACT": {
         "before": 0.7428571428571429,
