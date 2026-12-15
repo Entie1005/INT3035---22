@@ -1,0 +1,14 @@
+\begin{table}[t]\centering\small
+\caption{Kết quả hỏi đáp đa bước: recall đáp án / Hit@0,5 theo nhóm câu hỏi (cùng SLM Qwen2.5-7B, CPU 4 nhân).}
+\label{tab:qa}
+\begin{tabular}{lrcccc}\toprule
+Nhóm câu hỏi & N & Chỉ LLM & RAG văn bản & Text2Cypher & \textbf{GraphRAG}\\\midrule
+1 bước & 8 & 18\% / 12\% & 44\% / 38\% & 75\% / 88\% & 95\% / 100\% \\
+2 bước & 7 & 10\% / 0\% & 10\% / 0\% & 32\% / 29\% & 81\% / 86\% \\
+3 bước & 2 & 0\% / 0\% & 5\% / 0\% & 5\% / 0\% & 65\% / 50\% \\
+Đường đi & 3 & 6\% / 0\% & 6\% / 0\% & 44\% / 33\% & 78\% / 67\% \\
+Phân tích mạng & 6 & 3\% / 0\% & 3\% / 0\% & 13\% / 0\% & 83\% / 83\% \\
+Giao điều kiện & 4 & 13\% / 0\% & 12\% / 0\% & 58\% / 75\% & 62\% / 75\% \\
+\textbf{Tất cả} & 30 & 10\% / 3\% & 17\% / 10\% & 43\% / 43\% & 81\% / 83\% \\
+\midrule Thời gian TB & & 14,6 s & 26,1 s & 53,0 s & 64,7 s\\
+\bottomrule\end{tabular}\end{table}

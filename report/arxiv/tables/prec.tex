@@ -1,0 +1,27 @@
+\begin{table}[t]\centering\small
+\caption{Bộ kiểm chứng quan hệ bằng SLM trên cạnh gán nhãn tay: precision của cạnh trước/sau kiểm chứng, recall của cạnh đúng
+được giữ lại và số cạnh mỗi loại trong đồ thị v1/v2. Dòng cuối: tập test tách riêng, kèm khoảng tin cậy Wilson 95\%.}
+\label{tab:prec}
+\begin{tabular}{lrcccrr}\toprule
+Quan hệ & Mẫu & P trước & P sau & Recall & Cạnh v1 & Cạnh v2\\\midrule
+\texttt{BRAND\_AMBASSADOR} & 35 & 66\% & 73\% & 70\% & 147 & 120 \\
+\texttt{COLLABORATED\_WITH} & 35 & 40\% & 55\% & 79\% & 262 & 146 \\
+\texttt{DEBUTED\_UNDER} & 35 & 51\% & 67\% & 78\% & 145 & 96 \\
+\texttt{LEFT\_COMPANY} & 35 & 77\% & 87\% & 96\% & 114 & 105 \\
+\texttt{LEGAL\_ACTION} & 35 & 51\% & 77\% & 94\% & 0 & 6 \\
+\texttt{MEMBER\_OF} & 35 & 86\% & 94\% & 100\% & 787 & 708 \\
+\texttt{NOMINATED\_FOR} & 35 & 86\% & 88\% & 77\% & 74 & 60 \\
+\texttt{PERFORMED\_AT} & 35 & 80\% & 87\% & 71\% & 478 & 348 \\
+\texttt{RELEASED} & 35 & 89\% & 100\% & 81\% & 2.979 & 2.975 \\
+\texttt{RENEWED\_CONTRACT} & 35 & 74\% & 89\% & 96\% & 39 & 31 \\
+\texttt{SIGNED\_WITH} & 35 & 74\% & 93\% & 96\% & 102 & 82 \\
+\texttt{WON\_AWARD} & 35 & 77\% & 100\% & 89\% & 445 & 368 \\
+\texttt{LEFT\_GROUP} & 31 & 77\% & 92\% & 100\% & 31 & 25 \\
+\texttt{SUBSIDIARY\_OF} & 27 & 74\% & 100\% & 70\% & 27 & 23 \\
+\texttt{ACQUIRED\_STAKE} & 16 & 50\% & 67\% & 75\% & 16 & 9 \\
+\texttt{PRODUCED\_FOR} & 12 & 92\% & 89\% & 73\% & 12 & 15 \\
+\midrule
+Tất cả (506) & & 71,3\% & 86,0\% & 85,3\% & & \\
+Test (260) & & 70,0\% & 83,9\% & 85,7\% & & \\
+\multicolumn{7}{l}{\footnotesize CI 95\% test: trước [64,2\%, 75,2\%], sau [77,9\%, 88,5\%]}\\
+\bottomrule\end{tabular}\end{table}

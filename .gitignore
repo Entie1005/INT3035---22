@@ -11,3 +11,8 @@ report/*.pdf~
 data/gazetteer/build_log.txt
 report/~$*
 data/processed/relations.jsonl
+report/arxiv/*.aux
+report/arxiv/*.log
+report/arxiv/*.out
+report/arxiv/*.bbl
+report/arxiv/*.blg

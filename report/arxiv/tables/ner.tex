@@ -1,0 +1,10 @@
+\begin{table}[t]\centering\small
+\caption{Đánh giá NER trên 60 câu (192 thực thể thuộc 6 loại lõi, gán nhãn tay).}
+\label{tab:ner}
+\begin{tabular}{lcccccc}\toprule
+ & \multicolumn{3}{c}{Khớp tên} & \multicolumn{3}{c}{Khớp tên + loại}\\\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Mô hình & P & R & F1 & P & R & F1\\\midrule
+Từ điển (Aho--Corasick) & 97,2\% & 90,1\% & 93,5\% & 97,2\% & 90,1\% & 93,5\% \\
+SLM Qwen2.5-7B & 92,2\% & 80,2\% & 85,8\% & 85,6\% & 74,5\% & 79,7\% \\
+Kết hợp từ điển + SLM & 91,3\% & 98,4\% & 94,7\% & 90,8\% & 97,9\% & 94,2\% \\
+\bottomrule\end{tabular}\end{table}

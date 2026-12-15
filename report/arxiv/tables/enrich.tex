@@ -1,0 +1,16 @@
+Bảng~\ref{tab:enrich} tóm tắt tác động của làm giàu. Trong đồ thị v2, 1.102 cạnh được SLM xác nhận, 659 cạnh \texttt{MEMBER\_OF} khớp Wikidata, 355 cạnh có nhãn tay và 1.052 cạnh \texttt{RELEASED} có $\ge 2$ bài báo được giữ theo chính sách; 465 cạnh bị SLM loại, 128 cạnh bị loại theo nhãn tay; 1.880 cạnh \texttt{RELEASED} chỉ có một bài báo chưa được kiểm chứng (do giới hạn CPU).
+SLM trích xuất thêm 52 cạnh mới (trong đó 6 cạnh \texttt{LEGAL\_ACTION})
+và 27 nút mới, gồm 23 thực thể không có trong từ điển
+(nghệ sĩ mới, nhóm dự án, công ty nhỏ) -- điều mà NER từ điển không thể làm; 37 cạnh luật được SLM
+xác nhận độc lập.
+\begin{table}[h]\centering\small
+\caption{Đồ thị trước (v1, giữa kỳ) và sau làm giàu (v2, cuối kỳ).}\label{tab:enrich}
+\begin{tabular}{lrr}\toprule
+Chỉ số & v1 & v2\\\midrule
+Số nút & 4.429 & 4.356\\
+Số cạnh & 5.658 & 5.117\\
+Số loại quan hệ & 15 & 16\\
+Cạnh đã kiểm chứng (người, SLM hoặc Wikidata) & 0 & 2.116\\
+Cạnh do SLM trích xuất & 0 & 52\\
+Độ chính xác ước lượng (theo tỷ trọng cạnh) & 81,9\% & 90,6\%\\
+\bottomrule\end{tabular}\end{table}

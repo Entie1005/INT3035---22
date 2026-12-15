@@ -1,0 +1,1962 @@
+[
+ {
+  "i": 0,
+  "sentence": "Ten Asia đưa tin có một báo cáo liên quan đến Hanni (NewJeans) được gửi lên Bộ Tư pháp, Cục Quản lý nhập cư và Chính sách ngoại kiều với tiêu đề \"Yêu cầu trục xuất Phạm Ngọc Hân - Người cư trú bất hợp pháp\".",
+  "gazetteer": [
+   [
+    "Hanni",
+    "Artist"
+   ],
+   [
+    "NewJeans",
+    "Group"
+   ],
+   [
+    "Phạm Ngọc Hân",
+    "Artist"
+   ]
+  ],
+  "gold": [
+   [
+    "Hanni",
+    "Artist"
+   ],
+   [
+    "NewJeans",
+    "Group"
+   ],
+   [
+    "Phạm Ngọc Hân",
+    "Artist"
+   ]
+  ]
+ },
+ {
+  "i": 1,
+  "sentence": "Thảm đỏ lễ trao giải MAMA 2024 quy tụ dàn sao nổi tiếng: Park Bo Gum, Park Jin Young và các nhóm nhạc RIIZE, KATSEYE, TWS, ILLIT, YOUNG POSSE...",
+  "gazetteer": [
+   [
+    "MAMA 2024",
+    "Award"
+   ],
+   [
+    "Park Bo Gum",
+    "Artist"
+   ],
+   [
+    "Park Jin Young",
+    "Artist"
+   ],
+   [
+    "RIIZE",
+    "Group"
+   ],
+   [
+    "KATSEYE",
+    "Group"
+   ],
+   [
+    "TWS",
+    "Group"
+   ],
+   [
+    "ILLIT",
+    "Group"
+   ],
+   [
+    "YOUNG POSSE",
+    "Group"
+   ]
+  ],
+  "gold": [
+   [
+    "MAMA 2024",
+    "Award"
+   ],
+   [
+    "Park Bo Gum",
+    "Artist"
+   ],
+   [
+    "Park Jin Young",
+    "Artist"
+   ],
+   [
+    "RIIZE",
+    "Group"
+   ],
+   [
+    "KATSEYE",
+    "Group"
+   ],
+   [
+    "TWS",
+    "Group"
+   ],
+   [
+    "ILLIT",
+    "Group"
+   ],
+   [
+    "YOUNG POSSE",
+    "Group"
+   ]
+  ]
+ },
+ {
+  "i": 2,
+  "sentence": "Ở diễn biến khác, Hoshi (SEVENTEEN) - hậu bối cùng họ của G-Dragon dù bận lịch trình tại Ý, cũng không quên cập nhật album mới với tâm thế fanboy.",
+  "gazetteer": [
+   [
+    "Hoshi",
+    "Artist"
+   ],
+   [
+    "SEVENTEEN",
+    "Group"
+   ],
+   [
+    "G-Dragon",
+    "Artist"
+   ]
+  ],
+  "gold": [
+   [
+    "Hoshi",
+    "Artist"
+   ],
+   [
+    "SEVENTEEN",
+    "Group"
+   ],
+   [
+    "G-Dragon",
+    "Artist"
+   ]
+  ]
+ },
+ {
+  "i": 3,
+  "sentence": "Sự trì hoãn của Min Hee Jin trong việc cho N Team ra mắt đã phá vỡ thỏa thuận của Source Music và HYBE.",
+  "gazetteer": [
+   [
+    "Min Hee Jin",
+    "Artist"
+   ],
+   [
+    "Source Music",
+    "Company"
+   ],
+   [
+    "HYBE",
+    "Company"
+   ]
+  ],
+  "gold": [
+   [
+    "Min Hee Jin",
+    "Artist"
+   ],
+   [
+    "Source Music",
+    "Company"
+   ],
+   [
+    "HYBE",
+    "Company"
+   ]
+  ]
+ },
+ {
+  "i": 4,
+  "sentence": "Ngoài những diễn biến chính của cuộc đấu tố, một chi tiết quan trọng nhiều fan Kpop lưu tâm chính là việc Bang Si Hyuk yêu cầu Min Hee Jin tạo ra nhóm nữ có thể \"giẫm đạp aespa \".",
+  "gazetteer": [
+   [
+    "Bang Si Hyuk",
+    "Artist"
+   ],
+   [
+    "Min Hee Jin",
+    "Artist"
+   ],
+   [
+    "aespa",
+    "Group"
+   ]
+  ],
+  "gold": [
+   [
+    "Bang Si Hyuk",
+    "Artist"
+   ],
+   [
+    "Min Hee Jin",
+    "Artist"
+   ],
+   [
+    "aespa",
+    "Group"
+   ]
+  ]
+ },
+ {
+  "i": 5,
+  "sentence": "NCT DREAM 's new album \" DREAMSCAPE \" entered the chart at No. 2, while BTS 's Jin 's first solo album \" Happy \" debuted at No. 3.",
+  "gazetteer": [
+   [
+    "NCT DREAM",
+    "Group"
+   ],
+   [
+    "BTS",
+    "Group"
+   ],
+   [
+    "Jin",
+    "Artist"
+   ]
+  ],
+  "gold": [
+   [
+    "NCT DREAM",
+    "Group"
+   ],
+   [
+    "BTS",
+    "Group"
+   ],
+   [
+    "Jin",
+    "Artist"
+   ]
+  ]
+ },
+ {
+  "i": 6,
+  "sentence": "Watch: BTS's Jungkook And Usher Drop Performance Video Teaser For \"Standing Next To You\" Remix",
+  "gazetteer": [
+   [
+    "BTS",
+    "Group"
+   ]
+  ],
+  "gold": [
+   [
+    "BTS",
+    "Group"
+   ],
+   [
+    "Jungkook",
+    "Artist"
+   ],
+   [
+    "Usher",
+    "Artist"
+   ]
+  ]
+ },
+ {
+  "i": 7,
+  "sentence": "ONE PACT has dropped a self-made video teaser for their B-side track \"RUSH IN 2 U\" from their debut mini album \"Moment\"!",
+  "gazetteer": [
+   [
+    "ONE PACT",
+    "Group"
+   ],
+   [
+    "RUSH",
+    "Group"
+   ]
+  ],
+  "gold": [
+   [
+    "ONE PACT",
+    "Group"
+   ]
+  ]
+ },
+ {
+  "i": 8,
+  "sentence": "TWS (pronounced like the English words \"to us\") is a six-member boy group that is also PLEDIS Entertainment's first new boy group in nine years since SEVENTEEN 's debut in 2015.",
+  "gazetteer": [
+   [
+    "TWS",
+    "Group"
+   ],
+   [
+    "PLEDIS",
+    "Company"
+   ],
+   [
+    "SEVENTEEN",
+    "Group"
+   ]
+  ],
+  "gold": [
+   [
+    "TWS",
+    "Group"
+   ],
+   [
+    "PLEDIS Entertainment",
+    "Company"
+   ],
+   [
+    "SEVENTEEN",
+    "Group"
+   ]
+  ]
+ },
+ {
+  "i": 9,
+  "sentence": "IU originally released the music video for \"Love wins all\" on January 24, 2024 at midnight KST, meaning that it took around one year, seven months, and 26 days to reach the milestone.",
+  "gazetteer": [
+   [
+    "IU",
+    "Artist"
+   ]
+  ],
+  "gold": [
+   [
+    "IU",
+    "Artist"
+   ]
+  ]
+ },
+ {
+  "i": 10,
+  "sentence": "On the August 7 episode of \"Show Champion,\" the candidates for first place were ENHYPEN 's \" Brought The Heat Back ,\" NCT 127's \" Walk ,\" Stray Kids' \"Chk Chk Boom,\" Tony Yu's \"Jigglin',\" and BTS's Jimin's \" Who .\"",
+  "gazetteer": [
+   [
+    "Show Champion",
+    "Event"
+   ],
+   [
+    "ENHYPEN",
+    "Group"
+   ],
+   [
+    "NCT 127",
+    "Group"
+   ],
+   [
+    "Stray Kids",
+    "Group"
+   ],
+   [
+    "BTS",
+    "Group"
+   ],
+   [
+    "Jimin",
+    "Artist"
+   ]
+  ],
+  "gold": [
+   [
+    "Show Champion",
+    "Event"
+   ],
+   [
+    "ENHYPEN",
+    "Group"
+   ],
+   [
+    "NCT 127",
+    "Group"
+   ],
+   [
+    "Stray Kids",
+    "Group"
+   ],
+   [
+    "Tony Yu",
+    "Artist"
+   ],
+   [
+    "BTS",
+    "Group"
+   ],
+   [
+    "Jimin",
+    "Artist"
+   ]
+  ]
+ },
+ {
+  "i": 11,
+  "sentence": "Updated June 8 KST: BABYMONSTER's music video for their new single \"SUGAR HONEY ICE TEA\" is out! https://www.youtube.com/watch?v=naoGk-Zjc1s Updated June",
+  "gazetteer": [
+   [
+    "BABYMONSTER",
+    "Group"
+   ]
+  ],
+  "gold": [
+   [
+    "BABYMONSTER",
+    "Group"
+   ]
+  ]
+ },
+ {
+  "i": 12,
+  "sentence": "Picheolin (SEVENTEEN's Dino) has dropped the second music video teaser for his solo debut track \"Party Rock Rock\"!",
+  "gazetteer": [
+   [
+    "SEVENTEEN",
+    "Group"
+   ],
+   [
+    "Dino",
+    "Artist"
+   ]
+  ],
+  "gold": [
+   [
+    "Picheolin",
+    "Artist"
+   ],
+   [
+    "SEVENTEEN",
+    "Group"
+   ],
+   [
+    "Dino",
+    "Artist"
+   ]
+  ]
+ },
+ {
+  "i": 13,
+  "sentence": "KST, marking Onew's comeback just three months after the release of his first English single \" MAD .\"",
+  "gazetteer": [
+   [
+    "Onew",
+    "Artist"
+   ]
+  ],
+  "gold": [
+   [
+    "Onew",
+    "Artist"
+   ]
+  ]
+ },
+ {
+  "i": 14,
+  "sentence": "Watch: tripleS Takes 1st Win For \"Baby Flower\" On \"Show Champion\"; Performances By FIFTY FIFTY, IDID, And More",
+  "gazetteer": [
+   [
+    "tripleS",
+    "Group"
+   ],
+   [
+    "Show Champion",
+    "Event"
+   ],
+   [
+    "FIFTY FIFTY",
+    "Group"
+   ],
+   [
+    "IDID",
+    "Group"
+   ]
+  ],
+  "gold": [
+   [
+    "tripleS",
+    "Group"
+   ],
+   [
+    "Show Champion",
+    "Event"
+   ],
+   [
+    "FIFTY FIFTY",
+    "Group"
+   ],
+   [
+    "IDID",
+    "Group"
+   ]
+  ]
+ },
+ {
+  "i": 15,
+  "sentence": "Chị em sao nhí Bố Ơi Mình Đi Đâu Thế \"trổ mã\" mỹ nhân: Người xinh như Haerin (NewJeans), người như bản sao Suri Cruise",
+  "gazetteer": [
+   [
+    "Haerin",
+    "Artist"
+   ],
+   [
+    "NewJeans",
+    "Group"
+   ]
+  ],
+  "gold": [
+   [
+    "Haerin",
+    "Artist"
+   ],
+   [
+    "NewJeans",
+    "Group"
+   ]
+  ]
+ },
+ {
+  "i": 16,
+  "sentence": "ARTMS has released a music video teaser for their upcoming song \"Icarus\"!",
+  "gazetteer": [
+   [
+    "ARTMS",
+    "Group"
+   ]
+  ],
+  "gold": [
+   [
+    "ARTMS",
+    "Group"
+   ]
+  ]
+ },
+ {
+  "i": 17,
+  "sentence": "Han Geng cho biết anh có cảm giác vừa tuyệt vọng, lại vừa hy vọng khi ký hợp đồng với SM Entertainment: \"Tôi không xuất thân từ gia đình giàu có.",
+  "gazetteer": [
+   [
+    "Han Geng",
+    "Artist"
+   ],
+   [
+    "SM Entertainment",
+    "Company"
+   ]
+  ],
+  "gold": [
+   [
+    "Han Geng",
+    "Artist"
+   ],
+   [
+    "SM Entertainment",
+    "Company"
+   ]
+  ]
+ },
+ {
+  "i": 18,
+  "sentence": "BLACKPINK 's Lisa earned a triple platinum certification for her solo debut single album \" LALISA ,\" which has sold over 750,000 copies since its release in September 2021.",
+  "gazetteer": [
+   [
+    "BLACKPINK",
+    "Group"
+   ],
+   [
+    "Lisa",
+    "Artist"
+   ]
+  ],
+  "gold": [
+   [
+    "BLACKPINK",
+    "Group"
+   ],
+   [
+    "Lisa",
+    "Artist"
+   ]
+  ]
+ },
+ {
+  "i": 19,
+  "sentence": "Meanwhile, four members of the Queendom Team—Dohwa (AOA's Chanmi), Rocket Punch's Takahashi Juri, tripleS's Jiwoo, and Fye—performed BIG Naughty's \"Hopeless Romantic\" (featuring AKMU's Lee Suhyun ).",
+  "gazetteer": [
+   [
+    "Dohwa",
+    "Artist"
+   ],
+   [
+    "AOA",
+    "Group"
+   ],
+   [
+    "Chanmi",
+    "Artist"
+   ],
+   [
+    "Rocket Punch",
+    "Group"
+   ],
+   [
+    "Takahashi Juri",
+    "Artist"
+   ],
+   [
+    "tripleS",
+    "Group"
+   ],
+   [
+    "Jiwoo",
+    "Artist"
+   ],
+   [
+    "AKMU",
+    "Group"
+   ],
+   [
+    "Lee Suhyun",
+    "Artist"
+   ]
+  ],
+  "gold": [
+   [
+    "Dohwa",
+    "Artist"
+   ],
+   [
+    "AOA",
+    "Group"
+   ],
+   [
+    "Chanmi",
+    "Artist"
+   ],
+   [
+    "Rocket Punch",
+    "Group"
+   ],
+   [
+    "Takahashi Juri",
+    "Artist"
+   ],
+   [
+    "tripleS",
+    "Group"
+   ],
+   [
+    "Jiwoo",
+    "Artist"
+   ],
+   [
+    "Fye",
+    "Artist"
+   ],
+   [
+    "BIG Naughty",
+    "Artist"
+   ],
+   [
+    "AKMU",
+    "Group"
+   ],
+   [
+    "Lee Suhyun",
+    "Artist"
+   ]
+  ]
+ },
+ {
+  "i": 20,
+  "sentence": "Lee Seok Hoon (SG Wannabe) từng ngỏ ý muốn bỏ tiền túi mua 1 chai rượu.",
+  "gazetteer": [
+   [
+    "Lee Seok Hoon",
+    "Artist"
+   ],
+   [
+    "SG Wannabe",
+    "Group"
+   ]
+  ],
+  "gold": [
+   [
+    "Lee Seok Hoon",
+    "Artist"
+   ],
+   [
+    "SG Wannabe",
+    "Group"
+   ]
+  ]
+ },
+ {
+  "i": 21,
+  "sentence": "ArRC là dự án nhóm nam được quản lý bởi Mystic Story - công ty con thuộc SM.",
+  "gazetteer": [
+   [
+    "Mystic Story",
+    "Company"
+   ],
+   [
+    "SM",
+    "Company"
+   ]
+  ],
+  "gold": [
+   [
+    "ArRC",
+    "Group"
+   ],
+   [
+    "Mystic Story",
+    "Company"
+   ],
+   [
+    "SM",
+    "Company"
+   ]
+  ]
+ },
+ {
+  "i": 22,
+  "sentence": "APT. của Rosé bùng nổ, Lisa tự đề cử, BTS khét tiếng nhưng Grammy vẫn là giấc mơ quá xa vời",
+  "gazetteer": [
+   [
+    "Rosé",
+    "Artist"
+   ],
+   [
+    "Lisa",
+    "Artist"
+   ],
+   [
+    "BTS",
+    "Group"
+   ],
+   [
+    "Grammy",
+    "Award"
+   ]
+  ],
+  "gold": [
+   [
+    "Rosé",
+    "Artist"
+   ],
+   [
+    "Lisa",
+    "Artist"
+   ],
+   [
+    "BTS",
+    "Group"
+   ],
+   [
+    "Grammy",
+    "Award"
+   ]
+  ]
+ },
+ {
+  "i": 23,
+  "sentence": "The rest of the top five were dominated by new releases: Kang Daniel's \" SOS \" debuted at No. 2, ISEGYE IDOL's \"LOCKDOWN\" at No. 3, NCT DREAM 's \" Broken Melodies \" at No. 4, and Kim Ho Joong's \"Person who shines\" at No. 5.",
+  "gazetteer": [
+   [
+    "Kang Daniel",
+    "Artist"
+   ],
+   [
+    "NCT DREAM",
+    "Group"
+   ]
+  ],
+  "gold": [
+   [
+    "Kang Daniel",
+    "Artist"
+   ],
+   [
+    "ISEGYE IDOL",
+    "Group"
+   ],
+   [
+    "NCT DREAM",
+    "Group"
+   ],
+   [
+    "Kim Ho Joong",
+    "Artist"
+   ]
+  ]
+ },
+ {
+  "i": 24,
+  "sentence": "NCT DREAM 's latest album \" ISTJ ,\" which topped last week 's chart, stayed strong at No. 2, while ZEROBASEONE 's debut mini album \" YOUTH IN THE SHADE \" climbed back up to No. 3.",
+  "gazetteer": [
+   [
+    "NCT DREAM",
+    "Group"
+   ],
+   [
+    "ZEROBASEONE",
+    "Group"
+   ]
+  ],
+  "gold": [
+   [
+    "NCT DREAM",
+    "Group"
+   ],
+   [
+    "ZEROBASEONE",
+    "Group"
+   ]
+  ]
+ },
+ {
+  "i": 25,
+  "sentence": "KST, MEOVV dropped their pre-release single \"HANDS UP\" along with the music video for the track.",
+  "gazetteer": [
+   [
+    "MEOVV",
+    "Group"
+   ]
+  ],
+  "gold": [
+   [
+    "MEOVV",
+    "Group"
+   ]
+  ]
+ },
+ {
+  "i": 26,
+  "sentence": "Moving up one spot to No. 2 and just three points behind \"Queencard\" is LE SSERAFIM 's \"Eve, Psyche & The Bluebeard's wife.\" Rounding up the top three and moving down one spot to No. 3 is SEVENTEEN 's \"Super.\"",
+  "gazetteer": [
+   [
+    "LE SSERAFIM",
+    "Group"
+   ],
+   [
+    "SEVENTEEN",
+    "Group"
+   ]
+  ],
+  "gold": [
+   [
+    "LE SSERAFIM",
+    "Group"
+   ],
+   [
+    "SEVENTEEN",
+    "Group"
+   ]
+  ]
+ },
+ {
+  "i": 27,
+  "sentence": "ILLIT's Minju maintained her position at fourth place with a brand reputation index of 247,956, marking a 10.07 percent increase in her score since October.",
+  "gazetteer": [
+   [
+    "ILLIT",
+    "Group"
+   ],
+   [
+    "Minju",
+    "Artist"
+   ]
+  ],
+  "gold": [
+   [
+    "ILLIT",
+    "Group"
+   ],
+   [
+    "Minju",
+    "Artist"
+   ]
+  ]
+ },
+ {
+  "i": 28,
+  "sentence": "Natty (KISS OF LIFE) gây tranh cãi khi cover bài hát của Jennie (BLACKPINK).",
+  "gazetteer": [
+   [
+    "Natty",
+    "Artist"
+   ],
+   [
+    "KISS OF LIFE",
+    "Group"
+   ],
+   [
+    "Jennie",
+    "Artist"
+   ],
+   [
+    "BLACKPINK",
+    "Group"
+   ]
+  ],
+  "gold": [
+   [
+    "Natty",
+    "Artist"
+   ],
+   [
+    "KISS OF LIFE",
+    "Group"
+   ],
+   [
+    "Jennie",
+    "Artist"
+   ],
+   [
+    "BLACKPINK",
+    "Group"
+   ]
+  ]
+ },
+ {
+  "i": 29,
+  "sentence": "On December 27 at midnight KST, BSS—comprised of Seungkwan, DK, and Hoshi—unveiled an intriguing new teaser video for their upcoming second single \"TELEPARTY,\" which is set to drop on January 8, 2025.",
+  "gazetteer": [
+   [
+    "Seungkwan",
+    "Artist"
+   ],
+   [
+    "DK",
+    "Artist"
+   ],
+   [
+    "Hoshi",
+    "Artist"
+   ]
+  ],
+  "gold": [
+   [
+    "BSS",
+    "Group"
+   ],
+   [
+    "Seungkwan",
+    "Artist"
+   ],
+   [
+    "DK",
+    "Artist"
+   ],
+   [
+    "Hoshi",
+    "Artist"
+   ]
+  ]
+ },
+ {
+  "i": 30,
+  "sentence": "Gây chú ý nhất là Jennie với sân khấu cá nhân, diễn SOLO (remix The Show) cực \"cháy\".",
+  "gazetteer": [
+   [
+    "Jennie",
+    "Artist"
+   ],
+   [
+    "The Show",
+    "Event"
+   ]
+  ],
+  "gold": [
+   [
+    "Jennie",
+    "Artist"
+   ]
+  ]
+ },
+ {
+  "i": 31,
+  "sentence": "TREASURE has unveiled new visual photos of Haruto, Park Jeong Woo, and So Jung Hwan ahead of the release of their upcoming digital single \"SHOCK\"!",
+  "gazetteer": [
+   [
+    "TREASURE",
+    "Group"
+   ],
+   [
+    "Park Jeong Woo",
+    "Artist"
+   ],
+   [
+    "So Jung Hwan",
+    "Artist"
+   ]
+  ],
+  "gold": [
+   [
+    "TREASURE",
+    "Group"
+   ],
+   [
+    "Haruto",
+    "Artist"
+   ],
+   [
+    "Park Jeong Woo",
+    "Artist"
+   ],
+   [
+    "So Jung Hwan",
+    "Artist"
+   ]
+  ]
+ },
+ {
+  "i": 32,
+  "sentence": "Watch: G-Dragon Takes 3rd Win For \"TOO BAD\" On \"Inkigayo\"; Performances By ZEROBASEONE, INFINITE, And More",
+  "gazetteer": [
+   [
+    "G-Dragon",
+    "Artist"
+   ],
+   [
+    "TOO",
+    "Group"
+   ],
+   [
+    "Inkigayo",
+    "Event"
+   ],
+   [
+    "ZEROBASEONE",
+    "Group"
+   ],
+   [
+    "INFINITE",
+    "Group"
+   ]
+  ],
+  "gold": [
+   [
+    "G-Dragon",
+    "Artist"
+   ],
+   [
+    "Inkigayo",
+    "Event"
+   ],
+   [
+    "ZEROBASEONE",
+    "Group"
+   ],
+   [
+    "INFINITE",
+    "Group"
+   ]
+  ]
+ },
+ {
+  "i": 33,
+  "sentence": "Nhờ đó, Le Sserafim được ra mắt với danh nghĩa nhóm nhạc nữ đầu tiên của HYBE dù theo kế hoạch ban đầu, NewJeans được debut trước.",
+  "gazetteer": [
+   [
+    "Le Sserafim",
+    "Group"
+   ],
+   [
+    "HYBE",
+    "Company"
+   ],
+   [
+    "NewJeans",
+    "Group"
+   ]
+  ],
+  "gold": [
+   [
+    "Le Sserafim",
+    "Group"
+   ],
+   [
+    "HYBE",
+    "Company"
+   ],
+   [
+    "NewJeans",
+    "Group"
+   ]
+  ]
+ },
+ {
+  "i": 34,
+  "sentence": "Bae Jin Young first rose to fame as a member of Wanna One in 2017 before joining CIX in 2019, where he was praised for his all-round talent and stage presence.",
+  "gazetteer": [
+   [
+    "Bae Jin Young",
+    "Artist"
+   ],
+   [
+    "Wanna One",
+    "Group"
+   ],
+   [
+    "CIX",
+    "Group"
+   ]
+  ],
+  "gold": [
+   [
+    "Bae Jin Young",
+    "Artist"
+   ],
+   [
+    "Wanna One",
+    "Group"
+   ],
+   [
+    "CIX",
+    "Group"
+   ]
+  ]
+ },
+ {
+  "i": 35,
+  "sentence": "KST, YOUNG POSSE dropped their debut EP \"MACARONI CHEESE\" along with the music video for the title track of the same name.",
+  "gazetteer": [
+   [
+    "YOUNG POSSE",
+    "Group"
+   ]
+  ],
+  "gold": [
+   [
+    "YOUNG POSSE",
+    "Group"
+   ]
+  ]
+ },
+ {
+  "i": 36,
+  "sentence": "Remarkably similar styles, but completely different results on ENHYPEN's Jay!",
+  "gazetteer": [
+   [
+    "ENHYPEN",
+    "Group"
+   ],
+   [
+    "Jay",
+    "Artist"
+   ]
+  ],
+  "gold": [
+   [
+    "ENHYPEN",
+    "Group"
+   ],
+   [
+    "Jay",
+    "Artist"
+   ]
+  ]
+ },
+ {
+  "i": 37,
+  "sentence": "BTS originally released \"Dynamite\" on August 21, 2020 at 1 p.m.",
+  "gazetteer": [
+   [
+    "BTS",
+    "Group"
+   ]
+  ],
+  "gold": [
+   [
+    "BTS",
+    "Group"
+   ]
+  ]
+ },
+ {
+  "i": 38,
+  "sentence": "Chiều 20/6, tờ Xportsnews đưa tin, mối quan hệ ở thời điểm hiện tại giữa HyunA và những người đồng đội cùng nhóm nhạc 4Minute đang thu hút được sự quan tâm đặc biệt từ công chúng.",
+  "gazetteer": [
+   [
+    "HyunA",
+    "Artist"
+   ],
+   [
+    "4Minute",
+    "Group"
+   ]
+  ],
+  "gold": [
+   [
+    "HyunA",
+    "Artist"
+   ],
+   [
+    "4Minute",
+    "Group"
+   ]
+  ]
+ },
+ {
+  "i": 39,
+  "sentence": "Tuy nhiên, sự phấn khích của những khán giả có mặt nhanh chóng biến thành nỗi thất vọng khi màn trình diễn được chờ đợi nhất của Rosé - Bruno Mars đã được ghi hình trước, không phải biểu diễn trực tiếp tại MAMA.",
+  "gazetteer": [
+   [
+    "Rosé",
+    "Artist"
+   ],
+   [
+    "Bruno Mars",
+    "Artist"
+   ],
+   [
+    "MAMA",
+    "Award"
+   ]
+  ],
+  "gold": [
+   [
+    "Rosé",
+    "Artist"
+   ],
+   [
+    "Bruno Mars",
+    "Artist"
+   ],
+   [
+    "MAMA",
+    "Award"
+   ]
+  ]
+ },
+ {
+  "i": 40,
+  "sentence": "Lần gần nhất xuất hiện tại Paris cho thương hiệu, Rosé đã có 1 mùa Paris Fashion Week đáng nhớ khi bộ romper ngày ấy và khung hình bộ tứ quyền lực bên cạnh Hailey Bieber, Zoë Kravitz và Charli XCX trở thành đề tài tranh cãi không mong muốn.",
+  "gazetteer": [
+   [
+    "Rosé",
+    "Artist"
+   ],
+   [
+    "Paris Fashion Week",
+    "Event"
+   ],
+   [
+    "Zoë Kravitz",
+    "Artist"
+   ],
+   [
+    "Charli XCX",
+    "Artist"
+   ]
+  ],
+  "gold": [
+   [
+    "Rosé",
+    "Artist"
+   ],
+   [
+    "Paris Fashion Week",
+    "Event"
+   ],
+   [
+    "Zoë Kravitz",
+    "Artist"
+   ],
+   [
+    "Charli XCX",
+    "Artist"
+   ]
+  ]
+ },
+ {
+  "i": 41,
+  "sentence": "KST, OH MY GIRL released their 10th mini EP \"Dreamy Resonance\" along with",
+  "gazetteer": [
+   [
+    "OH MY GIRL",
+    "Group"
+   ]
+  ],
+  "gold": [
+   [
+    "OH MY GIRL",
+    "Group"
+   ]
+  ]
+ },
+ {
+  "i": 42,
+  "sentence": "On the July 12 episode of \"Show Champion,\" the candidates for first place were SHINee's \"HARD,\" TREASURE 's T5's \" MOVE ,\" BOL4's \"Someday\" (featuring Ha Hyun Sang), WEi's \" OVERDRIVE ,\" and Zia's \"Because You Don't Love Me.\"",
+  "gazetteer": [
+   [
+    "Show Champion",
+    "Event"
+   ],
+   [
+    "SHINee",
+    "Group"
+   ],
+   [
+    "TREASURE",
+    "Group"
+   ],
+   [
+    "BOL4",
+    "Group"
+   ]
+  ],
+  "gold": [
+   [
+    "Show Champion",
+    "Event"
+   ],
+   [
+    "SHINee",
+    "Group"
+   ],
+   [
+    "TREASURE",
+    "Group"
+   ],
+   [
+    "T5",
+    "Group"
+   ],
+   [
+    "BOL4",
+    "Group"
+   ],
+   [
+    "Ha Hyun Sang",
+    "Artist"
+   ],
+   [
+    "WEi",
+    "Group"
+   ],
+   [
+    "Zia",
+    "Artist"
+   ]
+  ]
+ },
+ {
+  "i": 43,
+  "sentence": "Watch: IU Takes 8th Win And Triple Crown For \"Love Wins All\" On \"Inkigayo\"; Performances By LE SSERAFIM, TWS, And More",
+  "gazetteer": [
+   [
+    "IU",
+    "Artist"
+   ],
+   [
+    "Inkigayo",
+    "Event"
+   ],
+   [
+    "LE SSERAFIM",
+    "Group"
+   ],
+   [
+    "TWS",
+    "Group"
+   ]
+  ],
+  "gold": [
+   [
+    "IU",
+    "Artist"
+   ],
+   [
+    "Inkigayo",
+    "Event"
+   ],
+   [
+    "LE SSERAFIM",
+    "Group"
+   ],
+   [
+    "TWS",
+    "Group"
+   ]
+  ]
+ },
+ {
+  "i": 44,
+  "sentence": "PLAVE has unveiled a music video teaser for their upcoming new song \"Dash\"!",
+  "gazetteer": [
+   [
+    "PLAVE",
+    "Group"
+   ]
+  ],
+  "gold": [
+   [
+    "PLAVE",
+    "Group"
+   ]
+  ]
+ },
+ {
+  "i": 45,
+  "sentence": "On the June 27 broadcast of Mnet's \" M Countdown ,\" the candidates for first place were RIIZE's \"Boom Boom Bass\" and BTS 's Jungkook 's \" Never Let Go .\" RIIZE ultimately took the win with a total of 8,839 points.",
+  "gazetteer": [
+   [
+    "Mnet",
+    "Company"
+   ],
+   [
+    "M Countdown",
+    "Event"
+   ],
+   [
+    "RIIZE",
+    "Group"
+   ],
+   [
+    "BTS",
+    "Group"
+   ],
+   [
+    "Jungkook",
+    "Artist"
+   ],
+   [
+    "RIIZE",
+    "Group"
+   ]
+  ],
+  "gold": [
+   [
+    "Mnet",
+    "Company"
+   ],
+   [
+    "M Countdown",
+    "Event"
+   ],
+   [
+    "RIIZE",
+    "Group"
+   ],
+   [
+    "BTS",
+    "Group"
+   ],
+   [
+    "Jungkook",
+    "Artist"
+   ]
+  ]
+ },
+ {
+  "i": 46,
+  "sentence": "Việc giọng ca chính của Blackpink đầu quân cho The Black Label nhận được nhiều ý kiến trái chiều của khán giả.",
+  "gazetteer": [
+   [
+    "Blackpink",
+    "Group"
+   ],
+   [
+    "The Black Label",
+    "Company"
+   ]
+  ],
+  "gold": [
+   [
+    "Blackpink",
+    "Group"
+   ],
+   [
+    "The Black Label",
+    "Company"
+   ]
+  ]
+ },
+ {
+  "i": 47,
+  "sentence": "Meanwhile, Chaehyun shows off her singing skills with a live cover of Girls' Generation 's Taeyeon 's hit solo debut song \" I .\"",
+  "gazetteer": [
+   [
+    "Girls' Generation",
+    "Group"
+   ],
+   [
+    "Taeyeon",
+    "Artist"
+   ]
+  ],
+  "gold": [
+   [
+    "Chaehyun",
+    "Artist"
+   ],
+   [
+    "Girls' Generation",
+    "Group"
+   ],
+   [
+    "Taeyeon",
+    "Artist"
+   ]
+  ]
+ },
+ {
+  "i": 48,
+  "sentence": "LE SSERAFIM has released a \"THE KICK\" teaser starring BTS's j-hope, who will be featured on their upcoming single \"SPAGHETTI\"!",
+  "gazetteer": [
+   [
+    "LE SSERAFIM",
+    "Group"
+   ],
+   [
+    "BTS",
+    "Group"
+   ]
+  ],
+  "gold": [
+   [
+    "LE SSERAFIM",
+    "Group"
+   ],
+   [
+    "BTS",
+    "Group"
+   ],
+   [
+    "j-hope",
+    "Artist"
+   ]
+  ]
+ },
+ {
+  "i": 49,
+  "sentence": "Khuya 16/5, Lisa (BLACKPINK) bất ngờ tung MV When I'm With You, kết hợp với Tyla.",
+  "gazetteer": [
+   [
+    "Lisa",
+    "Artist"
+   ],
+   [
+    "BLACKPINK",
+    "Group"
+   ],
+   [
+    "Tyla",
+    "Artist"
+   ]
+  ],
+  "gold": [
+   [
+    "Lisa",
+    "Artist"
+   ],
+   [
+    "BLACKPINK",
+    "Group"
+   ],
+   [
+    "Tyla",
+    "Artist"
+   ]
+  ]
+ },
+ {
+  "i": 50,
+  "sentence": "KISS OF LIFE has now released Belle's \"DoN't be Afraid to love\" teaser for their upcoming comeback!",
+  "gazetteer": [
+   [
+    "KISS OF LIFE",
+    "Group"
+   ],
+   [
+    "Belle",
+    "Artist"
+   ]
+  ],
+  "gold": [
+   [
+    "KISS OF LIFE",
+    "Group"
+   ],
+   [
+    "Belle",
+    "Artist"
+   ]
+  ]
+ },
+ {
+  "i": 51,
+  "sentence": "On July 20, the 2026 SBS Gayo Daejeon Summer announced a special collaboration unit called SUMMER ANJELS, consisting of Hearts2Hearts' Ian and Stella, MEOVV's Anna and Ella, and izna's Bang Jeemin.",
+  "gazetteer": [
+   [
+    "SBS Gayo Daejeon",
+    "Event"
+   ],
+   [
+    "Hearts2Hearts",
+    "Group"
+   ],
+   [
+    "Ian",
+    "Artist"
+   ],
+   [
+    "Stella",
+    "Artist"
+   ],
+   [
+    "MEOVV",
+    "Group"
+   ],
+   [
+    "Anna",
+    "Artist"
+   ],
+   [
+    "Ella",
+    "Artist"
+   ],
+   [
+    "Bang Jeemin",
+    "Artist"
+   ]
+  ],
+  "gold": [
+   [
+    "SBS Gayo Daejeon",
+    "Event"
+   ],
+   [
+    "SUMMER ANJELS",
+    "Group"
+   ],
+   [
+    "Hearts2Hearts",
+    "Group"
+   ],
+   [
+    "Ian",
+    "Artist"
+   ],
+   [
+    "Stella",
+    "Artist"
+   ],
+   [
+    "MEOVV",
+    "Group"
+   ],
+   [
+    "Anna",
+    "Artist"
+   ],
+   [
+    "Ella",
+    "Artist"
+   ],
+   [
+    "izna",
+    "Group"
+   ],
+   [
+    "Bang Jeemin",
+    "Artist"
+   ]
+  ]
+ },
+ {
+  "i": 52,
+  "sentence": "Lựa chọn sai lầm về trang phục khiến Han So Hee làm nền cho 2 đồng nghiệp Jeon Jong Seo và YooA (Oh My Girl) trên thảm đỏ.",
+  "gazetteer": [
+   [
+    "Jeon Jong Seo",
+    "Artist"
+   ],
+   [
+    "YooA",
+    "Artist"
+   ],
+   [
+    "Oh My Girl",
+    "Group"
+   ]
+  ],
+  "gold": [
+   [
+    "YooA",
+    "Artist"
+   ],
+   [
+    "Oh My Girl",
+    "Group"
+   ]
+  ]
+ },
+ {
+  "i": 53,
+  "sentence": "Label: Woollim Entertainment Members: Lee Hyeop, Hwang Yunseong, Joo Changuk, Kim Dongyun, Kim Minseo, and Cha Junho Debut date: October 28, 2020 Debut album: \"Boyager\"",
+  "gazetteer": [
+   [
+    "Woollim Entertainment",
+    "Company"
+   ],
+   [
+    "Lee Hyeop",
+    "Artist"
+   ],
+   [
+    "Hwang Yunseong",
+    "Artist"
+   ],
+   [
+    "Joo Changuk",
+    "Artist"
+   ],
+   [
+    "Kim Dongyun",
+    "Artist"
+   ],
+   [
+    "Kim Minseo",
+    "Artist"
+   ],
+   [
+    "Cha Junho",
+    "Artist"
+   ]
+  ],
+  "gold": [
+   [
+    "Woollim Entertainment",
+    "Company"
+   ],
+   [
+    "Lee Hyeop",
+    "Artist"
+   ],
+   [
+    "Hwang Yunseong",
+    "Artist"
+   ],
+   [
+    "Joo Changuk",
+    "Artist"
+   ],
+   [
+    "Kim Dongyun",
+    "Artist"
+   ],
+   [
+    "Kim Minseo",
+    "Artist"
+   ],
+   [
+    "Cha Junho",
+    "Artist"
+   ]
+  ]
+ },
+ {
+  "i": 54,
+  "sentence": "KST, ARTMS—which consists of LOONA members HeeJin, Kim Lip, JinSoul, Choerry, and HaSeul—released their pre-release single \"Birth\" ahead of releasing their first full-length album \"Dall.\"",
+  "gazetteer": [
+   [
+    "ARTMS",
+    "Group"
+   ],
+   [
+    "LOONA",
+    "Group"
+   ],
+   [
+    "HeeJin",
+    "Artist"
+   ],
+   [
+    "Kim Lip",
+    "Artist"
+   ],
+   [
+    "JinSoul",
+    "Artist"
+   ],
+   [
+    "Choerry",
+    "Artist"
+   ],
+   [
+    "HaSeul",
+    "Artist"
+   ]
+  ],
+  "gold": [
+   [
+    "ARTMS",
+    "Group"
+   ],
+   [
+    "LOONA",
+    "Group"
+   ],
+   [
+    "HeeJin",
+    "Artist"
+   ],
+   [
+    "Kim Lip",
+    "Artist"
+   ],
+   [
+    "JinSoul",
+    "Artist"
+   ],
+   [
+    "Choerry",
+    "Artist"
+   ],
+   [
+    "HaSeul",
+    "Artist"
+   ]
+  ]
+ },
+ {
+  "i": 55,
+  "sentence": "Finally, BOYNEXTDOOR 's latest mini album \" The Action \" spent its fourth week on the chart at No. 19.",
+  "gazetteer": [
+   [
+    "BOYNEXTDOOR",
+    "Group"
+   ]
+  ],
+  "gold": [
+   [
+    "BOYNEXTDOOR",
+    "Group"
+   ]
+  ]
+ },
+ {
+  "i": 56,
+  "sentence": "Mạng xã hội Weibo hiện xôn xao trước nghi vấn tình ái giữa nam diễn viên Kha Chấn Đông và Shuhua (Diệp Thư Hoa, thành viên nhóm (G)I-DLE).",
+  "gazetteer": [
+   [
+    "Shuhua",
+    "Artist"
+   ],
+   [
+    "Diệp Thư Hoa",
+    "Artist"
+   ],
+   [
+    "I-DLE",
+    "Group"
+   ]
+  ],
+  "gold": [
+   [
+    "Shuhua",
+    "Artist"
+   ],
+   [
+    "Diệp Thư Hoa",
+    "Artist"
+   ],
+   [
+    "(G)I-DLE",
+    "Group"
+   ]
+  ]
+ },
+ {
+  "i": 57,
+  "sentence": "Jeon Somi has dropped a new teaser for her B-side track \"Fxxked Up\"!",
+  "gazetteer": [
+   [
+    "Jeon Somi",
+    "Artist"
+   ]
+  ],
+  "gold": [
+   [
+    "Jeon Somi",
+    "Artist"
+   ]
+  ]
+ },
+ {
+  "i": 58,
+  "sentence": "TVXQ's Yunho has released a \"NEXUS\" teaser for \"Reality Show\" featuring aespa's Karina!",
+  "gazetteer": [
+   [
+    "TVXQ",
+    "Group"
+   ],
+   [
+    "Yunho",
+    "Artist"
+   ],
+   [
+    "aespa",
+    "Group"
+   ],
+   [
+    "Karina",
+    "Artist"
+   ]
+  ],
+  "gold": [
+   [
+    "TVXQ",
+    "Group"
+   ],
+   [
+    "Yunho",
+    "Artist"
+   ],
+   [
+    "aespa",
+    "Group"
+   ],
+   [
+    "Karina",
+    "Artist"
+   ]
+  ]
+ },
+ {
+  "i": 59,
+  "sentence": "Bên cạnh danh xưng Đại sứ toàn cầu cho Miu Miu, Yoona còn liên tục hợp tác cùng nhiều nhà mốt lớn như Estée Lauder, Qeelin... bảo chứng cho sức ảnh hưởng truyền thông mạnh mẽ và gu thời trang dẫn đầu xu hướng.",
+  "gazetteer": [
+   [
+    "Miu Miu",
+    "Brand"
+   ],
+   [
+    "Yoona",
+    "Artist"
+   ],
+   [
+    "Estée Lauder",
+    "Brand"
+   ],
+   [
+    "Qeelin",
+    "Brand"
+   ]
+  ],
+  "gold": [
+   [
+    "Miu Miu",
+    "Brand"
+   ],
+   [
+    "Yoona",
+    "Artist"
+   ],
+   [
+    "Estée Lauder",
+    "Brand"
+   ],
+   [
+    "Qeelin",
+    "Brand"
+   ]
+  ]
+ }
+]

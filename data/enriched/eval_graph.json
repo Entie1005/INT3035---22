@@ -1,0 +1,146 @@
+{
+  "midterm": {
+    "structure": {
+      "nodes": 4429,
+      "edges": 5658,
+      "type_violations": 0,
+      "self_loops": 0,
+      "subsidiary_2cycles": 3,
+      "isolated_nodes": 0,
+      "support_ge2_ratio": 0.4088016967126193,
+      "evidence_coverage": 1.0,
+      "contradictions": 0
+    },
+    "wikidata_member": {
+      "member_edges": 787,
+      "checkable": 707,
+      "agree_wikidata": 707,
+      "precision_lower_bound": 1.0,
+      "wikidata_pairs_in_graph_nodes": 865,
+      "recall_vs_wikidata": 0.8173410404624277
+    }
+  },
+  "final": {
+    "structure": {
+      "nodes": 4356,
+      "edges": 5117,
+      "type_violations": 0,
+      "self_loops": 0,
+      "subsidiary_2cycles": 2,
+      "isolated_nodes": 0,
+      "support_ge2_ratio": 0.42993941762751614,
+      "evidence_coverage": 1.0,
+      "contradictions": 0
+    },
+    "wikidata_member": {
+      "member_edges": 708,
+      "checkable": 705,
+      "agree_wikidata": 705,
+      "precision_lower_bound": 1.0,
+      "wikidata_pairs_in_graph_nodes": 858,
+      "recall_vs_wikidata": 0.8216783216783217
+    }
+  },
+  "estimated_precision": {
+    "before": 0.8189971216482352,
+    "after": 0.906168938528307,
+    "by_rel": {
+      "ACQUIRED_STAKE": {
+        "before": 0.5,
+        "after": 0.6296296296296295,
+        "edges_before": 16,
+        "edges": 9
+      },
+      "BRAND_AMBASSADOR": {
+        "before": 0.6571428571428571,
+        "after": 0.7266883116883117,
+        "edges_before": 147,
+        "edges": 120
+      },
+      "COLLABORATED_WITH": {
+        "before": 0.4,
+        "after": 0.5428082191780822,
+        "edges_before": 262,
+        "edges": 146
+      },
+      "DEBUTED_UNDER": {
+        "before": 0.5142857142857142,
+        "after": 0.665079365079365,
+        "edges_before": 145,
+        "edges": 96
+      },
+      "LEFT_COMPANY": {
+        "before": 0.7714285714285715,
+        "after": 0.8585034013605441,
+        "edges_before": 114,
+        "edges": 105
+      },
+      "LEFT_GROUP": {
+        "before": 0.7741935483870968,
+        "after": 0.91712158808933,
+        "edges_before": 31,
+        "edges": 25
+      },
+      "LEGAL_ACTION": {
+        "before": 0.5142857142857142,
+        "after": 0.5142857142857142,
+        "edges_before": 0,
+        "edges": 6
+      },
+      "MEMBER_OF": {
+        "before": 0.8571428571428571,
+        "after": 0.9375,
+        "edges_before": 787,
+        "edges": 708
+      },
+      "NOMINATED_FOR": {
+        "before": 0.8571428571428571,
+        "after": 0.8832417582417581,
+        "edges_before": 74,
+        "edges": 60
+      },
+      "PERFORMED_AT": {
+        "before": 0.8,
+        "after": 0.8681659170414793,
+        "edges_before": 478,
+        "edges": 348
+      },
+      "PRODUCED_FOR": {
+        "before": 0.9166666666666666,
+        "after": 0.8962962962962961,
+        "edges_before": 12,
+        "edges": 15
+      },
+      "RELEASED": {
+        "before": 0.8857142857142857,
+        "after": 0.9277791116446578,
+        "edges_before": 2979,
+        "edges": 2975
+      },
+      "RENEWED_CONTRACT": {
+        "before": 0.7428571428571429,
+        "after": 0.8880184331797236,
+        "edges_before": 39,
+        "edges": 31
+      },
+      "SIGNED_WITH": {
+        "before": 0.7428571428571429,
+        "after": 0.9169957413859854,
+        "edges_before": 102,
+        "edges": 82
+      },
+      "SUBSIDIARY_OF": {
+        "before": 0.7407407407407407,
+        "after": 0.9774557165861514,
+        "edges_before": 27,
+        "edges": 23
+      },
+      "WON_AWARD": {
+        "before": 0.7714285714285715,
+        "after": 0.9975155279503106,
+        "edges_before": 445,
+        "edges": 368
+      }
+    }
+  }
+}

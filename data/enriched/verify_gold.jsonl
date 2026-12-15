@@ -1,0 +1,506 @@
+{"rel": "ACQUIRED_STAKE", "src": "JYP Entertainment", "dst": "Tencent Music", "label": "0", "answer": "NO", "p": {"YES": 4.461756676689026e-08, "NO": 0.9999684441162262, "REVERSED": 3.151126620706604e-05}}
+{"rel": "ACQUIRED_STAKE", "src": "Ithaca Holdings", "dst": "Big Machine Records", "label": "1", "answer": "YES", "p": {"YES": 0.9999998852791614, "NO": 1.147208386826217e-07, "REVERSED": 0.0}}
+{"rel": "ACQUIRED_STAKE", "src": "Hybe", "dst": "Ithaca Holdings", "label": "1", "answer": "NO", "p": {"YES": 0.16239850209512569, "NO": 0.8302297573752451, "REVERSED": 0.007371740529629211}}
+{"rel": "ACQUIRED_STAKE", "src": "Kakao Entertainment", "dst": "SM Entertainment", "label": "1", "answer": "NO", "p": {"YES": 1.2737945669041837e-05, "NO": 0.9999180872760476, "REVERSED": 6.917477828334246e-05}}
+{"rel": "ACQUIRED_STAKE", "src": "Hybe", "dst": "Source Music", "label": "1", "answer": "YES", "p": {"YES": 0.999998781611956, "NO": 1.1202914426862142e-06, "REVERSED": 9.80966013318939e-08}}
+{"rel": "ACQUIRED_STAKE", "src": "Tencent Music", "dst": "Hybe", "label": "0", "answer": "YES", "p": {"YES": 0.9999999974417433, "NO": 2.558256688612565e-09, "REVERSED": 0.0}}
+{"rel": "ACQUIRED_STAKE", "src": "Hybe", "dst": "KOZ Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999329835837, "NO": 6.701641628873868e-08, "REVERSED": 0.0}}
+{"rel": "ACQUIRED_STAKE", "src": "Hybe", "dst": "Belift Lab", "label": "1", "answer": "YES", "p": {"YES": 0.9999999785947753, "NO": 2.1405224726509983e-08, "REVERSED": 0.0}}
+{"rel": "ACQUIRED_STAKE", "src": "Hybe", "dst": "ADOR", "label": "0", "answer": "NO", "p": {"YES": 3.50289846669542e-06, "NO": 0.9999590996265844, "REVERSED": 3.739747494895302e-05}}
+{"rel": "ACQUIRED_STAKE", "src": "The Black Label", "dst": "YG Entertainment", "label": "0", "answer": "NO", "p": {"YES": 4.803494635340396e-08, "NO": 0.9999996263127939, "REVERSED": 3.2565225972123765e-07}}
+{"rel": "ACQUIRED_STAKE", "src": "Hybe", "dst": "Pledis Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999315992939, "NO": 6.840070611246993e-08, "REVERSED": 0.0}}
+{"rel": "ACQUIRED_STAKE", "src": "Big Hit Music", "dst": "Hybe", "label": "0", "answer": "NO", "p": {"YES": 1.840677878701135e-05, "NO": 0.9991182881124627, "REVERSED": 0.0008633051087501885}}
+{"rel": "ACQUIRED_STAKE", "src": "Pledis Entertainment", "dst": "Hybe", "label": "0", "answer": "NO", "p": {"YES": 1.5018083277607576e-09, "NO": 0.9999999417688114, "REVERSED": 5.6729380339847155e-08}}
+{"rel": "ACQUIRED_STAKE", "src": "Kakao Entertainment", "dst": "Hybe", "label": "0", "answer": "YES", "p": {"YES": 0.9929036687965069, "NO": 0.006664957546774775, "REVERSED": 0.0004313736567182596}}
+{"rel": "ACQUIRED_STAKE", "src": "Big Hit Music", "dst": "Pledis Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9958095088873149, "NO": 0.003734085868724247, "REVERSED": 0.0004564052439609479}}
+{"rel": "ACQUIRED_STAKE", "src": "Hybe", "dst": "SM Entertainment", "label": "0", "answer": "NO", "p": {"YES": 1.753344603142397e-05, "NO": 0.9994195607344012, "REVERSED": 0.0005629058195673952}}
+{"rel": "BRAND_AMBASSADOR", "src": "Jennie", "dst": "Chanel", "label": "1", "answer": "YES", "p": {"YES": 0.9999999885302551, "NO": 1.1469744988327938e-08, "REVERSED": 0.0}}
+{"rel": "BRAND_AMBASSADOR", "src": "Jennie", "dst": "Tamburins", "label": "1", "answer": "NO", "p": {"YES": 0.0018021893611337837, "NO": 0.9981246381152555, "REVERSED": 7.317252361070193e-05}}
+{"rel": "BRAND_AMBASSADOR", "src": "Kendrick Lamar", "dst": "Chanel", "label": "1", "answer": "YES", "p": {"YES": 0.999999996576342, "NO": 3.423658084965262e-09, "REVERSED": 0.0}}
+{"rel": "BRAND_AMBASSADOR", "src": "Kim Soo-hyun", "dst": "Prada", "label": "1", "answer": "YES", "p": {"YES": 0.9987678228588555, "NO": 0.0011574106382137512, "REVERSED": 7.476650293077452e-05}}
+{"rel": "BRAND_AMBASSADOR", "src": "Zoë Kravitz", "dst": "Saint Laurent", "label": "0", "answer": "YES", "p": {"YES": 0.9999999497230806, "NO": 5.027691943936739e-08, "REVERSED": 0.0}}
+{"rel": "BRAND_AMBASSADOR", "src": "Liu Yifei", "dst": "Louis Vuitton", "label": "1", "answer": "NO", "p": {"YES": 0.0045896312378914, "NO": 0.9931715577747059, "REVERSED": 0.0022388109874026093}}
+{"rel": "BRAND_AMBASSADOR", "src": "Jung Kook", "dst": "Calvin Klein", "label": "1", "answer": "YES", "p": {"YES": 0.9999999762013416, "NO": 2.3798658409377386e-08, "REVERSED": 0.0}}
+{"rel": "BRAND_AMBASSADOR", "src": "Jung Kook", "dst": "Chanel Beauty", "label": "1", "answer": "YES", "p": {"YES": 0.9999999950298527, "NO": 4.970147277997363e-09, "REVERSED": 0.0}}
+{"rel": "BRAND_AMBASSADOR", "src": "Jeon Somi", "dst": "Samsung", "label": "0", "answer": "NO", "p": {"YES": 2.303454074426703e-05, "NO": 0.9999154701512345, "REVERSED": 6.149530802125182e-05}}
+{"rel": "BRAND_AMBASSADOR", "src": "Felix", "dst": "Gentle Monster", "label": "1", "answer": "NO", "p": {"YES": 0.4475256840057928, "NO": 0.539092531206375, "REVERSED": 0.013381784787832226}}
+{"rel": "BRAND_AMBASSADOR", "src": "Bobby", "dst": "Bulgari", "label": "0", "answer": "YES", "p": {"YES": 0.9996813565852924, "NO": 0.00031427769136410546, "REVERSED": 4.365723343422356e-06}}
+{"rel": "BRAND_AMBASSADOR", "src": "Rosé", "dst": "Levi's", "label": "1", "answer": "YES", "p": {"YES": 0.9933136888776065, "NO": 0.006644467194725572, "REVERSED": 4.184392766784263e-05}}
+{"rel": "BRAND_AMBASSADOR", "src": "Karina", "dst": "Louis Vuitton", "label": "0", "answer": "NO", "p": {"YES": 0.00015966130806238096, "NO": 0.9996603039621769, "REVERSED": 0.00018003472976066005}}
+{"rel": "BRAND_AMBASSADOR", "src": "Suga", "dst": "Valentino", "label": "1", "answer": "YES", "p": {"YES": 0.9999999769022478, "NO": 2.3097752096585512e-08, "REVERSED": 0.0}}
+{"rel": "BRAND_AMBASSADOR", "src": "Park Bo-gum", "dst": "Celine", "label": "1", "answer": "YES", "p": {"YES": 0.9999588698464771, "NO": 3.9561214228316066e-05, "REVERSED": 1.568939294607706e-06}}
+{"rel": "BRAND_AMBASSADOR", "src": "Stray Kids", "dst": "Hera", "label": "0", "answer": "YES", "p": {"YES": 0.9999999741072122, "NO": 2.5892787734879155e-08, "REVERSED": 0.0}}
+{"rel": "BRAND_AMBASSADOR", "src": "Jennie", "dst": "Chanel Beauty", "label": "0", "answer": "NO", "p": {"YES": 7.279564128859271e-05, "NO": 0.9990934909483022, "REVERSED": 0.000833713410409205}}
+{"rel": "BRAND_AMBASSADOR", "src": "Ol' Dirty Bastard", "dst": "Dolce & Gabbana", "label": "0", "answer": "NO", "p": {"YES": 5.3401038845755575e-09, "NO": 0.9999999897144807, "REVERSED": 4.945415436205818e-09}}
+{"rel": "BRAND_AMBASSADOR", "src": "Jennie", "dst": "Miu Miu", "label": "0", "answer": "YES", "p": {"YES": 0.9999977073671524, "NO": 2.2832703380393764e-06, "REVERSED": 9.36250944099639e-09}}
+{"rel": "BRAND_AMBASSADOR", "src": "Jennie", "dst": "Celine", "label": "0", "answer": "NO", "p": {"YES": 0.05674485071460349, "NO": 0.9310412864648436, "REVERSED": 0.012213862820552908}}
+{"rel": "BRAND_AMBASSADOR", "src": "Minji", "dst": "Chanel", "label": "0", "answer": "YES", "p": {"YES": 0.999999992620343, "NO": 7.379657020738313e-09, "REVERSED": 0.0}}
+{"rel": "BRAND_AMBASSADOR", "src": "Jisoo", "dst": "Dior Beauty", "label": "1", "answer": "NO", "p": {"YES": 0.022006631770942187, "NO": 0.9661637319371196, "REVERSED": 0.011829636291938284}}
+{"rel": "BRAND_AMBASSADOR", "src": "TWS", "dst": "Celine", "label": "1", "answer": "YES", "p": {"YES": 0.9999999899301343, "NO": 1.0069865739192786e-08, "REVERSED": 0.0}}
+{"rel": "BRAND_AMBASSADOR", "src": "EXO", "dst": "Gucci", "label": "0", "answer": "YES", "p": {"YES": 0.701196900513974, "NO": 0.2539768991640775, "REVERSED": 0.044826200321948576}}
+{"rel": "BRAND_AMBASSADOR", "src": "I.N", "dst": "Damiani", "label": "1", "answer": "YES", "p": {"YES": 0.9999999878211953, "NO": 1.217880473367841e-08, "REVERSED": 0.0}}
+{"rel": "BRAND_AMBASSADOR", "src": "Hanni Pham", "dst": "Gucci", "label": "1", "answer": "NO", "p": {"YES": 6.045906963179028e-08, "NO": 0.9999951064762442, "REVERSED": 4.833064686189109e-06}}
+{"rel": "BRAND_AMBASSADOR", "src": "Hyunjin", "dst": "Cartier", "label": "1", "answer": "YES", "p": {"YES": 0.9999998299066234, "NO": 1.7009337671105475e-07, "REVERSED": 0.0}}
+{"rel": "BRAND_AMBASSADOR", "src": "I-dle", "dst": "Miu Miu", "label": "0", "answer": "NO", "p": {"YES": 0.19465163430412583, "NO": 0.7537574475299994, "REVERSED": 0.05159091816587471}}
+{"rel": "BRAND_AMBASSADOR", "src": "Zendaya", "dst": "Valentino", "label": "1", "answer": "YES", "p": {"YES": 0.999999991091861, "NO": 8.908138993779612e-09, "REVERSED": 0.0}}
+{"rel": "BRAND_AMBASSADOR", "src": "Karina", "dst": "Chanel", "label": "1", "answer": "NO", "p": {"YES": 1.8268609639350822e-06, "NO": 0.9999396268578525, "REVERSED": 5.854628118353422e-05}}
+{"rel": "BRAND_AMBASSADOR", "src": "IU", "dst": "Gucci", "label": "1", "answer": "YES", "p": {"YES": 0.9999999843013334, "NO": 1.5698666645276856e-08, "REVERSED": 0.0}}
+{"rel": "BRAND_AMBASSADOR", "src": "Winter", "dst": "Polo Ralph Lauren", "label": "1", "answer": "YES", "p": {"YES": 0.999997409963029, "NO": 2.2641546180807377e-06, "REVERSED": 3.2588235287468276e-07}}
+{"rel": "BRAND_AMBASSADOR", "src": "Joshua Hong", "dst": "Jaeger-LeCoultre", "label": "1", "answer": "YES", "p": {"YES": 0.9999999741529436, "NO": 2.584705635496249e-08, "REVERSED": 0.0}}
+{"rel": "BRAND_AMBASSADOR", "src": "Karina", "dst": "YSL Beauty", "label": "1", "answer": "YES", "p": {"YES": 0.9999934141171999, "NO": 6.585882800153846e-06, "REVERSED": 0.0}}
+{"rel": "BRAND_AMBASSADOR", "src": "Cha Eun-woo", "dst": "Calvin Klein", "label": "1", "answer": "NO", "p": {"YES": 0.4668549832883403, "NO": 0.5228914550061173, "REVERSED": 0.010253561705542322}}
+{"rel": "COLLABORATED_WITH", "src": "Kim Sun-woo", "dst": "Eric", "label": "0", "answer": "NO", "p": {"YES": 2.8643935807001857e-09, "NO": 0.9999995841819395, "REVERSED": 4.1295366689096226e-07}}
+{"rel": "COLLABORATED_WITH", "src": "Le Sserafim", "dst": "BTS", "label": "0", "answer": "YES", "p": {"YES": 0.9999999529960926, "NO": 4.700390741569834e-08, "REVERSED": 0.0}}
+{"rel": "COLLABORATED_WITH", "src": "Blackpink", "dst": "Selena Gomez", "label": "1", "answer": "NO", "p": {"YES": 1.734247943106711e-07, "NO": 0.9999986615047644, "REVERSED": 1.1650704413770572e-06}}
+{"rel": "COLLABORATED_WITH", "src": "Travis Scott", "dst": "Drake", "label": "1", "answer": "NO", "p": {"YES": 0.0016194548256550877, "NO": 0.9920447478904981, "REVERSED": 0.006335797283846738}}
+{"rel": "COLLABORATED_WITH", "src": "Hanhae", "dst": "As One", "label": "1", "answer": "YES", "p": {"YES": 0.9999999519436723, "NO": 4.8056327786344637e-08, "REVERSED": 0.0}}
+{"rel": "COLLABORATED_WITH", "src": "Kim Ji-hun", "dst": "Yook Sung-jae", "label": "0", "answer": "NO", "p": {"YES": 2.0760550309951452e-05, "NO": 0.9995633033688832, "REVERSED": 0.00041593608080678487}}
+{"rel": "COLLABORATED_WITH", "src": "Sam Smith", "dst": "Taeyeon", "label": "1", "answer": "NO", "p": {"YES": 6.5144303479901094e-06, "NO": 0.9996948401315698, "REVERSED": 0.00029864543808217714}}
+{"rel": "COLLABORATED_WITH", "src": "BTS", "dst": "Megan Thee Stallion", "label": "0", "answer": "YES", "p": {"YES": 0.9997009133250339, "NO": 0.0002927921379126934, "REVERSED": 6.294537053415253e-06}}
+{"rel": "COLLABORATED_WITH", "src": "Bobby", "dst": "Kim Jae Hwan", "label": "1", "answer": "YES", "p": {"YES": 0.9999999946789563, "NO": 5.321043665399605e-09, "REVERSED": 0.0}}
+{"rel": "COLLABORATED_WITH", "src": "NewJeans", "dst": "IU", "label": "0", "answer": "NO", "p": {"YES": 2.8902066961020065e-06, "NO": 0.9999605366282558, "REVERSED": 3.657316504808073e-05}}
+{"rel": "COLLABORATED_WITH", "src": "Kep1er", "dst": "Ailee", "label": "0", "answer": "YES", "p": {"YES": 0.9999999883866767, "NO": 1.1613323360402591e-08, "REVERSED": 0.0}}
+{"rel": "COLLABORATED_WITH", "src": "Jessica Jung", "dst": "Blackpink", "label": "0", "answer": "NO", "p": {"YES": 0.0026798437872529216, "NO": 0.967560810797903, "REVERSED": 0.02975934541484401}}
+{"rel": "COLLABORATED_WITH", "src": "Gracie Abrams", "dst": "Taylor Swift", "label": "1", "answer": "YES", "p": {"YES": 0.9999999787688202, "NO": 2.123117975452282e-08, "REVERSED": 0.0}}
+{"rel": "COLLABORATED_WITH", "src": "Winona Ryder", "dst": "Keanu Reeves", "label": "0", "answer": "NO", "p": {"YES": 3.8816229347637315e-08, "NO": 0.9999997516753516, "REVERSED": 2.0950841906716406e-07}}
+{"rel": "COLLABORATED_WITH", "src": "Illit", "dst": "Sunmi", "label": "0", "answer": "YES", "p": {"YES": 0.9379210213919067, "NO": 0.05079199162831495, "REVERSED": 0.011286986979778426}}
+{"rel": "COLLABORATED_WITH", "src": "SZA", "dst": "Drake", "label": "1", "answer": "YES", "p": {"YES": 0.9999999867155689, "NO": 1.3284431140997396e-08, "REVERSED": 0.0}}
+{"rel": "COLLABORATED_WITH", "src": "Ahn Hyo-seop", "dst": "Lee Know", "label": "0", "answer": "NO", "p": {"YES": 7.648016714233822e-09, "NO": 0.999996121281415, "REVERSED": 3.871070568329324e-06}}
+{"rel": "COLLABORATED_WITH", "src": "Bruno Mars", "dst": "Lady Gaga", "label": "1", "answer": "YES", "p": {"YES": 0.985843100830478, "NO": 0.014068391447291526, "REVERSED": 8.85077222304623e-05}}
+{"rel": "COLLABORATED_WITH", "src": "IU", "dst": "Cho Jung-seok", "label": "0", "answer": "NO", "p": {"YES": 5.907103350973871e-06, "NO": 0.9994754522337016, "REVERSED": 0.0005186406629474417}}
+{"rel": "COLLABORATED_WITH", "src": "BTS", "dst": "Jennie", "label": "0", "answer": "NO", "p": {"YES": 1.3183653130637823e-07, "NO": 0.9999809871787454, "REVERSED": 1.888098472337491e-05}}
+{"rel": "COLLABORATED_WITH", "src": "Blackpink", "dst": "Doja Cat", "label": "0", "answer": "YES", "p": {"YES": 0.9887187714265401, "NO": 0.009791730303941282, "REVERSED": 0.0014894982695186742}}
+{"rel": "COLLABORATED_WITH", "src": "Nowz", "dst": "Song Yuqi", "label": "1", "answer": "YES", "p": {"YES": 0.9999999964345383, "NO": 3.5654617165565245e-09, "REVERSED": 0.0}}
+{"rel": "COLLABORATED_WITH", "src": "Cha Eun-woo", "dst": "Lee Seung-gi", "label": "1", "answer": "YES", "p": {"YES": 0.9999999916955912, "NO": 8.304408823534168e-09, "REVERSED": 0.0}}
+{"rel": "COLLABORATED_WITH", "src": "Victoria Song", "dst": "Spice Girls", "label": "0", "answer": "NO", "p": {"YES": 5.5593488588948245e-08, "NO": 0.9999992607230324, "REVERSED": 6.836834790919162e-07}}
+{"rel": "COLLABORATED_WITH", "src": "Hyuna", "dst": "Yong Jun-hyung", "label": "1", "answer": "YES", "p": {"YES": 0.9999999964097054, "NO": 3.5902946179250252e-09, "REVERSED": 0.0}}
+{"rel": "COLLABORATED_WITH", "src": "Bruno Mars", "dst": "Sabrina Carpenter", "label": "0", "answer": "NO", "p": {"YES": 8.244802425476513e-06, "NO": 0.9999598567023156, "REVERSED": 3.1898495258913915e-05}}
+{"rel": "COLLABORATED_WITH", "src": "Ellie Goulding", "dst": "Calvin Harris", "label": "1", "answer": "YES", "p": {"YES": 0.9999999929278949, "NO": 7.072105160628192e-09, "REVERSED": 0.0}}
+{"rel": "COLLABORATED_WITH", "src": "Blackpink", "dst": "Lee Jin", "label": "0", "answer": "NO", "p": {"YES": 2.7300045376860364e-08, "NO": 0.9999985378825297, "REVERSED": 1.4348174249544872e-06}}
+{"rel": "COLLABORATED_WITH", "src": "Fifty Fifty", "dst": "Dua Lipa", "label": "0", "answer": "YES", "p": {"YES": 0.9997902414437185, "NO": 0.00020377499140303296, "REVERSED": 5.983564878430254e-06}}
+{"rel": "COLLABORATED_WITH", "src": "Taylor Swift", "dst": "Rosé", "label": "1", "answer": "YES", "p": {"YES": 0.9999941515374805, "NO": 5.767009914480668e-06, "REVERSED": 8.145260501042668e-08}}
+{"rel": "COLLABORATED_WITH", "src": "Maroon 5", "dst": "Cardi B", "label": "0", "answer": "YES", "p": {"YES": 0.9973825647847938, "NO": 0.002499877690667935, "REVERSED": 0.0001175575245381891}}
+{"rel": "COLLABORATED_WITH", "src": "MJ", "dst": "Yoon Kye-sang", "label": "0", "answer": "NO", "p": {"YES": 3.918725158075974e-09, "NO": 0.9999998427180512, "REVERSED": 1.5336322360486076e-07}}
+{"rel": "COLLABORATED_WITH", "src": "Justin Bieber", "dst": "Sunmi", "label": "0", "answer": "YES", "p": {"YES": 0.6968285323143049, "NO": 0.3013470552771918, "REVERSED": 0.0018244124085032498}}
+{"rel": "COLLABORATED_WITH", "src": "Sean Combs", "dst": "Jay-Z", "label": "1", "answer": "YES", "p": {"YES": 0.9999999489579673, "NO": 5.104203263525365e-08, "REVERSED": 0.0}}
+{"rel": "COLLABORATED_WITH", "src": "Blackpink", "dst": "Taylor Swift", "label": "0", "answer": "NO", "p": {"YES": 1.2230146850051724e-08, "NO": 0.9999989659836525, "REVERSED": 1.02178620074976e-06}}
+{"rel": "DEBUTED_UNDER", "src": "Iz*One", "dst": "Starship Entertainment", "label": "0", "answer": "NO", "p": {"YES": 4.980659049799817e-09, "NO": 0.9999997852530508, "REVERSED": 2.0976629020221572e-07}}
+{"rel": "DEBUTED_UNDER", "src": "Blackpink", "dst": "Hybe", "label": "0", "answer": "YES", "p": {"YES": 0.9999894995201688, "NO": 1.0156237240810871e-05, "REVERSED": 3.442425903637142e-07}}
+{"rel": "DEBUTED_UNDER", "src": "Teddy Park", "dst": "YG Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999996503365284, "NO": 3.4966347161850204e-07, "REVERSED": 0.0}}
+{"rel": "DEBUTED_UNDER", "src": "Tomorrow X Together", "dst": "Big Hit Music", "label": "1", "answer": "NO", "p": {"YES": 0.0027567675244839648, "NO": 0.9927691637478597, "REVERSED": 0.004474068727656371}}
+{"rel": "DEBUTED_UNDER", "src": "Seventeen", "dst": "HYBE Japan", "label": "0", "answer": "NO", "p": {"YES": 7.083792333927327e-05, "NO": 0.9973100843160309, "REVERSED": 0.002619077760629935}}
+{"rel": "DEBUTED_UNDER", "src": "NewJeans", "dst": "ADOR", "label": "0", "answer": "NO", "p": {"YES": 1.0742526080982446e-08, "NO": 0.9999989373117293, "REVERSED": 1.0519457446603121e-06}}
+{"rel": "DEBUTED_UNDER", "src": "Babymonster", "dst": "Hybe", "label": "0", "answer": "YES", "p": {"YES": 0.9999454459966887, "NO": 5.391436894738275e-05, "REVERSED": 6.39634363899263e-07}}
+{"rel": "DEBUTED_UNDER", "src": "BtoB", "dst": "Cube Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999721727848, "NO": 2.7827215293133437e-08, "REVERSED": 0.0}}
+{"rel": "DEBUTED_UNDER", "src": "TWS", "dst": "Pledis Entertainment", "label": "1", "answer": "NO", "p": {"YES": 1.0689753993157765e-07, "NO": 0.9999804911036405, "REVERSED": 1.9401998819493893e-05}}
+{"rel": "DEBUTED_UNDER", "src": "Kim Chaewon", "dst": "Hybe", "label": "1", "answer": "YES", "p": {"YES": 0.999994997100836, "NO": 4.6821704919954175e-06, "REVERSED": 3.2072867201402103e-07}}
+{"rel": "DEBUTED_UNDER", "src": "Jun. K", "dst": "Modhaus", "label": "0", "answer": "YES", "p": {"YES": 0.99716415733948, "NO": 0.0027244963298999354, "REVERSED": 0.000111346330620044}}
+{"rel": "DEBUTED_UNDER", "src": "Zico", "dst": "KOZ Entertainment", "label": "0", "answer": "NO", "p": {"YES": 0.00163985899258794, "NO": 0.9889056207678667, "REVERSED": 0.009454520239545315}}
+{"rel": "DEBUTED_UNDER", "src": "SHINee", "dst": "SM Entertainment", "label": "1", "answer": "NO", "p": {"YES": 0.004169067042794275, "NO": 0.9952790309040385, "REVERSED": 0.000551902053167251}}
+{"rel": "DEBUTED_UNDER", "src": "TO1", "dst": "Mnet", "label": "0", "answer": "YES", "p": {"YES": 0.8023170093215146, "NO": 0.1960468542653051, "REVERSED": 0.0016361364131802815}}
+{"rel": "DEBUTED_UNDER", "src": "Badvillain", "dst": "Big Planet Made", "label": "1", "answer": "YES", "p": {"YES": 0.999994628254374, "NO": 5.363247977134082e-06, "REVERSED": 8.497648869050741e-09}}
+{"rel": "DEBUTED_UNDER", "src": "Taeyeon", "dst": "YG Entertainment", "label": "0", "answer": "NO", "p": {"YES": 0.0010359979522929375, "NO": 0.9973810409913032, "REVERSED": 0.0015829610564038542}}
+{"rel": "DEBUTED_UNDER", "src": "A2O Lite", "dst": "A2O Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999846983372, "NO": 1.5301662878014787e-08, "REVERSED": 0.0}}
+{"rel": "DEBUTED_UNDER", "src": "Riize", "dst": "SM Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9930505521168805, "NO": 0.006938602341233275, "REVERSED": 1.0845541886179526e-05}}
+{"rel": "DEBUTED_UNDER", "src": "AxMxP", "dst": "FNC Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999974867547675, "NO": 2.513245232472092e-06, "REVERSED": 0.0}}
+{"rel": "DEBUTED_UNDER", "src": "Miss A", "dst": "JYP Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999539869506, "NO": 4.601304936159599e-08, "REVERSED": 0.0}}
+{"rel": "DEBUTED_UNDER", "src": "Fifty Fifty", "dst": "Attrakt", "label": "0", "answer": "NO", "p": {"YES": 0.0001237949919447128, "NO": 0.997712889694564, "REVERSED": 0.0021633153134913022}}
+{"rel": "DEBUTED_UNDER", "src": "Jennie", "dst": "Odd Atelier", "label": "0", "answer": "NO", "p": {"YES": 7.283083309774137e-08, "NO": 0.9999941361835387, "REVERSED": 5.790985628155837e-06}}
+{"rel": "DEBUTED_UNDER", "src": "Seunghan", "dst": "SM Entertainment", "label": "1", "answer": "NO", "p": {"YES": 0.0027791192610852476, "NO": 0.9964658443342669, "REVERSED": 0.0007550364046479112}}
+{"rel": "DEBUTED_UNDER", "src": "Iz*One", "dst": "Hybe", "label": "0", "answer": "YES", "p": {"YES": 0.9957113270864236, "NO": 0.0042814214495426415, "REVERSED": 7.251464033703993e-06}}
+{"rel": "DEBUTED_UNDER", "src": "NCT", "dst": "SM Entertainment", "label": "0", "answer": "YES", "p": {"YES": 0.9999520568822078, "NO": 4.778586611273711e-05, "REVERSED": 1.5725167940240146e-07}}
+{"rel": "DEBUTED_UNDER", "src": "BB Girls", "dst": "Brave Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.6522217050898027, "NO": 0.3477084080730512, "REVERSED": 6.988683714609888e-05}}
+{"rel": "DEBUTED_UNDER", "src": "Blackpink", "dst": "London Records", "label": "0", "answer": "NO", "p": {"YES": 4.287809354462477e-09, "NO": 0.9999996233307296, "REVERSED": 3.7238146108905647e-07}}
+{"rel": "DEBUTED_UNDER", "src": "Aespa", "dst": "SM Entertainment", "label": "1", "answer": "NO", "p": {"YES": 0.14199929912672585, "NO": 0.8579306832174897, "REVERSED": 7.001765578439274e-05}}
+{"rel": "DEBUTED_UNDER", "src": "KickFlip", "dst": "JYP Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.995729811085633, "NO": 0.004259480923637273, "REVERSED": 1.0707990729784769e-05}}
+{"rel": "DEBUTED_UNDER", "src": "NiziU", "dst": "JYP Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.999991791175356, "NO": 8.050971491399485e-06, "REVERSED": 1.5785315261360165e-07}}
+{"rel": "DEBUTED_UNDER", "src": "Ourbirthday", "dst": "JYP Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999997297634099, "NO": 2.691653412297344e-07, "REVERSED": 1.0712488745009181e-09}}
+{"rel": "DEBUTED_UNDER", "src": "Illit", "dst": "ADOR", "label": "0", "answer": "NO", "p": {"YES": 2.0024625359958584e-09, "NO": 0.9999998890020089, "REVERSED": 1.0899552865459273e-07}}
+{"rel": "DEBUTED_UNDER", "src": "Yoo Seung-eon", "dst": "Jellyfish Entertainment", "label": "0", "answer": "YES", "p": {"YES": 0.9999999852145824, "NO": 1.4785417522910433e-08, "REVERSED": 0.0}}
+{"rel": "DEBUTED_UNDER", "src": "Blackpink", "dst": "SM Entertainment", "label": "0", "answer": "NO", "p": {"YES": 4.6601802541368225e-06, "NO": 0.9998535809486537, "REVERSED": 0.00014175887109211754}}
+{"rel": "DEBUTED_UNDER", "src": "Candy Shop", "dst": "Brave Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999800698083, "NO": 1.993019168710293e-08, "REVERSED": 0.0}}
+{"rel": "LEFT_COMPANY", "src": "Huh Jiwon", "dst": "Hybe", "label": "0", "answer": "NO", "p": {"YES": 0.00013308417987096296, "NO": 0.999201434282537, "REVERSED": 0.0006654815375919693}}
+{"rel": "LEFT_COMPANY", "src": "Simon Dominic", "dst": "AOMG", "label": "1", "answer": "YES", "p": {"YES": 0.999999991064611, "NO": 8.935389077315366e-09, "REVERSED": 0.0}}
+{"rel": "LEFT_COMPANY", "src": "Twice", "dst": "JYP Entertainment", "label": "0", "answer": "YES", "p": {"YES": 0.9981122179419816, "NO": 0.0018370354519864308, "REVERSED": 5.074660603201708e-05}}
+{"rel": "LEFT_COMPANY", "src": "Jung Kook", "dst": "Hybe", "label": "0", "answer": "NO", "p": {"YES": 4.919634253285894e-06, "NO": 0.9999472144556742, "REVERSED": 4.786591007251165e-05}}
+{"rel": "LEFT_COMPANY", "src": "Jeon Soyeon", "dst": "Cube Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999547313744, "NO": 4.526862560971353e-08, "REVERSED": 0.0}}
+{"rel": "LEFT_COMPANY", "src": "Juri Takahashi", "dst": "Woollim Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999767424866, "NO": 2.3257513415994972e-08, "REVERSED": 0.0}}
+{"rel": "LEFT_COMPANY", "src": "Lee Hi", "dst": "AOMG", "label": "1", "answer": "YES", "p": {"YES": 0.9999999834198361, "NO": 1.6580163882953976e-08, "REVERSED": 0.0}}
+{"rel": "LEFT_COMPANY", "src": "Lisa", "dst": "YG Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999814691976, "NO": 1.8530802387182647e-08, "REVERSED": 0.0}}
+{"rel": "LEFT_COMPANY", "src": "Cho Kyuhyun", "dst": "SM Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999608949768, "NO": 3.9105023173986684e-08, "REVERSED": 0.0}}
+{"rel": "LEFT_COMPANY", "src": "Highlight", "dst": "Cube Entertainment", "label": "1", "answer": "NO", "p": {"YES": 1.7431488192486318e-07, "NO": 0.9999941688778966, "REVERSED": 5.656807221477047e-06}}
+{"rel": "LEFT_COMPANY", "src": "Mark Lee", "dst": "SM Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999630478293, "NO": 3.0932467145435294e-08, "REVERSED": 6.019703513770063e-09}}
+{"rel": "LEFT_COMPANY", "src": "Seola", "dst": "Starship Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999035743886, "NO": 9.386946196117558e-08, "REVERSED": 2.556149496229596e-09}}
+{"rel": "LEFT_COMPANY", "src": "iKon", "dst": "YG Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999179727921, "NO": 8.116475886072025e-08, "REVERSED": 8.624490986737074e-10}}
+{"rel": "LEFT_COMPANY", "src": "Lim Se-jun", "dst": "IST Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999630885656, "NO": 3.691143431986196e-08, "REVERSED": 0.0}}
+{"rel": "LEFT_COMPANY", "src": "Chou Tzuyu", "dst": "JYP Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999808955423, "NO": 1.9104457691610104e-08, "REVERSED": 0.0}}
+{"rel": "LEFT_COMPANY", "src": "Han Yu-jin", "dst": "Yuehua Entertainment", "label": "0", "answer": "YES", "p": {"YES": 0.9967318967953173, "NO": 0.003124159061808072, "REVERSED": 0.0001439441428746954}}
+{"rel": "LEFT_COMPANY", "src": "Kwon Eun-bi", "dst": "Woollim Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999984974774, "NO": 1.5025225421961768e-09, "REVERSED": 0.0}}
+{"rel": "LEFT_COMPANY", "src": "Lee Hyun", "dst": "ADOR", "label": "0", "answer": "NO", "p": {"YES": 4.611931636674164e-08, "NO": 0.9999945132252982, "REVERSED": 5.440655385410782e-06}}
+{"rel": "LEFT_COMPANY", "src": "Jun Hyo-seong", "dst": "TS Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999804749088, "NO": 1.9525091194839515e-08, "REVERSED": 0.0}}
+{"rel": "LEFT_COMPANY", "src": "Lee Taemin", "dst": "SM Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999870459461, "NO": 1.2954053933937947e-08, "REVERSED": 0.0}}
+{"rel": "LEFT_COMPANY", "src": "Lee Seung-gi", "dst": "Big Planet Made", "label": "1", "answer": "YES", "p": {"YES": 0.999999993890904, "NO": 6.109096005807566e-09, "REVERSED": 0.0}}
+{"rel": "LEFT_COMPANY", "src": "Han Seung-woo", "dst": "IST Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999966088746, "NO": 3.391125395934396e-09, "REVERSED": 0.0}}
+{"rel": "LEFT_COMPANY", "src": "Yeri", "dst": "SM Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999996809478581, "NO": 2.8704373316066886e-07, "REVERSED": 3.2008408821429506e-08}}
+{"rel": "LEFT_COMPANY", "src": "2NE1", "dst": "YG Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999608806954, "NO": 3.911930459362151e-08, "REVERSED": 0.0}}
+{"rel": "LEFT_COMPANY", "src": "Heo Young-ji", "dst": "DSP Media", "label": "1", "answer": "YES", "p": {"YES": 0.9999999318045152, "NO": 6.819548479801134e-08, "REVERSED": 0.0}}
+{"rel": "LEFT_COMPANY", "src": "I.O.I", "dst": "MNH Entertainment", "label": "0", "answer": "YES", "p": {"YES": 0.5661701118970148, "NO": 0.4223472454344305, "REVERSED": 0.011482642668554616}}
+{"rel": "LEFT_COMPANY", "src": "Seungri", "dst": "YG Entertainment", "label": "0", "answer": "NO", "p": {"YES": 0.0017598066218963274, "NO": 0.997659907200205, "REVERSED": 0.0005802861778986305}}
+{"rel": "LEFT_COMPANY", "src": "Lee Jin-hyuk", "dst": "TOP Media", "label": "1", "answer": "YES", "p": {"YES": 0.9999991088874706, "NO": 7.387257133741888e-07, "REVERSED": 1.5238681602753762e-07}}
+{"rel": "LEFT_COMPANY", "src": "Hyuna", "dst": "Cube Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.999999666840293, "NO": 3.1117713073946313e-07, "REVERSED": 2.1982576233072983e-08}}
+{"rel": "LEFT_COMPANY", "src": "Tiffany Young", "dst": "SM Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999998822183979, "NO": 1.1561420579728682e-07, "REVERSED": 2.167396293040275e-09}}
+{"rel": "LEFT_COMPANY", "src": "The Boyz", "dst": "IST Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999963557759, "NO": 3.644224087097553e-09, "REVERSED": 0.0}}
+{"rel": "LEFT_COMPANY", "src": "Kwon Eun-bin", "dst": "Cube Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999941460158, "NO": 5.853984161913035e-09, "REVERSED": 0.0}}
+{"rel": "LEFT_COMPANY", "src": "Lee Taemin", "dst": "BPM Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999529369047, "NO": 4.706309526067221e-08, "REVERSED": 0.0}}
+{"rel": "LEFT_COMPANY", "src": "BigBang", "dst": "YG Entertainment", "label": "0", "answer": "YES", "p": {"YES": 0.9982631202952373, "NO": 0.001688604290040357, "REVERSED": 4.8275414722256646e-05}}
+{"rel": "LEFT_COMPANY", "src": "Park Ji-hyo", "dst": "JYP Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999491275936, "NO": 5.087240640164144e-08, "REVERSED": 0.0}}
+{"rel": "LEFT_GROUP", "src": "Hyeran", "dst": "BB Girls", "label": "1", "answer": "YES", "p": {"YES": 0.9999999892065694, "NO": 1.079343054052572e-08, "REVERSED": 0.0}}
+{"rel": "LEFT_GROUP", "src": "Mickey Madden", "dst": "Maroon 5", "label": "1", "answer": "YES", "p": {"YES": 0.999999992858109, "NO": 7.141890922113975e-09, "REVERSED": 0.0}}
+{"rel": "LEFT_GROUP", "src": "Jinha", "dst": "Tri.be", "label": "1", "answer": "YES", "p": {"YES": 0.999999991275725, "NO": 8.724274960581276e-09, "REVERSED": 0.0}}
+{"rel": "LEFT_GROUP", "src": "Jessica Jung", "dst": "Girls' Generation", "label": "1", "answer": "YES", "p": {"YES": 0.999999802542912, "NO": 1.8966021334910224e-07, "REVERSED": 7.796874639716498e-09}}
+{"rel": "LEFT_GROUP", "src": "Moon Tae-il", "dst": "NCT", "label": "1", "answer": "YES", "p": {"YES": 0.9999999882689518, "NO": 1.173104828512048e-08, "REVERSED": 0.0}}
+{"rel": "LEFT_GROUP", "src": "Ryu Hwa-young", "dst": "T-ara", "label": "0", "answer": "NO", "p": {"YES": 0.0040939578479905, "NO": 0.9950264679928239, "REVERSED": 0.0008795741591855779}}
+{"rel": "LEFT_GROUP", "src": "Suga", "dst": "BTS", "label": "0", "answer": "NO", "p": {"YES": 4.602649636835706e-09, "NO": 0.9999998160890311, "REVERSED": 1.7930831923354027e-07}}
+{"rel": "LEFT_GROUP", "src": "Ahyeon", "dst": "Babymonster", "label": "0", "answer": "NO", "p": {"YES": 5.241876498956992e-07, "NO": 0.9999891815391785, "REVERSED": 1.0294273171620373e-05}}
+{"rel": "LEFT_GROUP", "src": "Park Bom", "dst": "2NE1", "label": "1", "answer": "YES", "p": {"YES": 0.9999999962115971, "NO": 3.788402955520568e-09, "REVERSED": 0.0}}
+{"rel": "LEFT_GROUP", "src": "Bang Ye-dam", "dst": "Treasure", "label": "1", "answer": "YES", "p": {"YES": 0.9999999958632727, "NO": 4.13672727210624e-09, "REVERSED": 0.0}}
+{"rel": "LEFT_GROUP", "src": "Seungri", "dst": "BigBang", "label": "1", "answer": "YES", "p": {"YES": 0.9999999935104164, "NO": 6.48958371582306e-09, "REVERSED": 0.0}}
+{"rel": "LEFT_GROUP", "src": "Zayn Malik", "dst": "One Direction", "label": "1", "answer": "YES", "p": {"YES": 0.9999999900917778, "NO": 9.908222233202055e-09, "REVERSED": 0.0}}
+{"rel": "LEFT_GROUP", "src": "Cha Eun-woo", "dst": "Astro", "label": "0", "answer": "NO", "p": {"YES": 0.00017439515845342848, "NO": 0.9993668913559783, "REVERSED": 0.00045871348556820855}}
+{"rel": "LEFT_GROUP", "src": "Lay", "dst": "EXO", "label": "1", "answer": "YES", "p": {"YES": 0.9999965739599, "NO": 2.8724383693410485e-06, "REVERSED": 5.536017306791457e-07}}
+{"rel": "LEFT_GROUP", "src": "Heeseung", "dst": "Enhypen", "label": "1", "answer": "YES", "p": {"YES": 0.9999999685690061, "NO": 3.143099400512262e-08, "REVERSED": 0.0}}
+{"rel": "LEFT_GROUP", "src": "B.I", "dst": "iKon", "label": "1", "answer": "YES", "p": {"YES": 0.9999999903309145, "NO": 9.669085513527534e-09, "REVERSED": 0.0}}
+{"rel": "LEFT_GROUP", "src": "T.O.P", "dst": "BigBang", "label": "1", "answer": "YES", "p": {"YES": 0.9999995305232471, "NO": 4.441038625899475e-07, "REVERSED": 2.5372890301556027e-08}}
+{"rel": "LEFT_GROUP", "src": "Jini", "dst": "Nmixx", "label": "1", "answer": "YES", "p": {"YES": 0.9999999975827896, "NO": 2.4172105096871687e-09, "REVERSED": 0.0}}
+{"rel": "LEFT_GROUP", "src": "Soojin", "dst": "I-dle", "label": "1", "answer": "YES", "p": {"YES": 0.9999997600195755, "NO": 2.339904189762719e-07, "REVERSED": 5.9900055236983386e-09}}
+{"rel": "LEFT_GROUP", "src": "Yong Jun-hyung", "dst": "Highlight", "label": "1", "answer": "YES", "p": {"YES": 0.9999999917196349, "NO": 8.280365015650114e-09, "REVERSED": 0.0}}
+{"rel": "LEFT_GROUP", "src": "Rosé", "dst": "Blackpink", "label": "0", "answer": "NO", "p": {"YES": 5.709048442304481e-08, "NO": 0.9999941745794245, "REVERSED": 5.768330091099747e-06}}
+{"rel": "LEFT_GROUP", "src": "Ju Hak-nyeon", "dst": "The Boyz", "label": "1", "answer": "YES", "p": {"YES": 0.9999999969312124, "NO": 3.068787578608663e-09, "REVERSED": 0.0}}
+{"rel": "LEFT_GROUP", "src": "Minzy", "dst": "2NE1", "label": "1", "answer": "YES", "p": {"YES": 0.9999999976602731, "NO": 2.3397268375860423e-09, "REVERSED": 0.0}}
+{"rel": "LEFT_GROUP", "src": "Yoo Seung-eon", "dst": "Evnne", "label": "1", "answer": "YES", "p": {"YES": 0.999999874434037, "NO": 1.2384516356800573e-07, "REVERSED": 1.7207993041774812e-09}}
+{"rel": "LEFT_GROUP", "src": "Seunghan", "dst": "Riize", "label": "1", "answer": "YES", "p": {"YES": 0.9999999977173604, "NO": 2.282639621825206e-09, "REVERSED": 0.0}}
+{"rel": "LEFT_GROUP", "src": "Lucas", "dst": "NCT", "label": "1", "answer": "YES", "p": {"YES": 0.9999999595014556, "NO": 4.049854441709747e-08, "REVERSED": 0.0}}
+{"rel": "LEFT_GROUP", "src": "Geri Halliwell", "dst": "Spice Girls", "label": "1", "answer": "YES", "p": {"YES": 0.9999999870845172, "NO": 1.2915482781864494e-08, "REVERSED": 0.0}}
+{"rel": "LEFT_GROUP", "src": "Shin Ji-min", "dst": "AOA", "label": "0", "answer": "YES", "p": {"YES": 0.99999759077893, "NO": 2.3597038422656547e-06, "REVERSED": 4.951722768419006e-08}}
+{"rel": "LEFT_GROUP", "src": "Dawn", "dst": "Pentagon", "label": "1", "answer": "YES", "p": {"YES": 0.9999999938346323, "NO": 6.165367652824346e-09, "REVERSED": 0.0}}
+{"rel": "LEFT_GROUP", "src": "Sooyoung", "dst": "Girls' Generation", "label": "0", "answer": "NO", "p": {"YES": 1.516320889438924e-08, "NO": 0.9999998252026601, "REVERSED": 1.5963413101500538e-07}}
+{"rel": "LEFT_GROUP", "src": "Huang Zitao", "dst": "EXO", "label": "1", "answer": "YES", "p": {"YES": 0.9999997882244887, "NO": 2.0985690919166692e-07, "REVERSED": 1.918602250796282e-09}}
+{"rel": "LEGAL_ACTION", "src": "Min Hee-jin", "dst": "Belift Lab", "label": "1", "answer": "YES", "p": {"YES": 0.9999999776797579, "NO": 2.2320242084940598e-08, "REVERSED": 0.0}}
+{"rel": "LEGAL_ACTION", "src": "Kwon Eun-bi", "dst": "Wooah", "label": "0", "answer": "NO", "p": {"YES": 0.0, "NO": 1.0, "REVERSED": 0.0}}
+{"rel": "LEGAL_ACTION", "src": "Hybe", "dst": "ADOR", "label": "0", "answer": "NO", "p": {"YES": 0.006435756928635409, "NO": 0.9676949961739778, "REVERSED": 0.025869246897386847}}
+{"rel": "LEGAL_ACTION", "src": "Hybe", "dst": "SM Entertainment", "label": "0", "answer": "NO", "p": {"YES": 3.3511622389221905e-05, "NO": 0.999787932734145, "REVERSED": 0.00017855564346572564}}
+{"rel": "LEGAL_ACTION", "src": "Han Geng", "dst": "SM Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999973282282, "NO": 2.671771837919308e-09, "REVERSED": 0.0}}
+{"rel": "LEGAL_ACTION", "src": "SM Entertainment", "dst": "Riize", "label": "0", "answer": "YES", "p": {"YES": 0.9936202236673574, "NO": 0.006228257885957304, "REVERSED": 0.0001515184466853589}}
+{"rel": "LEGAL_ACTION", "src": "G-Dragon", "dst": "Kim Soo-hyun", "label": "0", "answer": "NO", "p": {"YES": 8.642045015922607e-08, "NO": 0.9999993769093157, "REVERSED": 5.366702341080206e-07}}
+{"rel": "LEGAL_ACTION", "src": "Hanni Pham", "dst": "ADOR", "label": "0", "answer": "YES", "p": {"YES": 0.9999975201936246, "NO": 2.370436077045533e-06, "REVERSED": 1.093702983181226e-07}}
+{"rel": "LEGAL_ACTION", "src": "Danielle", "dst": "Min Hee-jin", "label": "0", "answer": "YES", "p": {"YES": 0.9999996603993548, "NO": 3.370790046546032e-07, "REVERSED": 2.5216404484914816e-09}}
+{"rel": "LEGAL_ACTION", "src": "SM Entertainment", "dst": "Chen", "label": "1", "answer": "YES", "p": {"YES": 0.9999999915930686, "NO": 8.406931373901105e-09, "REVERSED": 0.0}}
+{"rel": "LEGAL_ACTION", "src": "Lee Seung-gi", "dst": "Byun Baek-hyun", "label": "0", "answer": "NO", "p": {"YES": 1.0357029573069643e-07, "NO": 0.9998798426260128, "REVERSED": 0.00012005380369141764}}
+{"rel": "LEGAL_ACTION", "src": "Xiumin", "dst": "SM Entertainment", "label": "1", "answer": "NO", "p": {"YES": 0.0031445454356336397, "NO": 0.9961428655588318, "REVERSED": 0.0007125890055345055}}
+{"rel": "LEGAL_ACTION", "src": "SM Entertainment", "dst": "Exo-CBX", "label": "1", "answer": "YES", "p": {"YES": 0.9999999972916312, "NO": 2.7083687551885254e-09, "REVERSED": 0.0}}
+{"rel": "LEGAL_ACTION", "src": "Park Yoo-chun", "dst": "SM Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9938130511906874, "NO": 0.006123895879974874, "REVERSED": 6.305292933765707e-05}}
+{"rel": "LEGAL_ACTION", "src": "ADOR", "dst": "NewJeans", "label": "1", "answer": "YES", "p": {"YES": 0.999999990912941, "NO": 9.087058987319835e-09, "REVERSED": 0.0}}
+{"rel": "LEGAL_ACTION", "src": "Byun Baek-hyun", "dst": "SM Entertainment", "label": "1", "answer": "NO", "p": {"YES": 0.010299574828800392, "NO": 0.9854867503793534, "REVERSED": 0.004213674791846148}}
+{"rel": "LEGAL_ACTION", "src": "Madonna", "dst": "Live Nation", "label": "0", "answer": "NO", "p": {"YES": 0.00015716907769249867, "NO": 0.9998163645905993, "REVERSED": 2.646633170814528e-05}}
+{"rel": "LEGAL_ACTION", "src": "Hybe", "dst": "Min Hee-jin", "label": "1", "answer": "YES", "p": {"YES": 0.999999996421621, "NO": 3.5783790938566437e-09, "REVERSED": 0.0}}
+{"rel": "LEGAL_ACTION", "src": "Chen", "dst": "SM Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999582781707, "NO": 4.172182931733476e-08, "REVERSED": 0.0}}
+{"rel": "LEGAL_ACTION", "src": "Lee Byung-hun", "dst": "GLAM", "label": "0", "answer": "YES", "p": {"YES": 0.9999878677656562, "NO": 9.448398766681712e-06, "REVERSED": 2.6838355770857983e-06}}
+{"rel": "LEGAL_ACTION", "src": "NewJeans", "dst": "Hybe", "label": "1", "answer": "YES", "p": {"YES": 0.9999999940327718, "NO": 5.967228159604781e-09, "REVERSED": 0.0}}
+{"rel": "LEGAL_ACTION", "src": "NewJeans", "dst": "Min Hee-jin", "label": "0", "answer": "NO", "p": {"YES": 4.59840209137074e-09, "NO": 0.9999999006522541, "REVERSED": 9.47493438108502e-08}}
+{"rel": "LEGAL_ACTION", "src": "INB100", "dst": "SM Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999905753185, "NO": 9.424681450772339e-09, "REVERSED": 0.0}}
+{"rel": "LEGAL_ACTION", "src": "Rosé", "dst": "Jennie", "label": "0", "answer": "NO", "p": {"YES": 7.454609871615907e-10, "NO": 0.9999999992545391, "REVERSED": 0.0}}
+{"rel": "LEGAL_ACTION", "src": "Fantasy Boys", "dst": "PocketDol Studio", "label": "1", "answer": "YES", "p": {"YES": 0.9999999959408601, "NO": 4.059139928109116e-09, "REVERSED": 0.0}}
+{"rel": "LEGAL_ACTION", "src": "Fifty Fifty", "dst": "Attrakt", "label": "1", "answer": "YES", "p": {"YES": 0.9999999969243448, "NO": 3.0756551209304486e-09, "REVERSED": 0.0}}
+{"rel": "LEGAL_ACTION", "src": "Drake", "dst": "Universal Music Group", "label": "1", "answer": "YES", "p": {"YES": 0.9999025975450584, "NO": 9.692595324956931e-05, "REVERSED": 4.7650169208966517e-07}}
+{"rel": "LEGAL_ACTION", "src": "Park Bom", "dst": "YG Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999838384477, "NO": 1.616155232638566e-08, "REVERSED": 0.0}}
+{"rel": "LEGAL_ACTION", "src": "Lisa", "dst": "Lee Young-ji", "label": "0", "answer": "NO", "p": {"YES": 1.7556412250247095e-09, "NO": 0.9999999582278785, "REVERSED": 4.001648022653338e-08}}
+{"rel": "LEGAL_ACTION", "src": "Danielle", "dst": "ADOR", "label": "1", "answer": "YES", "p": {"YES": 0.9038255429082482, "NO": 0.09572129821207703, "REVERSED": 0.00045315887967471594}}
+{"rel": "LEGAL_ACTION", "src": "YG Entertainment", "dst": "B.I", "label": "0", "answer": "NO", "p": {"YES": 2.709199628076681e-07, "NO": 0.999998850356241, "REVERSED": 8.787237962585936e-07}}
+{"rel": "LEGAL_ACTION", "src": "Belift Lab", "dst": "ADOR", "label": "0", "answer": "YES", "p": {"YES": 0.999999988661538, "NO": 1.1338461997671573e-08, "REVERSED": 0.0}}
+{"rel": "LEGAL_ACTION", "src": "Jennie", "dst": "Odd Atelier", "label": "0", "answer": "NO", "p": {"YES": 3.106082707644975e-07, "NO": 0.9999927173709146, "REVERSED": 6.972020814661272e-06}}
+{"rel": "LEGAL_ACTION", "src": "Kang Daniel", "dst": "Konnect Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999792242059, "NO": 2.0775794152674086e-08, "REVERSED": 0.0}}
+{"rel": "LEGAL_ACTION", "src": "Universal Music Group", "dst": "Drake", "label": "0", "answer": "NO", "p": {"YES": 2.0747166440313648e-07, "NO": 0.9999928312973057, "REVERSED": 6.961231029900078e-06}}
+{"rel": "MEMBER_OF", "src": "Ji Su-yeon", "dst": "Weki Meki", "label": "1", "answer": "NO", "p": {"YES": 1.1624334786188795e-06, "NO": 0.9999949750187109, "REVERSED": 3.8625478104491e-06}}
+{"rel": "MEMBER_OF", "src": "Lee Seok-min", "dst": "Seventeen", "label": "1", "answer": "NO", "p": {"YES": 1.8263748875597798e-06, "NO": 0.9994805442627445, "REVERSED": 0.0005176293623679474}}
+{"rel": "MEMBER_OF", "src": "Kang Chan-hee", "dst": "SF9", "label": "0", "answer": "NO", "p": {"YES": 1.2970615313867964e-05, "NO": 0.9992464397550554, "REVERSED": 0.0007405896296306712}}
+{"rel": "MEMBER_OF", "src": "Lee Gi-kwang", "dst": "Highlight", "label": "1", "answer": "NO", "p": {"YES": 2.386859980394449e-05, "NO": 0.9985684384109869, "REVERSED": 0.0014076929892091602}}
+{"rel": "MEMBER_OF", "src": "Shotaro Osaki", "dst": "Riize", "label": "1", "answer": "NO", "p": {"YES": 4.354342086128037e-06, "NO": 0.9993044886363427, "REVERSED": 0.000691157021571173}}
+{"rel": "MEMBER_OF", "src": "Zuho", "dst": "SF9", "label": "1", "answer": "NO", "p": {"YES": 6.833797316611228e-07, "NO": 0.9999708282163802, "REVERSED": 2.8488403888204737e-05}}
+{"rel": "MEMBER_OF", "src": "Ahn Daniel", "dst": "Teen Top", "label": "0", "answer": "NO", "p": {"YES": 0.0021883874319686505, "NO": 0.9954381721335175, "REVERSED": 0.002373440434513904}}
+{"rel": "MEMBER_OF", "src": "Haechan", "dst": "NCT", "label": "1", "answer": "NO", "p": {"YES": 0.0012749712884137668, "NO": 0.9794503756480496, "REVERSED": 0.019274653063536623}}
+{"rel": "MEMBER_OF", "src": "Lee Byung-hun", "dst": "GLAM", "label": "0", "answer": "NO", "p": {"YES": 9.176553566315422e-09, "NO": 0.9999976710862215, "REVERSED": 2.319737224916831e-06}}
+{"rel": "MEMBER_OF", "src": "Jo Se-rim", "dst": "Everglow", "label": "1", "answer": "NO", "p": {"YES": 4.098375032591201e-07, "NO": 0.9999536607172151, "REVERSED": 4.5929445281557564e-05}}
+{"rel": "MEMBER_OF", "src": "Kim Da-hyun", "dst": "Twice", "label": "1", "answer": "NO", "p": {"YES": 3.281044172053172e-07, "NO": 0.9995783543412994, "REVERSED": 0.0004213175542834312}}
+{"rel": "MEMBER_OF", "src": "Sean Combs", "dst": "BTS", "label": "0", "answer": "NO", "p": {"YES": 4.077303204748125e-09, "NO": 0.9999979690961533, "REVERSED": 2.0268265434640204e-06}}
+{"rel": "MEMBER_OF", "src": "Minji", "dst": "NewJeans", "label": "1", "answer": "NO", "p": {"YES": 2.1727542478928433e-08, "NO": 0.9999935816412651, "REVERSED": 6.396631192458983e-06}}
+{"rel": "MEMBER_OF", "src": "Kim Seok-jin", "dst": "BTS", "label": "1", "answer": "YES", "p": {"YES": 0.9999784032598609, "NO": 2.1509655154375602e-05, "REVERSED": 8.708498483791008e-08}}
+{"rel": "MEMBER_OF", "src": "Jiwoo", "dst": "Nmixx", "label": "1", "answer": "NO", "p": {"YES": 2.2804927358040905e-06, "NO": 0.9988243780456377, "REVERSED": 0.001173341461626474}}
+{"rel": "MEMBER_OF", "src": "Kim Lip", "dst": "Loona", "label": "1", "answer": "YES", "p": {"YES": 0.99887035484559, "NO": 0.0011007363072161691, "REVERSED": 2.89088471939432e-05}}
+{"rel": "MEMBER_OF", "src": "Bang Yong-guk", "dst": "B.A.P", "label": "1", "answer": "NO", "p": {"YES": 2.4819535458705905e-07, "NO": 0.9999763566245479, "REVERSED": 2.339518009745629e-05}}
+{"rel": "MEMBER_OF", "src": "Nancy", "dst": "Momoland", "label": "1", "answer": "NO", "p": {"YES": 0.0006619028462118041, "NO": 0.9939822326144929, "REVERSED": 0.005355864539295315}}
+{"rel": "MEMBER_OF", "src": "Heejin", "dst": "Loona", "label": "1", "answer": "NO", "p": {"YES": 0.018629147650804707, "NO": 0.9774507247653977, "REVERSED": 0.00392012758379763}}
+{"rel": "MEMBER_OF", "src": "Sui", "dst": "KiiiKiii", "label": "1", "answer": "NO", "p": {"YES": 1.3648534443450392e-08, "NO": 0.9999953904753635, "REVERSED": 4.595876102041074e-06}}
+{"rel": "MEMBER_OF", "src": "Jung Yong-hwa", "dst": "CNBLUE", "label": "1", "answer": "NO", "p": {"YES": 6.5401701740762415e-06, "NO": 0.999750667676957, "REVERSED": 0.00024279215286896052}}
+{"rel": "MEMBER_OF", "src": "Nam Tae-hyun", "dst": "Winner", "label": "1", "answer": "NO", "p": {"YES": 0.03957963655338138, "NO": 0.9017046475734676, "REVERSED": 0.05871571587315111}}
+{"rel": "MEMBER_OF", "src": "Kwon Na-ra", "dst": "Hello Venus", "label": "1", "answer": "NO", "p": {"YES": 2.4452306244969386e-06, "NO": 0.999788730159216, "REVERSED": 0.00020882461015957085}}
+{"rel": "MEMBER_OF", "src": "So Jung-hwan", "dst": "Treasure", "label": "1", "answer": "NO", "p": {"YES": 4.6624047917236264e-07, "NO": 0.9999896501244222, "REVERSED": 9.883635098602764e-06}}
+{"rel": "MEMBER_OF", "src": "John Lennon", "dst": "The Beatles", "label": "1", "answer": "YES", "p": {"YES": 0.9999989034402007, "NO": 1.0897634323735714e-06, "REVERSED": 6.79636689241833e-09}}
+{"rel": "MEMBER_OF", "src": "Yuki", "dst": "Purple Kiss", "label": "1", "answer": "YES", "p": {"YES": 0.9999908867744732, "NO": 8.749940979233584e-06, "REVERSED": 3.6328454750973885e-07}}
+{"rel": "MEMBER_OF", "src": "Kim Do-yeon", "dst": "Weki Meki", "label": "1", "answer": "NO", "p": {"YES": 4.175626404022249e-08, "NO": 0.9999880622869595, "REVERSED": 1.1895956776445544e-05}}
+{"rel": "MEMBER_OF", "src": "Park Jin-young", "dst": "Got7", "label": "1", "answer": "NO", "p": {"YES": 1.1277939226861395e-06, "NO": 0.999943248823158, "REVERSED": 5.5623382919355776e-05}}
+{"rel": "MEMBER_OF", "src": "Lee Seung-hyub", "dst": "N.Flying", "label": "1", "answer": "NO", "p": {"YES": 1.7287619936972378e-08, "NO": 0.9999918451455283, "REVERSED": 8.137566851791738e-06}}
+{"rel": "MEMBER_OF", "src": "Park Hyo-shin", "dst": "Lovelyz", "label": "0", "answer": "NO", "p": {"YES": 4.61968076955661e-07, "NO": 0.999941160895149, "REVERSED": 5.83771367741209e-05}}
+{"rel": "MEMBER_OF", "src": "Melanie Brown", "dst": "Spice Girls", "label": "1", "answer": "YES", "p": {"YES": 0.9999590163687851, "NO": 3.986772996127337e-05, "REVERSED": 1.1159012535594938e-06}}
+{"rel": "MEMBER_OF", "src": "Park Hyung-sik", "dst": "ZE:A", "label": "1", "answer": "NO", "p": {"YES": 3.981870134205636e-06, "NO": 0.9994313431211977, "REVERSED": 0.0005646750086681243}}
+{"rel": "MEMBER_OF", "src": "Eun Ji-won", "dst": "Sechs Kies", "label": "1", "answer": "NO", "p": {"YES": 1.8847034939706687e-08, "NO": 0.9999941756135314, "REVERSED": 5.805539433615223e-06}}
+{"rel": "MEMBER_OF", "src": "Gaeul", "dst": "Ive", "label": "1", "answer": "YES", "p": {"YES": 0.9999856822895528, "NO": 1.3721221512067159e-05, "REVERSED": 5.964889351893368e-07}}
+{"rel": "MEMBER_OF", "src": "Lee Hye-ri", "dst": "Girl's Day", "label": "1", "answer": "NO", "p": {"YES": 3.9068081540478124e-08, "NO": 0.9999984139154446, "REVERSED": 1.5470164738656333e-06}}
+{"rel": "NOMINATED_FOR", "src": "Bonnie Tyler", "dst": "Grammy Awards", "label": "1", "answer": "YES", "p": {"YES": 0.9999997831163315, "NO": 2.151824286778129e-07, "REVERSED": 1.7012397929124588e-09}}
+{"rel": "NOMINATED_FOR", "src": "John Legend", "dst": "Grammy Awards", "label": "0", "answer": "YES", "p": {"YES": 0.9997034101275758, "NO": 0.00029351597185173754, "REVERSED": 3.073900572390354e-06}}
+{"rel": "NOMINATED_FOR", "src": "KATSEYE", "dst": "MTV Video Music Awards", "label": "1", "answer": "YES", "p": {"YES": 0.9999998399835336, "NO": 1.5788816422059573e-07, "REVERSED": 2.1283021247294024e-09}}
+{"rel": "NOMINATED_FOR", "src": "Lee Hye-ri", "dst": "Daesang", "label": "1", "answer": "YES", "p": {"YES": 0.9999999941783477, "NO": 5.821652234720756e-09, "REVERSED": 0.0}}
+{"rel": "NOMINATED_FOR", "src": "Fifty Fifty", "dst": "MTV Video Music Awards", "label": "1", "answer": "YES", "p": {"YES": 0.9999999632666923, "NO": 3.673330765855394e-08, "REVERSED": 0.0}}
+{"rel": "NOMINATED_FOR", "src": "Sean Combs", "dst": "Grammy Awards", "label": "1", "answer": "YES", "p": {"YES": 0.9999731503084982, "NO": 2.6676034556884596e-05, "REVERSED": 1.7365694493669209e-07}}
+{"rel": "NOMINATED_FOR", "src": "Rosé", "dst": "Grammy Awards", "label": "1", "answer": "YES", "p": {"YES": 0.9999999942068509, "NO": 5.7931490056044395e-09, "REVERSED": 0.0}}
+{"rel": "NOMINATED_FOR", "src": "Jisoo", "dst": "Daesang", "label": "1", "answer": "YES", "p": {"YES": 0.9985455242788329, "NO": 0.0014211225168016116, "REVERSED": 3.335320436548944e-05}}
+{"rel": "NOMINATED_FOR", "src": "Barbra Streisand", "dst": "Grammy Awards", "label": "1", "answer": "YES", "p": {"YES": 0.5555252504908129, "NO": 0.44086046660829353, "REVERSED": 0.003614282900893587}}
+{"rel": "NOMINATED_FOR", "src": "Charlie Puth", "dst": "Grammy Awards", "label": "1", "answer": "NO", "p": {"YES": 9.674534318898623e-08, "NO": 0.9999991948343643, "REVERSED": 7.084202925591299e-07}}
+{"rel": "NOMINATED_FOR", "src": "Katy Perry", "dst": "Grammy Awards", "label": "1", "answer": "YES", "p": {"YES": 0.9982644206833077, "NO": 0.0017341191548956888, "REVERSED": 1.4601617966902274e-06}}
+{"rel": "NOMINATED_FOR", "src": "Bruno Mars", "dst": "Grammy Awards", "label": "1", "answer": "YES", "p": {"YES": 0.999999963690323, "NO": 3.630967704304954e-08, "REVERSED": 0.0}}
+{"rel": "NOMINATED_FOR", "src": "KATSEYE", "dst": "Grammy Awards", "label": "1", "answer": "YES", "p": {"YES": 0.9939177012833567, "NO": 0.006052000311342647, "REVERSED": 3.0298405300691663e-05}}
+{"rel": "NOMINATED_FOR", "src": "Drake", "dst": "Grammy Awards", "label": "1", "answer": "NO", "p": {"YES": 0.0014860887295321894, "NO": 0.9945596837707842, "REVERSED": 0.003954227499683571}}
+{"rel": "NOMINATED_FOR", "src": "Blackpink", "dst": "Grammy Awards", "label": "0", "answer": "YES", "p": {"YES": 0.9338794365218228, "NO": 0.05815151024626667, "REVERSED": 0.007969053231910486}}
+{"rel": "NOMINATED_FOR", "src": "Jimin", "dst": "MTV Video Music Awards", "label": "1", "answer": "YES", "p": {"YES": 0.9999999437810017, "NO": 5.6218998253293035e-08, "REVERSED": 0.0}}
+{"rel": "NOMINATED_FOR", "src": "Fifty Fifty", "dst": "Grammy Awards", "label": "0", "answer": "NO", "p": {"YES": 2.8225199714046975e-08, "NO": 0.9999962697817206, "REVERSED": 3.701993079676747e-06}}
+{"rel": "NOMINATED_FOR", "src": "BTS", "dst": "American Music Awards", "label": "1", "answer": "YES", "p": {"YES": 0.9999999422585883, "NO": 5.7741411663853975e-08, "REVERSED": 0.0}}
+{"rel": "NOMINATED_FOR", "src": "Snoop Dogg", "dst": "Grammy Awards", "label": "1", "answer": "YES", "p": {"YES": 0.9999996464612286, "NO": 3.484725808482766e-07, "REVERSED": 5.066190562248542e-09}}
+{"rel": "NOMINATED_FOR", "src": "Jung Kook", "dst": "MTV Video Music Awards", "label": "1", "answer": "NO", "p": {"YES": 0.007208511402517791, "NO": 0.9871448450451311, "REVERSED": 0.005646643552351102}}
+{"rel": "NOMINATED_FOR", "src": "Rosé", "dst": "Nickelodeon Kids' Choice Awards", "label": "1", "answer": "YES", "p": {"YES": 0.9999996673054823, "NO": 3.306101847428738e-07, "REVERSED": 2.0843329265255734e-09}}
+{"rel": "NOMINATED_FOR", "src": "Justin Bieber", "dst": "Grammy Awards", "label": "1", "answer": "YES", "p": {"YES": 0.9999999843266699, "NO": 1.567333002056493e-08, "REVERSED": 0.0}}
+{"rel": "NOMINATED_FOR", "src": "Lana Del Rey", "dst": "Grammy Awards", "label": "1", "answer": "YES", "p": {"YES": 0.9998429927525104, "NO": 0.0001534899358249948, "REVERSED": 3.517311664570022e-06}}
+{"rel": "NOMINATED_FOR", "src": "Taylor Swift", "dst": "MTV Video Music Awards", "label": "1", "answer": "YES", "p": {"YES": 0.9997261504746684, "NO": 0.0002723980996888132, "REVERSED": 1.4514256427723304e-06}}
+{"rel": "NOMINATED_FOR", "src": "The Weeknd", "dst": "Grammy Awards", "label": "0", "answer": "NO", "p": {"YES": 2.1392302947991635e-05, "NO": 0.9998171331203738, "REVERSED": 0.00016147457667824443}}
+{"rel": "NOMINATED_FOR", "src": "Madonna", "dst": "MTV Video Music Awards", "label": "1", "answer": "YES", "p": {"YES": 0.7564862324751183, "NO": 0.23935895842550936, "REVERSED": 0.004154809099372431}}
+{"rel": "NOMINATED_FOR", "src": "Stray Kids", "dst": "MTV Video Music Awards", "label": "1", "answer": "NO", "p": {"YES": 0.024397518358561944, "NO": 0.9684606346651657, "REVERSED": 0.0071418469762723}}
+{"rel": "NOMINATED_FOR", "src": "Taylor Swift", "dst": "Billboard Music Awards", "label": "1", "answer": "YES", "p": {"YES": 0.801455842914402, "NO": 0.19340417497665915, "REVERSED": 0.005139982108938954}}
+{"rel": "NOMINATED_FOR", "src": "Madonna", "dst": "Grammy Awards", "label": "1", "answer": "YES", "p": {"YES": 0.9999969297869394, "NO": 3.049557382075716e-06, "REVERSED": 2.0655678540511632e-08}}
+{"rel": "NOMINATED_FOR", "src": "Lisa", "dst": "MTV Video Music Awards", "label": "1", "answer": "YES", "p": {"YES": 0.9999999672896359, "NO": 3.271036416870783e-08, "REVERSED": 0.0}}
+{"rel": "NOMINATED_FOR", "src": "Sabrina Carpenter", "dst": "Grammy Awards", "label": "1", "answer": "NO", "p": {"YES": 3.84136411054527e-05, "NO": 0.9998962375686747, "REVERSED": 6.534879021985629e-05}}
+{"rel": "NOMINATED_FOR", "src": "G-Dragon", "dst": "MAMA Awards", "label": "1", "answer": "NO", "p": {"YES": 0.0014287050077065376, "NO": 0.9824992357315413, "REVERSED": 0.016072059260752142}}
+{"rel": "NOMINATED_FOR", "src": "BTS", "dst": "Grammy Awards", "label": "0", "answer": "NO", "p": {"YES": 1.095544917378094e-08, "NO": 0.9999986692942534, "REVERSED": 1.3197502973661923e-06}}
+{"rel": "NOMINATED_FOR", "src": "Rosé", "dst": "MTV Video Music Awards", "label": "1", "answer": "NO", "p": {"YES": 1.2931220429413706e-08, "NO": 0.9999998979267944, "REVERSED": 8.914198512023953e-08}}
+{"rel": "NOMINATED_FOR", "src": "NCT Dream", "dst": "Melon Music Awards", "label": "1", "answer": "NO", "p": {"YES": 8.867015273109841e-09, "NO": 0.9999992342128965, "REVERSED": 7.56920088219116e-07}}
+{"rel": "PERFORMED_AT", "src": "Stray Kids", "dst": "KCON", "label": "0", "answer": "YES", "p": {"YES": 0.9235755677070563, "NO": 0.07617664163710755, "REVERSED": 0.0002477906558361444}}
+{"rel": "PERFORMED_AT", "src": "Elton John", "dst": "Glastonbury", "label": "0", "answer": "YES", "p": {"YES": 0.9999999832265787, "NO": 1.677342134975705e-08, "REVERSED": 0.0}}
+{"rel": "PERFORMED_AT", "src": "Lee Hye-ri", "dst": "M Countdown", "label": "1", "answer": "YES", "p": {"YES": 0.9999999514752655, "NO": 4.852473447213899e-08, "REVERSED": 0.0}}
+{"rel": "PERFORMED_AT", "src": "Ateez", "dst": "Inkigayo", "label": "1", "answer": "YES", "p": {"YES": 0.9999999930601886, "NO": 6.939811450959498e-09, "REVERSED": 0.0}}
+{"rel": "PERFORMED_AT", "src": "Jennie", "dst": "Circle Chart Music Awards", "label": "1", "answer": "NO", "p": {"YES": 4.160718361984048e-08, "NO": 0.999998835846447, "REVERSED": 1.1225463694090515e-06}}
+{"rel": "PERFORMED_AT", "src": "Seventeen", "dst": "Golden Disc Awards", "label": "1", "answer": "YES", "p": {"YES": 0.999997141926401, "NO": 2.8499778283408836e-06, "REVERSED": 8.095770664623378e-09}}
+{"rel": "PERFORMED_AT", "src": "Adam Levine", "dst": "8Wonder", "label": "1", "answer": "YES", "p": {"YES": 0.9999994598263068, "NO": 5.323226271079492e-07, "REVERSED": 7.851066083364711e-09}}
+{"rel": "PERFORMED_AT", "src": "Kiss of Life", "dst": "Gayo Daejeon", "label": "1", "answer": "YES", "p": {"YES": 0.9999999703175514, "NO": 2.968244857043162e-08, "REVERSED": 0.0}}
+{"rel": "PERFORMED_AT", "src": "I-dle", "dst": "Music Bank", "label": "1", "answer": "YES", "p": {"YES": 0.9999999953223513, "NO": 4.677648677718131e-09, "REVERSED": 0.0}}
+{"rel": "PERFORMED_AT", "src": "Miley Cyrus", "dst": "Glastonbury", "label": "1", "answer": "NO", "p": {"YES": 0.005338263127129678, "NO": 0.9888795577561169, "REVERSED": 0.005782179116753338}}
+{"rel": "PERFORMED_AT", "src": "Jennie", "dst": "Melon Music Awards", "label": "1", "answer": "YES", "p": {"YES": 0.9999999876509517, "NO": 1.2349048413847964e-08, "REVERSED": 0.0}}
+{"rel": "PERFORMED_AT", "src": "Ahn Hyo-seop", "dst": "Asia Artist Awards", "label": "1", "answer": "NO", "p": {"YES": 2.1739818386584595e-07, "NO": 0.999985427333288, "REVERSED": 1.4355268528154188e-05}}
+{"rel": "PERFORMED_AT", "src": "Liz", "dst": "The Fact Music Awards", "label": "1", "answer": "YES", "p": {"YES": 0.9999981918018406, "NO": 1.8017298648728054e-06, "REVERSED": 6.46829457382225e-09}}
+{"rel": "PERFORMED_AT", "src": "ROMEO", "dst": "Milan Fashion Week", "label": "0", "answer": "NO", "p": {"YES": 4.086367210458628e-07, "NO": 0.9999589938060931, "REVERSED": 4.0597557185860524e-05}}
+{"rel": "PERFORMED_AT", "src": "Dayoung", "dst": "MAMA Awards", "label": "0", "answer": "NO", "p": {"YES": 4.6134872115991045e-08, "NO": 0.9999960905292051, "REVERSED": 3.8633359228153476e-06}}
+{"rel": "PERFORMED_AT", "src": "Soobin", "dst": "Waterbomb", "label": "1", "answer": "YES", "p": {"YES": 0.9998089450950759, "NO": 0.00016595060180575358, "REVERSED": 2.5104303118367272e-05}}
+{"rel": "PERFORMED_AT", "src": "Madonna", "dst": "Grammy Awards", "label": "1", "answer": "NO", "p": {"YES": 1.4993467554592848e-06, "NO": 0.9998107302090071, "REVERSED": 0.0001877704442373485}}
+{"rel": "PERFORMED_AT", "src": "Blackpink", "dst": "Inkigayo", "label": "1", "answer": "YES", "p": {"YES": 0.9999997845137913, "NO": 2.154862086672824e-07, "REVERSED": 0.0}}
+{"rel": "PERFORMED_AT", "src": "Alicia Keys", "dst": "8Wonder", "label": "1", "answer": "YES", "p": {"YES": 0.999997919566487, "NO": 2.0707971380014803e-06, "REVERSED": 9.6363751157695e-09}}
+{"rel": "PERFORMED_AT", "src": "Bad Bunny", "dst": "Super Bowl Halftime Show", "label": "1", "answer": "YES", "p": {"YES": 0.9999999613201531, "NO": 3.867984686336528e-08, "REVERSED": 0.0}}
+{"rel": "PERFORMED_AT", "src": "Peggy Gou", "dst": "Coachella", "label": "1", "answer": "NO", "p": {"YES": 0.003155341887239139, "NO": 0.9936634812689044, "REVERSED": 0.0031811768438564218}}
+{"rel": "PERFORMED_AT", "src": "Jennifer Lopez", "dst": "MTV Video Music Awards", "label": "1", "answer": "NO", "p": {"YES": 1.7750162648541394e-06, "NO": 0.9997851939698912, "REVERSED": 0.00021303101384403394}}
+{"rel": "PERFORMED_AT", "src": "Tomorrow X Together", "dst": "Gayo Daejeon", "label": "1", "answer": "YES", "p": {"YES": 0.999999987246, "NO": 1.2753999886098501e-08, "REVERSED": 0.0}}
+{"rel": "PERFORMED_AT", "src": "The Rose", "dst": "Coachella", "label": "1", "answer": "NO", "p": {"YES": 2.3759452215116911e-07, "NO": 0.9999853254737966, "REVERSED": 1.4436931681257028e-05}}
+{"rel": "PERFORMED_AT", "src": "Babymonster", "dst": "Coachella", "label": "0", "answer": "NO", "p": {"YES": 8.454385094468575e-07, "NO": 0.9992999600948472, "REVERSED": 0.0006991944666433357}}
+{"rel": "PERFORMED_AT", "src": "SHINee", "dst": "Gayo Daejeon", "label": "1", "answer": "YES", "p": {"YES": 0.999999978403406, "NO": 2.159659402933308e-08, "REVERSED": 0.0}}
+{"rel": "PERFORMED_AT", "src": "Seungmin", "dst": "Governors Ball", "label": "0", "answer": "NO", "p": {"YES": 2.9311418625499915e-08, "NO": 0.9999996247362961, "REVERSED": 3.459522853258508e-07}}
+{"rel": "PERFORMED_AT", "src": "Rosé", "dst": "Paris Fashion Week", "label": "1", "answer": "YES", "p": {"YES": 0.9628371234910131, "NO": 0.036031662883956664, "REVERSED": 0.001131213625030256}}
+{"rel": "PERFORMED_AT", "src": "TripleS", "dst": "Waterbomb", "label": "1", "answer": "YES", "p": {"YES": 0.999999915322843, "NO": 8.467715698278378e-08, "REVERSED": 0.0}}
+{"rel": "PERFORMED_AT", "src": "Miley Cyrus", "dst": "MTV Video Music Awards", "label": "0", "answer": "YES", "p": {"YES": 0.9999999943154442, "NO": 5.684555841073607e-09, "REVERSED": 0.0}}
+{"rel": "PERFORMED_AT", "src": "Stray Kids", "dst": "Global Citizen Festival", "label": "1", "answer": "NO", "p": {"YES": 6.626529849358251e-06, "NO": 0.9887084308149486, "REVERSED": 0.011284942655202026}}
+{"rel": "PERFORMED_AT", "src": "G-Dragon", "dst": "Melon Music Awards", "label": "1", "answer": "YES", "p": {"YES": 0.9990590891688906, "NO": 0.0008297860117881899, "REVERSED": 0.00011112481932113634}}
+{"rel": "PERFORMED_AT", "src": "Chappell Roan", "dst": "Grammy Awards", "label": "1", "answer": "YES", "p": {"YES": 0.9999823388293311, "NO": 1.7593650767947274e-05, "REVERSED": 6.7519901050977e-08}}
+{"rel": "PERFORMED_AT", "src": "Kwon Eun-bi", "dst": "Waterbomb", "label": "1", "answer": "YES", "p": {"YES": 0.9995672826073112, "NO": 0.0004218088337009392, "REVERSED": 1.0908558987860185e-05}}
+{"rel": "PERFORMED_AT", "src": "MEOVV", "dst": "Inkigayo", "label": "1", "answer": "YES", "p": {"YES": 0.9999870384896985, "NO": 1.2719023905092842e-05, "REVERSED": 2.4248639640767224e-07}}
+{"rel": "PRODUCED_FOR", "src": "Julie", "dst": "Le Sserafim", "label": "1", "answer": "YES", "p": {"YES": 0.999999913435799, "NO": 8.656420105681603e-08, "REVERSED": 0.0}}
+{"rel": "PRODUCED_FOR", "src": "Ne-Yo", "dst": "Céline Dion", "label": "1", "answer": "NO", "p": {"YES": 0.0810851445213446, "NO": 0.917571728440226, "REVERSED": 0.0013431270384293597}}
+{"rel": "PRODUCED_FOR", "src": "Jung Jin-young", "dst": "I.O.I", "label": "1", "answer": "YES", "p": {"YES": 0.9999999834978233, "NO": 1.650217667950107e-08, "REVERSED": 0.0}}
+{"rel": "PRODUCED_FOR", "src": "Belle", "dst": "Le Sserafim", "label": "1", "answer": "YES", "p": {"YES": 0.6623606304580882, "NO": 0.33524016199821005, "REVERSED": 0.0023992075437017438}}
+{"rel": "PRODUCED_FOR", "src": "Teddy Park", "dst": "Blackpink", "label": "1", "answer": "YES", "p": {"YES": 0.9998100085085753, "NO": 0.00017884983909045697, "REVERSED": 1.1141652334352242e-05}}
+{"rel": "PRODUCED_FOR", "src": "Min Hee-jin", "dst": "NewJeans", "label": "1", "answer": "YES", "p": {"YES": 0.9999999887901019, "NO": 1.1209898137390674e-08, "REVERSED": 0.0}}
+{"rel": "PRODUCED_FOR", "src": "Song Min-ho", "dst": "Winner", "label": "1", "answer": "YES", "p": {"YES": 0.999999934870553, "NO": 6.512944697628213e-08, "REVERSED": 0.0}}
+{"rel": "PRODUCED_FOR", "src": "Martin", "dst": "Cortis", "label": "1", "answer": "NO", "p": {"YES": 0.0009355223908457911, "NO": 0.9951942284712331, "REVERSED": 0.003870249137921096}}
+{"rel": "PRODUCED_FOR", "src": "Ryan Tedder", "dst": "Adele", "label": "1", "answer": "YES", "p": {"YES": 0.8517247894476412, "NO": 0.14628923430335097, "REVERSED": 0.0019859762490077723}}
+{"rel": "PRODUCED_FOR", "src": "Zico", "dst": "Jennie", "label": "0", "answer": "YES", "p": {"YES": 0.999999891323713, "NO": 1.086762869302285e-07, "REVERSED": 0.0}}
+{"rel": "PRODUCED_FOR", "src": "Shawn Mendes", "dst": "Jung Kook", "label": "1", "answer": "NO", "p": {"YES": 5.3580514248428785e-05, "NO": 0.9992517490732158, "REVERSED": 0.0006946704125357186}}
+{"rel": "PRODUCED_FOR", "src": "Bekuh BOOM", "dst": "Blackpink", "label": "1", "answer": "YES", "p": {"YES": 0.9999989010133778, "NO": 9.747582743787461e-07, "REVERSED": 1.2422834773047442e-07}}
+{"rel": "RELEASED", "src": "Tempest", "dst": "Destiny", "label": "1", "answer": "YES", "p": {"YES": 0.9984769359983948, "NO": 0.0014996813837420881, "REVERSED": 2.338261786308111e-05}}
+{"rel": "RELEASED", "src": "Nmixx", "dst": "Blue Valentine", "label": "1", "answer": "NO", "p": {"YES": 6.577868643238551e-05, "NO": 0.996453905588967, "REVERSED": 0.00348031572460059}}
+{"rel": "RELEASED", "src": "Le Sserafim", "dst": "SPAGHETTI.", "label": "1", "answer": "NO", "p": {"YES": 0.0032127060043572243, "NO": 0.9948439247891036, "REVERSED": 0.0019433692065392316}}
+{"rel": "RELEASED", "src": "Day6", "dst": "HAPPY", "label": "1", "answer": "NO", "p": {"YES": 0.3117727881807287, "NO": 0.6881701946288162, "REVERSED": 5.7017190455077646e-05}}
+{"rel": "RELEASED", "src": "Sunmi", "dst": "STRANGER", "label": "1", "answer": "YES", "p": {"YES": 0.9999998700806646, "NO": 1.299193353527549e-07, "REVERSED": 0.0}}
+{"rel": "RELEASED", "src": "Hwiseo", "dst": "LOVECHAPTER", "label": "0", "answer": "NO", "p": {"YES": 2.071390452840776e-08, "NO": 0.9999964882334487, "REVERSED": 3.49105264684308e-06}}
+{"rel": "RELEASED", "src": "Daesung", "dst": "Flow", "label": "1", "answer": "NO", "p": {"YES": 8.745837837450578e-07, "NO": 0.9999932722411622, "REVERSED": 5.8531750541195685e-06}}
+{"rel": "RELEASED", "src": "NCT", "dst": "Golden Age.", "label": "1", "answer": "NO", "p": {"YES": 2.248092363459089e-08, "NO": 0.9999981568818872, "REVERSED": 1.8206371891700127e-06}}
+{"rel": "RELEASED", "src": "Zerobaseone", "dst": "ICONIK.", "label": "1", "answer": "NO", "p": {"YES": 0.008059772652148254, "NO": 0.9902902829261713, "REVERSED": 0.0016499444216804663}}
+{"rel": "RELEASED", "src": "Sung Han-bin", "dst": "UNDEAD", "label": "1", "answer": "NO", "p": {"YES": 7.2571196481975e-05, "NO": 0.9998515949443193, "REVERSED": 7.583385919872053e-05}}
+{"rel": "RELEASED", "src": "Day6", "dst": "Band Aid", "label": "1", "answer": "NO", "p": {"YES": 9.83234237237013e-08, "NO": 0.9999995812405619, "REVERSED": 3.204360143242366e-07}}
+{"rel": "RELEASED", "src": "I-dle", "dst": "Queencard.", "label": "1", "answer": "NO", "p": {"YES": 1.1428962359354146e-07, "NO": 0.9999866608275311, "REVERSED": 1.3224882845428584e-05}}
+{"rel": "RELEASED", "src": "Soobin", "dst": "Sunday Driver", "label": "1", "answer": "YES", "p": {"YES": 0.9999985164762889, "NO": 1.4787315178354142e-06, "REVERSED": 4.792193324364632e-09}}
+{"rel": "RELEASED", "src": "Illit", "dst": "MAMIHLAPINATAPAI", "label": "1", "answer": "NO", "p": {"YES": 1.5983798441581366e-09, "NO": 0.9999999975880145, "REVERSED": 8.136055914875325e-10}}
+{"rel": "RELEASED", "src": "Ive", "dst": "ATTITUDE.", "label": "1", "answer": "NO", "p": {"YES": 0.1170442998341555, "NO": 0.8813528321758113, "REVERSED": 0.0016028679900332242}}
+{"rel": "RELEASED", "src": "Kep1er", "dst": "TIPI-TAP", "label": "1", "answer": "NO", "p": {"YES": 0.00012067632794416933, "NO": 0.9988012518356527, "REVERSED": 0.0010780718364030778}}
+{"rel": "RELEASED", "src": "Kim Doyoung", "dst": "Promise", "label": "1", "answer": "NO", "p": {"YES": 5.5913376787761315e-05, "NO": 0.9999409394326603, "REVERSED": 3.147190551986735e-06}}
+{"rel": "RELEASED", "src": "BTS", "dst": "Proof", "label": "1", "answer": "YES", "p": {"YES": 0.9999858924855591, "NO": 1.4097090281670034e-05, "REVERSED": 1.0424159120034118e-08}}
+{"rel": "RELEASED", "src": "Aespa", "dst": "Armageddon", "label": "1", "answer": "NO", "p": {"YES": 1.742756847384139e-08, "NO": 0.999999917926052, "REVERSED": 6.464637943524906e-08}}
+{"rel": "RELEASED", "src": "Yeonjun", "dst": "Ghost Girl", "label": "1", "answer": "YES", "p": {"YES": 0.9820810180656652, "NO": 0.017841129329208345, "REVERSED": 7.785260512645184e-05}}
+{"rel": "RELEASED", "src": "Super Junior", "dst": "Express Mode", "label": "1", "answer": "YES", "p": {"YES": 0.9999994932632433, "NO": 5.067367566740456e-07, "REVERSED": 0.0}}
+{"rel": "RELEASED", "src": "RM", "dst": "LOST!", "label": "1", "answer": "YES", "p": {"YES": 0.9999175405018308, "NO": 8.208414056648422e-05, "REVERSED": 3.7535760268165594e-07}}
+{"rel": "RELEASED", "src": "Zico", "dst": "Grown Ass Kid", "label": "1", "answer": "NO", "p": {"YES": 0.0007499310023051513, "NO": 0.9984983427748472, "REVERSED": 0.0007517262228476022}}
+{"rel": "RELEASED", "src": "Bang Yong-guk", "dst": "REVIVE+.", "label": "0", "answer": "NO", "p": {"YES": 3.9087624433936507e-07, "NO": 0.9999850510803125, "REVERSED": 1.4558043443122536e-05}}
+{"rel": "RELEASED", "src": "BTS", "dst": "Take Two", "label": "1", "answer": "NO", "p": {"YES": 1.2642950602742845e-08, "NO": 0.999999941497283, "REVERSED": 4.5859766383809574e-08}}
+{"rel": "RELEASED", "src": "Tomorrow X Together", "dst": "Back for More", "label": "1", "answer": "NO", "p": {"YES": 5.500708869220398e-06, "NO": 0.9996264281820824, "REVERSED": 0.00036807110904847585}}
+{"rel": "RELEASED", "src": "Taeyeon", "dst": "Disaster", "label": "1", "answer": "YES", "p": {"YES": 0.9999999839895929, "NO": 1.601040701673758e-08, "REVERSED": 0.0}}
+{"rel": "RELEASED", "src": "Taeyeon", "dst": "This Christmas", "label": "1", "answer": "NO", "p": {"YES": 5.947919671163758e-09, "NO": 0.9999998093886278, "REVERSED": 1.84663452475559e-07}}
+{"rel": "RELEASED", "src": "Ten", "dst": "STUNNER", "label": "1", "answer": "YES", "p": {"YES": 0.9849191684734312, "NO": 0.014415504263726866, "REVERSED": 0.0006653272628418808}}
+{"rel": "RELEASED", "src": "BamBam", "dst": "LAST PARADE", "label": "1", "answer": "YES", "p": {"YES": 0.8802008680336804, "NO": 0.11712097511030124, "REVERSED": 0.002678156856018367}}
+{"rel": "RELEASED", "src": "Bona", "dst": "REBOOT.", "label": "0", "answer": "NO", "p": {"YES": 1.26223970209794e-08, "NO": 0.9999973706886128, "REVERSED": 2.6166889901749516e-06}}
+{"rel": "RELEASED", "src": "Twice", "dst": "What is Love?", "label": "1", "answer": "NO", "p": {"YES": 1.450777271432394e-05, "NO": 0.9998847293395017, "REVERSED": 0.00010076288778399008}}
+{"rel": "RELEASED", "src": "Lee Hyori", "dst": "Please Remain", "label": "1", "answer": "YES", "p": {"YES": 0.9999999791377122, "NO": 2.086228784778596e-08, "REVERSED": 0.0}}
+{"rel": "RELEASED", "src": "Ji Chang-wook", "dst": "The Manipulated.", "label": "0", "answer": "NO", "p": {"YES": 5.5071615104505654e-09, "NO": 0.9999999233101518, "REVERSED": 7.118268672863824e-08}}
+{"rel": "RELEASED", "src": "BoyNextDoor", "dst": "WHO!", "label": "1", "answer": "NO", "p": {"YES": 1.661577528623975e-08, "NO": 0.9999994512489847, "REVERSED": 5.321352399800469e-07}}
+{"rel": "RENEWED_CONTRACT", "src": "Nana", "dst": "Pledis Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999978089379495, "NO": 2.145401863344021e-06, "REVERSED": 4.5660187143261174e-08}}
+{"rel": "RENEWED_CONTRACT", "src": "Kim Se-jeong", "dst": "Jellyfish Entertainment", "label": "0", "answer": "NO", "p": {"YES": 2.1445222172005226e-08, "NO": 0.9999927228365945, "REVERSED": 7.255718183377385e-06}}
+{"rel": "RENEWED_CONTRACT", "src": "Lee Hyun", "dst": "Big Hit Music", "label": "1", "answer": "YES", "p": {"YES": 0.999999997058415, "NO": 2.9415849226031486e-09, "REVERSED": 0.0}}
+{"rel": "RENEWED_CONTRACT", "src": "Chou Tzuyu", "dst": "JYP Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999951828386002, "NO": 4.405113936448268e-06, "REVERSED": 4.12047463347666e-07}}
+{"rel": "RENEWED_CONTRACT", "src": "TVXQ", "dst": "SM Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999976649013, "NO": 2.335098642240555e-09, "REVERSED": 0.0}}
+{"rel": "RENEWED_CONTRACT", "src": "Byun Baek-hyun", "dst": "SM Entertainment", "label": "1", "answer": "NO", "p": {"YES": 6.00677639796123e-07, "NO": 0.9999800562608236, "REVERSED": 1.934306153657738e-05}}
+{"rel": "RENEWED_CONTRACT", "src": "Lim Yoona", "dst": "SM Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999942560264, "NO": 5.7439735558995595e-09, "REVERSED": 0.0}}
+{"rel": "RENEWED_CONTRACT", "src": "Rosé", "dst": "YG Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999943622817, "NO": 5.637718283309864e-09, "REVERSED": 0.0}}
+{"rel": "RENEWED_CONTRACT", "src": "Jennie", "dst": "YG Entertainment", "label": "0", "answer": "NO", "p": {"YES": 8.066877429237366e-09, "NO": 0.9999999335267736, "REVERSED": 5.840634893558938e-08}}
+{"rel": "RENEWED_CONTRACT", "src": "Suho", "dst": "SM Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.999999763945589, "NO": 2.360544109588344e-07, "REVERSED": 0.0}}
+{"rel": "RENEWED_CONTRACT", "src": "Super Junior", "dst": "SM Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999981288918, "NO": 1.8711081606699326e-09, "REVERSED": 0.0}}
+{"rel": "RENEWED_CONTRACT", "src": "Tomorrow X Together", "dst": "Big Hit Music", "label": "1", "answer": "YES", "p": {"YES": 0.9999989527687769, "NO": 9.510625567453885e-07, "REVERSED": 9.61686663166072e-08}}
+{"rel": "RENEWED_CONTRACT", "src": "Seventeen", "dst": "Pledis Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999942423888, "NO": 5.757611203327393e-09, "REVERSED": 0.0}}
+{"rel": "RENEWED_CONTRACT", "src": "BtoB", "dst": "Cube Entertainment", "label": "0", "answer": "YES", "p": {"YES": 0.9952181484830194, "NO": 0.003766477010591197, "REVERSED": 0.0010153745063894621}}
+{"rel": "RENEWED_CONTRACT", "src": "EXO", "dst": "INB100", "label": "0", "answer": "NO", "p": {"YES": 2.2459836666563135e-07, "NO": 0.9998721596393945, "REVERSED": 0.00012761576223885738}}
+{"rel": "RENEWED_CONTRACT", "src": "Pink", "dst": "YG Entertainment", "label": "0", "answer": "NO", "p": {"YES": 3.366383897977128e-07, "NO": 0.9999469873542098, "REVERSED": 5.267600740028101e-05}}
+{"rel": "RENEWED_CONTRACT", "src": "Lisa", "dst": "YG Entertainment", "label": "0", "answer": "NO", "p": {"YES": 1.827711407422631e-06, "NO": 0.9998454886519471, "REVERSED": 0.0001526836366454626}}
+{"rel": "RENEWED_CONTRACT", "src": "G-Dragon", "dst": "YG Entertainment", "label": "0", "answer": "YES", "p": {"YES": 0.999999838240999, "NO": 1.617590009152223e-07, "REVERSED": 0.0}}
+{"rel": "RENEWED_CONTRACT", "src": "Zuho", "dst": "FNC Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999968878756, "NO": 3.112124470660523e-09, "REVERSED": 0.0}}
+{"rel": "RENEWED_CONTRACT", "src": "Day6", "dst": "JYP Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999933105987, "NO": 6.6894012655304244e-09, "REVERSED": 0.0}}
+{"rel": "RENEWED_CONTRACT", "src": "Joy", "dst": "SM Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999962536348, "NO": 3.746365278640524e-09, "REVERSED": 0.0}}
+{"rel": "RENEWED_CONTRACT", "src": "I-dle", "dst": "Cube Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999745785612, "NO": 2.542143885086667e-08, "REVERSED": 0.0}}
+{"rel": "RENEWED_CONTRACT", "src": "Verivery", "dst": "Jellyfish Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999981152613, "NO": 1.8847386932814578e-09, "REVERSED": 0.0}}
+{"rel": "RENEWED_CONTRACT", "src": "Kai", "dst": "SM Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999963000891, "NO": 3.6999108922997734e-09, "REVERSED": 0.0}}
+{"rel": "RENEWED_CONTRACT", "src": "Kangta", "dst": "SM Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999900912703, "NO": 9.90872972375602e-09, "REVERSED": 0.0}}
+{"rel": "RENEWED_CONTRACT", "src": "Viviz", "dst": "BPM Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999957972662, "NO": 4.20273382422331e-09, "REVERSED": 0.0}}
+{"rel": "RENEWED_CONTRACT", "src": "Jennie", "dst": "The Black Label", "label": "0", "answer": "NO", "p": {"YES": 2.951723028567669e-06, "NO": 0.9998559807096277, "REVERSED": 0.00014106756734373504}}
+{"rel": "RENEWED_CONTRACT", "src": "Twice", "dst": "JYP Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999459775569, "NO": 5.4022443104845114e-08, "REVERSED": 0.0}}
+{"rel": "RENEWED_CONTRACT", "src": "Kim Jae Hwan", "dst": "Wake One", "label": "1", "answer": "YES", "p": {"YES": 0.9999999939555767, "NO": 6.044423319889046e-09, "REVERSED": 0.0}}
+{"rel": "RENEWED_CONTRACT", "src": "Irene", "dst": "SM Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999878035863, "NO": 1.2196413727777175e-08, "REVERSED": 0.0}}
+{"rel": "RENEWED_CONTRACT", "src": "Kang Seul-gi", "dst": "SM Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999923583142134, "NO": 7.076245270767508e-06, "REVERSED": 5.654405157787607e-07}}
+{"rel": "RENEWED_CONTRACT", "src": "Mimi", "dst": "WM Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999812408508, "NO": 1.8759149271811474e-08, "REVERSED": 0.0}}
+{"rel": "RENEWED_CONTRACT", "src": "BTS", "dst": "Hybe", "label": "1", "answer": "YES", "p": {"YES": 0.9999999858293149, "NO": 1.4170685036812373e-08, "REVERSED": 0.0}}
+{"rel": "RENEWED_CONTRACT", "src": "NCT 127", "dst": "SM Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999958238593, "NO": 4.176140660787847e-09, "REVERSED": 0.0}}
+{"rel": "RENEWED_CONTRACT", "src": "Lisa", "dst": "SM Entertainment", "label": "0", "answer": "NO", "p": {"YES": 2.3292647165174607e-09, "NO": 0.9999999626676789, "REVERSED": 3.5003056339763607e-08}}
+{"rel": "SIGNED_WITH", "src": "Kwon Eun-bi", "dst": "Woollim Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999617166992, "NO": 3.828330067465975e-08, "REVERSED": 0.0}}
+{"rel": "SIGNED_WITH", "src": "Lee Taemin", "dst": "BPM Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999998169233458, "NO": 1.8307665409752423e-07, "REVERSED": 0.0}}
+{"rel": "SIGNED_WITH", "src": "Michael Jackson", "dst": "Republic Records", "label": "0", "answer": "NO", "p": {"YES": 4.937966292801614e-05, "NO": 0.9998358926933156, "REVERSED": 0.00011472764375638002}}
+{"rel": "SIGNED_WITH", "src": "Xiumin", "dst": "INB100", "label": "1", "answer": "YES", "p": {"YES": 0.9999946880234087, "NO": 5.305632105298648e-06, "REVERSED": 6.3444860301585335e-09}}
+{"rel": "SIGNED_WITH", "src": "Rosé", "dst": "Columbia Records", "label": "0", "answer": "NO", "p": {"YES": 5.776453686156862e-08, "NO": 0.9999990967535304, "REVERSED": 8.454819327906618e-07}}
+{"rel": "SIGNED_WITH", "src": "Super Junior", "dst": "SM Entertainment", "label": "0", "answer": "NO", "p": {"YES": 0.013648924810894022, "NO": 0.8899743106022044, "REVERSED": 0.09637676458690161}}
+{"rel": "SIGNED_WITH", "src": "Park Ji-won", "dst": "Big Hit Music", "label": "1", "answer": "YES", "p": {"YES": 0.9999999908418995, "NO": 9.15810054384144e-09, "REVERSED": 0.0}}
+{"rel": "SIGNED_WITH", "src": "BTS", "dst": "Universal Music Group", "label": "1", "answer": "YES", "p": {"YES": 0.99999765331035, "NO": 2.31534359994601e-06, "REVERSED": 3.1346050111717363e-08}}
+{"rel": "SIGNED_WITH", "src": "Lee Taemin", "dst": "Big Planet Made", "label": "1", "answer": "YES", "p": {"YES": 0.9999977984095372, "NO": 2.166991712074237e-06, "REVERSED": 3.459875067564716e-08}}
+{"rel": "SIGNED_WITH", "src": "Heo Chan-mi", "dst": "SM Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999878063481, "NO": 1.2193651773099962e-08, "REVERSED": 0.0}}
+{"rel": "SIGNED_WITH", "src": "Kwon Eun-bi", "dst": "RBW", "label": "1", "answer": "YES", "p": {"YES": 0.9999999921958422, "NO": 7.804157782407532e-09, "REVERSED": 0.0}}
+{"rel": "SIGNED_WITH", "src": "Na Ha-eun", "dst": "High Up Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999942577911, "NO": 5.742208863309812e-09, "REVERSED": 0.0}}
+{"rel": "SIGNED_WITH", "src": "Min Hee-jin", "dst": "Source Music", "label": "1", "answer": "YES", "p": {"YES": 0.9999999459740954, "NO": 5.402590458783284e-08, "REVERSED": 0.0}}
+{"rel": "SIGNED_WITH", "src": "Cravity", "dst": "Mnet", "label": "0", "answer": "NO", "p": {"YES": 1.312019880928818e-07, "NO": 0.9999080741319342, "REVERSED": 9.17946660777734e-05}}
+{"rel": "SIGNED_WITH", "src": "Dawn", "dst": "P Nation", "label": "1", "answer": "YES", "p": {"YES": 0.9997964168711537, "NO": 0.00019427229515306326, "REVERSED": 9.31083369319994e-06}}
+{"rel": "SIGNED_WITH", "src": "Park Gun-wook", "dst": "Wake One", "label": "1", "answer": "YES", "p": {"YES": 0.9999999649741713, "NO": 3.502582870416425e-08, "REVERSED": 0.0}}
+{"rel": "SIGNED_WITH", "src": "Jung Kook", "dst": "Big Hit Music", "label": "1", "answer": "YES", "p": {"YES": 0.9999999869174208, "NO": 1.3082579173016712e-08, "REVERSED": 0.0}}
+{"rel": "SIGNED_WITH", "src": "Blackpink", "dst": "YG Entertainment", "label": "0", "answer": "NO", "p": {"YES": 0.4942618452469831, "NO": 0.49718839004284193, "REVERSED": 0.00854976471017491}}
+{"rel": "SIGNED_WITH", "src": "Baek A-yeon", "dst": "JYP Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.99999998663235, "NO": 1.3367649978887924e-08, "REVERSED": 0.0}}
+{"rel": "SIGNED_WITH", "src": "Park Bo-gum", "dst": "The Black Label", "label": "1", "answer": "YES", "p": {"YES": 0.9999754510234617, "NO": 2.3693441178008505e-05, "REVERSED": 8.555353602151293e-07}}
+{"rel": "SIGNED_WITH", "src": "Lee Taemin", "dst": "Galaxy Corporation", "label": "1", "answer": "YES", "p": {"YES": 0.9999999944286472, "NO": 5.5713528706913025e-09, "REVERSED": 0.0}}
+{"rel": "SIGNED_WITH", "src": "Lisa", "dst": "YG Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999478209869, "NO": 5.2179013010762984e-08, "REVERSED": 0.0}}
+{"rel": "SIGNED_WITH", "src": "Choerry", "dst": "Modhaus", "label": "1", "answer": "YES", "p": {"YES": 0.9999950101842262, "NO": 4.983825351589964e-06, "REVERSED": 5.990422210886201e-09}}
+{"rel": "SIGNED_WITH", "src": "BTS", "dst": "Hybe", "label": "0", "answer": "NO", "p": {"YES": 3.450169775631179e-06, "NO": 0.9996497802374125, "REVERSED": 0.0003467695928118444}}
+{"rel": "SIGNED_WITH", "src": "Jeon Somi", "dst": "The Black Label", "label": "1", "answer": "YES", "p": {"YES": 0.9999998622149111, "NO": 1.3778508885007937e-07, "REVERSED": 0.0}}
+{"rel": "SIGNED_WITH", "src": "Zion.T", "dst": "The Black Label", "label": "1", "answer": "YES", "p": {"YES": 0.9999999135510531, "NO": 8.64489469511609e-08, "REVERSED": 0.0}}
+{"rel": "SIGNED_WITH", "src": "Kim Jae Hwan", "dst": "Mnet", "label": "0", "answer": "NO", "p": {"YES": 2.313245828551062e-05, "NO": 0.9992694151947571, "REVERSED": 0.000707452346957419}}
+{"rel": "SIGNED_WITH", "src": "Victoria Beckham", "dst": "Virgin Records", "label": "1", "answer": "YES", "p": {"YES": 0.729330653257953, "NO": 0.2694506656980879, "REVERSED": 0.0012186810439591177}}
+{"rel": "SIGNED_WITH", "src": "Winter", "dst": "SM Entertainment", "label": "0", "answer": "YES", "p": {"YES": 0.9999999638708049, "NO": 3.612919510654225e-08, "REVERSED": 0.0}}
+{"rel": "SIGNED_WITH", "src": "Lisa", "dst": "RCA Records", "label": "1", "answer": "YES", "p": {"YES": 0.9999971592993183, "NO": 2.7296956309545425e-06, "REVERSED": 1.1100505063897721e-07}}
+{"rel": "SIGNED_WITH", "src": "Jennie", "dst": "YG Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999916921662, "NO": 8.307833733095274e-09, "REVERSED": 0.0}}
+{"rel": "SIGNED_WITH", "src": "Jennie", "dst": "Hybe", "label": "0", "answer": "NO", "p": {"YES": 1.1073158772190859e-07, "NO": 0.9999997401895733, "REVERSED": 1.4907883896172245e-07}}
+{"rel": "SIGNED_WITH", "src": "Chungha", "dst": "More Vision", "label": "1", "answer": "YES", "p": {"YES": 0.9999999808517215, "NO": 1.914827858412697e-08, "REVERSED": 0.0}}
+{"rel": "SIGNED_WITH", "src": "G-Dragon", "dst": "YG Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999998343638052, "NO": 1.6563619477310905e-07, "REVERSED": 0.0}}
+{"rel": "SIGNED_WITH", "src": "Kim Seok-jin", "dst": "Big Hit Music", "label": "1", "answer": "NO", "p": {"YES": 1.5682654564753004e-06, "NO": 0.9996443319336575, "REVERSED": 0.00035409980088605775}}
+{"rel": "SUBSIDIARY_OF", "src": "RCA Records", "dst": "Sony Music Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999999721024264, "NO": 2.789757356333875e-08, "REVERSED": 0.0}}
+{"rel": "SUBSIDIARY_OF", "src": "Atlantic Records", "dst": "Warner Music Group", "label": "1", "answer": "YES", "p": {"YES": 0.9999998100950473, "NO": 1.8990495269387564e-07, "REVERSED": 0.0}}
+{"rel": "SUBSIDIARY_OF", "src": "The Black Label", "dst": "YG Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9986741951334429, "NO": 0.0010502752339688161, "REVERSED": 0.0002755296325882622}}
+{"rel": "SUBSIDIARY_OF", "src": "DSP Media", "dst": "RBW", "label": "1", "answer": "YES", "p": {"YES": 0.9917426172082111, "NO": 0.007632591848590469, "REVERSED": 0.000624790943198362}}
+{"rel": "SUBSIDIARY_OF", "src": "Antenna", "dst": "Kakao Entertainment", "label": "1", "answer": "NO", "p": {"YES": 0.2242950892131616, "NO": 0.7753394413437839, "REVERSED": 0.0003654694430546287}}
+{"rel": "SUBSIDIARY_OF", "src": "ADOR", "dst": "Hybe", "label": "1", "answer": "NO", "p": {"YES": 6.699976587669133e-07, "NO": 0.9999314784332005, "REVERSED": 6.785156914075747e-05}}
+{"rel": "SUBSIDIARY_OF", "src": "Belift Lab", "dst": "Hybe", "label": "1", "answer": "NO", "p": {"YES": 0.15775115689540722, "NO": 0.8225358853292195, "REVERSED": 0.01971295777537335}}
+{"rel": "SUBSIDIARY_OF", "src": "WM Entertainment", "dst": "RBW", "label": "1", "answer": "NO", "p": {"YES": 1.6299333473903905e-06, "NO": 0.9999711075741817, "REVERSED": 2.7262492470841783e-05}}
+{"rel": "SUBSIDIARY_OF", "src": "KOZ Entertainment", "dst": "Hybe", "label": "1", "answer": "YES", "p": {"YES": 0.9979062754857378, "NO": 0.002022027769116646, "REVERSED": 7.169674514555569e-05}}
+{"rel": "SUBSIDIARY_OF", "src": "HYBE America", "dst": "Hybe", "label": "1", "answer": "YES", "p": {"YES": 0.9999985832001114, "NO": 1.4016650610445093e-06, "REVERSED": 1.5134827590252028e-08}}
+{"rel": "SUBSIDIARY_OF", "src": "RCA Records", "dst": "Sony Music Latin", "label": "0", "answer": "NO", "p": {"YES": 2.0524897112134037e-08, "NO": 0.9999912018465908, "REVERSED": 8.777628512058188e-06}}
+{"rel": "SUBSIDIARY_OF", "src": "Hybe", "dst": "Source Music", "label": "0", "answer": "NO", "p": {"YES": 5.6500726325961134e-09, "NO": 0.9999984532497354, "REVERSED": 1.5411001919879647e-06}}
+{"rel": "SUBSIDIARY_OF", "src": "ADOR", "dst": "Source Music", "label": "0", "answer": "NO", "p": {"YES": 6.2799037999091985e-09, "NO": 0.9999999650506735, "REVERSED": 2.866942282675281e-08}}
+{"rel": "SUBSIDIARY_OF", "src": "Geffen Records", "dst": "Universal Music Group", "label": "1", "answer": "YES", "p": {"YES": 0.9999951040213041, "NO": 4.800303189113386e-06, "REVERSED": 9.567550682515091e-08}}
+{"rel": "SUBSIDIARY_OF", "src": "Hybe", "dst": "Belift Lab", "label": "0", "answer": "NO", "p": {"YES": 6.556589025447448e-09, "NO": 0.9999995650926171, "REVERSED": 4.2835079385682937e-07}}
+{"rel": "SUBSIDIARY_OF", "src": "Mystic Story", "dst": "SM Entertainment", "label": "1", "answer": "NO", "p": {"YES": 0.00025607043020431955, "NO": 0.9970333410589035, "REVERSED": 0.0027105885108921614}}
+{"rel": "SUBSIDIARY_OF", "src": "Hybe", "dst": "ABD", "label": "0", "answer": "NO", "p": {"YES": 2.818144463728953e-09, "NO": 0.9999999850409156, "REVERSED": 1.2140939951874465e-08}}
+{"rel": "SUBSIDIARY_OF", "src": "Source Music", "dst": "Hybe", "label": "1", "answer": "YES", "p": {"YES": 0.8877555449200166, "NO": 0.10815564810045557, "REVERSED": 0.004088806979527735}}
+{"rel": "SUBSIDIARY_OF", "src": "Ticketmaster", "dst": "Live Nation Entertainment", "label": "1", "answer": "NO", "p": {"YES": 7.601382672801694e-08, "NO": 0.9999932946943263, "REVERSED": 6.629291846987035e-06}}
+{"rel": "SUBSIDIARY_OF", "src": "Pledis Entertainment", "dst": "Hybe", "label": "1", "answer": "YES", "p": {"YES": 0.9995266945626833, "NO": 0.0002642502974439742, "REVERSED": 0.00020905513987273482}}
+{"rel": "SUBSIDIARY_OF", "src": "Hybe", "dst": "Big Hit Music", "label": "0", "answer": "NO", "p": {"YES": 1.3903880233321864e-08, "NO": 0.9999994793305736, "REVERSED": 5.067655461871064e-07}}
+{"rel": "SUBSIDIARY_OF", "src": "Columbia Records", "dst": "Sony Music Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9845607048826074, "NO": 0.015227477381436193, "REVERSED": 0.00021181773595638917}}
+{"rel": "SUBSIDIARY_OF", "src": "SM Entertainment", "dst": "Kakao Entertainment", "label": "1", "answer": "NO", "p": {"YES": 2.4757366204652806e-09, "NO": 0.9999998734611696, "REVERSED": 1.240630938237439e-07}}
+{"rel": "SUBSIDIARY_OF", "src": "Mnet", "dst": "CJ ENM", "label": "1", "answer": "NO", "p": {"YES": 2.0679824868169108e-07, "NO": 0.9998144106200677, "REVERSED": 0.00018538258168370136}}
+{"rel": "SUBSIDIARY_OF", "src": "Label SJ", "dst": "SM Entertainment", "label": "1", "answer": "YES", "p": {"YES": 0.9999900548333946, "NO": 8.9302142299229e-06, "REVERSED": 1.0149523754621335e-06}}
+{"rel": "SUBSIDIARY_OF", "src": "Big Hit Music", "dst": "Hybe", "label": "1", "answer": "NO", "p": {"YES": 0.014747463922274036, "NO": 0.9819854100259235, "REVERSED": 0.00326712605180242}}
+{"rel": "SUBSIDIARY_OF", "src": "Belift Lab", "dst": "ADOR", "label": "0", "answer": "NO", "p": {"YES": 8.121888041161191e-09, "NO": 0.999999986677843, "REVERSED": 5.200269051213725e-09}}
+{"rel": "WON_AWARD", "src": "Treasure", "dst": "M Countdown", "label": "1", "answer": "YES", "p": {"YES": 0.9999564265233256, "NO": 4.3451825695154225e-05, "REVERSED": 1.216509792210858e-07}}
+{"rel": "WON_AWARD", "src": "BoyNextDoor", "dst": "Inkigayo", "label": "1", "answer": "YES", "p": {"YES": 0.9999999494681863, "NO": 5.0531813685782394e-08, "REVERSED": 0.0}}
+{"rel": "WON_AWARD", "src": "Byun Baek-hyun", "dst": "MAMA Awards", "label": "1", "answer": "YES", "p": {"YES": 0.9998030862172211, "NO": 0.00019642169627860499, "REVERSED": 4.920865002858575e-07}}
+{"rel": "WON_AWARD", "src": "Kim Jae-joong", "dst": "The Fact Music Awards", "label": "1", "answer": "YES", "p": {"YES": 0.9999999923410307, "NO": 7.658969289675849e-09, "REVERSED": 0.0}}
+{"rel": "WON_AWARD", "src": "Billie Eilish", "dst": "Grammy Awards", "label": "0", "answer": "NO", "p": {"YES": 0.3205062004799416, "NO": 0.6790679939834388, "REVERSED": 0.0004258055366196283}}
+{"rel": "WON_AWARD", "src": "TripleS", "dst": "The Show", "label": "1", "answer": "YES", "p": {"YES": 0.9999995591552154, "NO": 4.408447846108293e-07, "REVERSED": 0.0}}
+{"rel": "WON_AWARD", "src": "Kang Daniel", "dst": "Asia Artist Awards", "label": "0", "answer": "NO", "p": {"YES": 6.152741704045137e-10, "NO": 0.9999998258892154, "REVERSED": 1.734955104048838e-07}}
+{"rel": "WON_AWARD", "src": "Enhypen", "dst": "Show Champion", "label": "1", "answer": "YES", "p": {"YES": 0.9999999943874747, "NO": 5.612525432309836e-09, "REVERSED": 0.0}}
+{"rel": "WON_AWARD", "src": "Rescene", "dst": "The Show", "label": "1", "answer": "YES", "p": {"YES": 0.9999999921977903, "NO": 7.802209652528153e-09, "REVERSED": 0.0}}
+{"rel": "WON_AWARD", "src": "AHOF", "dst": "Music Bank", "label": "1", "answer": "YES", "p": {"YES": 0.9999833988275528, "NO": 1.5734484865725165e-05, "REVERSED": 8.666875814992904e-07}}
+{"rel": "WON_AWARD", "src": "Cortis", "dst": "MAMA Awards", "label": "1", "answer": "NO", "p": {"YES": 0.00016489767695703123, "NO": 0.9996903491058484, "REVERSED": 0.0001447532171945804}}
+{"rel": "WON_AWARD", "src": "Lee Hye-ri", "dst": "Music Bank", "label": "0", "answer": "NO", "p": {"YES": 2.6426468292998523e-09, "NO": 0.9999997768141533, "REVERSED": 2.205431998340822e-07}}
+{"rel": "WON_AWARD", "src": "Billy Ray Cyrus", "dst": "The Voice", "label": "0", "answer": "NO", "p": {"YES": 2.2581518231478056e-08, "NO": 0.9999960081258398, "REVERSED": 3.9692926419784375e-06}}
+{"rel": "WON_AWARD", "src": "AKMU", "dst": "Show! Music Core", "label": "1", "answer": "YES", "p": {"YES": 0.9999999836944456, "NO": 1.6305554442194997e-08, "REVERSED": 0.0}}
+{"rel": "WON_AWARD", "src": "QWER", "dst": "Show Champion", "label": "1", "answer": "YES", "p": {"YES": 0.9999999023089273, "NO": 9.769107270678133e-08, "REVERSED": 0.0}}
+{"rel": "WON_AWARD", "src": "Ateez", "dst": "Show! Music Core", "label": "1", "answer": "YES", "p": {"YES": 0.999999407933988, "NO": 5.883989986099988e-07, "REVERSED": 3.6670134671938705e-09}}
+{"rel": "WON_AWARD", "src": "H1-Key", "dst": "The Show", "label": "1", "answer": "YES", "p": {"YES": 0.999999994589146, "NO": 5.410853959720788e-09, "REVERSED": 0.0}}
+{"rel": "WON_AWARD", "src": "Cortis", "dst": "Show! Music Core", "label": "1", "answer": "YES", "p": {"YES": 0.9999993134235976, "NO": 6.865764023835091e-07, "REVERSED": 0.0}}
+{"rel": "WON_AWARD", "src": "P1Harmony", "dst": "Show Champion", "label": "1", "answer": "YES", "p": {"YES": 0.9999999970709786, "NO": 2.929021385268513e-09, "REVERSED": 0.0}}
+{"rel": "WON_AWARD", "src": "STAYC", "dst": "The Show", "label": "1", "answer": "YES", "p": {"YES": 0.9999999899121101, "NO": 1.0087889772700056e-08, "REVERSED": 0.0}}
+{"rel": "WON_AWARD", "src": "Stray Kids", "dst": "MAMA Awards", "label": "1", "answer": "YES", "p": {"YES": 0.999999989157525, "NO": 1.084247508001421e-08, "REVERSED": 0.0}}
+{"rel": "WON_AWARD", "src": "Seventeen", "dst": "Show Champion", "label": "1", "answer": "YES", "p": {"YES": 0.9999965185671589, "NO": 3.4618740184751595e-06, "REVERSED": 1.9558822577971396e-08}}
+{"rel": "WON_AWARD", "src": "Jennie", "dst": "Daesang", "label": "0", "answer": "NO", "p": {"YES": 2.0128018603259637e-09, "NO": 0.9999999666153361, "REVERSED": 3.137186207057963e-08}}
+{"rel": "WON_AWARD", "src": "Nicki Minaj", "dst": "Grammy Awards", "label": "0", "answer": "NO", "p": {"YES": 3.295959438534892e-05, "NO": 0.999908878990927, "REVERSED": 5.8161414687744695e-05}}
+{"rel": "WON_AWARD", "src": "Seungri", "dst": "Asia Artist Awards", "label": "0", "answer": "NO", "p": {"YES": 6.46833455824897e-09, "NO": 0.9999996173346661, "REVERSED": 3.7619699927497343e-07}}
+{"rel": "WON_AWARD", "src": "Highlight", "dst": "Seoul Music Awards", "label": "1", "answer": "YES", "p": {"YES": 0.9999999265661927, "NO": 7.343380720351552e-08, "REVERSED": 0.0}}
+{"rel": "WON_AWARD", "src": "Jang Won-young", "dst": "Asia Artist Awards", "label": "1", "answer": "NO", "p": {"YES": 6.100254522891565e-06, "NO": 0.9998014222563036, "REVERSED": 0.00019247748917344918}}
+{"rel": "WON_AWARD", "src": "Zerobaseone", "dst": "Music Bank", "label": "1", "answer": "YES", "p": {"YES": 0.999884303740705, "NO": 0.00010984444744202623, "REVERSED": 5.851811853035983e-06}}
+{"rel": "WON_AWARD", "src": "BoyNextDoor", "dst": "The Show", "label": "1", "answer": "YES", "p": {"YES": 0.9999999929910556, "NO": 7.0089444069491e-09, "REVERSED": 0.0}}
+{"rel": "WON_AWARD", "src": "Day6", "dst": "Inkigayo", "label": "1", "answer": "YES", "p": {"YES": 0.9999998172995769, "NO": 1.8095775794728826e-07, "REVERSED": 1.7426650993060364e-09}}
+{"rel": "WON_AWARD", "src": "BTS", "dst": "Show! Music Core", "label": "1", "answer": "YES", "p": {"YES": 0.9999999384699819, "NO": 6.153001814280905e-08, "REVERSED": 0.0}}
+{"rel": "WON_AWARD", "src": "TWS", "dst": "Music Bank", "label": "1", "answer": "YES", "p": {"YES": 0.9999848857995005, "NO": 1.4881529098029777e-05, "REVERSED": 2.3267140139084957e-07}}
+{"rel": "WON_AWARD", "src": "Black Eyed Pilseung", "dst": "MAMA Awards", "label": "1", "answer": "NO", "p": {"YES": 8.150230104779872e-05, "NO": 0.9997562189195, "REVERSED": 0.0001622787794522948}}
+{"rel": "WON_AWARD", "src": "Cha Eun-woo", "dst": "MTV Video Music Awards", "label": "0", "answer": "NO", "p": {"YES": 0.010174965995083815, "NO": 0.977148869420937, "REVERSED": 0.012676164583979107}}
+{"rel": "WON_AWARD", "src": "Ive", "dst": "Inkigayo", "label": "1", "answer": "YES", "p": {"YES": 0.9999998730355457, "NO": 1.2696445439176306e-07, "REVERSED": 0.0}}

@@ -1,0 +1,69 @@
+{
+  "nodes": 4356,
+  "edges": 5117,
+  "node_types": {
+    "Song": 1792,
+    "Album": 1154,
+    "Artist": 932,
+    "Group": 286,
+    "Company": 75,
+    "Brand": 51,
+    "Event": 40,
+    "Award": 26
+  },
+  "edge_types": {
+    "RELEASED": 2975,
+    "MEMBER_OF": 708,
+    "WON_AWARD": 368,
+    "PERFORMED_AT": 348,
+    "COLLABORATED_WITH": 146,
+    "BRAND_AMBASSADOR": 120,
+    "LEFT_COMPANY": 105,
+    "DEBUTED_UNDER": 96,
+    "SIGNED_WITH": 82,
+    "NOMINATED_FOR": 60,
+    "RENEWED_CONTRACT": 31,
+    "LEFT_GROUP": 25,
+    "SUBSIDIARY_OF": 23,
+    "PRODUCED_FOR": 15,
+    "ACQUIRED_STAKE": 9,
+    "LEGAL_ACTION": 6
+  },
+  "origin": {
+    "rule": 5028,
+    "rule+llm": 37,
+    "llm": 52
+  },
+  "verified": {
+    "rule_policy": 1052,
+    "wikidata": 659,
+    "yes": 1102,
+    "unverified": 1880,
+    "human": 355,
+    "no_kept": 17,
+    "llm": 52
+  },
+  "log": {
+    "unverified": 1880,
+    "drop_human": 128,
+    "drop_verifier": 465,
+    "llm_new_edges": 52,
+    "llm_new_LEFT_COMPANY": 9,
+    "llm_new_SIGNED_WITH": 4,
+    "llm_confirms_rule": 37,
+    "llm_new_PERFORMED_AT": 7,
+    "llm_new_NOMINATED_FOR": 3,
+    "llm_new_COLLABORATED_WITH": 7,
+    "llm_new_WON_AWARD": 4,
+    "llm_new_SUBSIDIARY_OF": 2,
+    "llm_new_RENEWED_CONTRACT": 1,
+    "llm_new_PRODUCED_FOR": 4,
+    "llm_new_BRAND_AMBASSADOR": 1,
+    "llm_new_LEFT_GROUP": 1,
+    "llm_new_DEBUTED_UNDER": 1,
+    "llm_new_LEGAL_ACTION": 6,
+    "llm_new_ACQUIRED_STAKE": 2,
+    "new_nodes": 27,
+    "new_nodes_not_in_gazetteer": 23
+  }
+}

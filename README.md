@@ -72,21 +72,38 @@ cd src
 cd .. && sh report/make_report.sh
 ```
 
-## Ứng dụng cuối kỳ: chatbot hỏi đáp GraphRAG
+## Bài cuối kỳ (12/2026)
 
-Chatbot trả lời câu hỏi về mạng lưới nghệ sĩ – công ty – nhãn hàng bằng suy luận multi-hop trên đồ thị Neo4j, dùng mô hình ngôn ngữ nhỏ **Qwen2.5-7B** (≤ 9 tỷ tham số, chạy cục bộ qua Ollama).
+### 1. Làm giàu đồ thị bằng SLM (Qwen2.5-7B, 7,6 tỷ tham số, chạy cục bộ qua Ollama)
 
-1. **Nhận dạng thực thể** trong câu hỏi (Aho–Corasick trên bí danh các nút của đồ thị).
-2. **Text-to-Cypher:** SLM sinh truy vấn Cypher chỉ đọc (few-shot + lược đồ), chạy trên Neo4j để suy luận nhiều bước.
-3. **GraphRAG:** truy xuất đồ thị con quanh thực thể, đường đi ngắn nhất giữa các cặp thực thể, chỉ số PageRank/bậc/cộng đồng.
-4. **Sinh câu trả lời** chỉ từ dữ kiện đồ thị, kèm số dẫn chứng [n] trỏ tới câu báo gốc.
+| Bước | Script | Mô tả |
+| --- | --- | --- |
+| 11a | `src/verify_edges.py gold\|graph` | Mô hình kiểm chứng quan hệ: SLM đọc câu dẫn chứng, trả lời YES / NO / REVERSED cho từng cạnh do luật sinh ra |
+| 11b | `src/llm_extract.py -n 500 [--source articles]` | Mô hình NER + trích xuất quan hệ bằng SLM (structured output JSON Schema) + liên kết thực thể với từ điển |
+| 12 | `src/evaluate_graph.py all` | Đánh giá 4 lớp: NER (60 câu gán nhãn tay), bộ kiểm chứng (506 cạnh gán nhãn tay, dev/test), đối chiếu Wikidata, kiểm tra cấu trúc |
+| 13 | `src/build_graph_v2.py` | Hợp nhất → `data/graph_v2/` (chính sách trong `verify_edges.decide`) |
+| 10 | `src/sna.py` | Thế giới nhỏ (APL trên mọi cặp nút, so với Erdős–Rényi và mô hình cấu hình, hệ số σ), PageRank + 5 độ đo, Louvain/Leiden/LPA, k-core và hạt nhân cộng đồng |
 
-Giao diện hiển thị câu trả lời, đồ thị con (vis-network), chuỗi suy luận/Cypher và bảng dẫn chứng.
+### 2. Ứng dụng K-Graph (chatbot GraphRAG + dashboard + chân dung nút)
 
 ```bash
-brew install ollama && ollama serve &   # cửa sổ khác
+# Neo4j 5 (không cần GDS) và Ollama
+docker run -d -p 7474:7474 -p 7687:7687 -e NEO4J_AUTH=neo4j/<mật khẩu> -e NEO4J_PLUGINS='["apoc"]' neo4j:5-community
 ollama pull qwen2.5:7b
-cd app && ../.venv/bin/python server.py  # mở http://localhost:8501
+cd src
+python build_graph_v2.py && python sna.py && python load_neo4j.py   # nạp data/graph_v2 + chỉ số SNA
+cd ../app && python server.py                                        # http://localhost:8501
+python eval_qa.py                                                    # đánh giá 30 câu hỏi × 4 hệ thống
+```
+
+Luồng hỏi đáp: liên kết thực thể → SLM định tuyến sang 1 trong 16 công cụ suy luận đa bước (Cypher mẫu; `cypher` = Text2Cypher dự phòng) → truy xuất đồ thị con + đường đi ngắn nhất + chỉ số mạng → SLM sinh câu trả lời có chuỗi suy luận và trích dẫn câu báo. Giao diện có 4 chế độ (GraphRAG / Text2Cypher / RAG văn bản BM25 / chỉ LLM) để so sánh khi demo.
+
+### 3. Báo cáo và slide
+
+```bash
+python report/arxiv/gen_numbers.py   # điền số liệu + bảng từ các file JSON kết quả
+cd report/arxiv && pdflatex main && bibtex main && pdflatex main && pdflatex main
+NODE_PATH=<thư mục có pptxgenjs> node report/slides/build_slides.js
 ```
 
 ## Ví dụ truy vấn Cypher

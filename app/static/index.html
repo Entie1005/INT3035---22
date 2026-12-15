@@ -3,8 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>K-Graph Chatbot</title>
-<script src="https://unpkg.com/vis-network@9.1.9/standalone/umd/vis-network.min.js"></script>
+<link rel="icon" href="data:,">
+<title>K-Graph · Chatbot mạng lưới nghệ sĩ – công ty – nhãn hàng</title>
+<script src="/static/vendor/vis-network.min.js"></script>
+<script src="/static/vendor/chart.umd.js"></script>
 <style>
 :root{
   --bg:#0f1115;--panel:#171a21;--panel2:#1e222b;--line:#2a2f3a;--text:#e7e9ee;--muted:#9aa1ad;
@@ -12,72 +14,116 @@
 }
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font:14px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;height:100vh;display:flex;flex-direction:column}
-header{display:flex;align-items:center;gap:18px;padding:12px 20px;border-bottom:1px solid var(--line);background:var(--panel)}
-header h1{font-size:17px;margin:0;font-weight:650;letter-spacing:.2px}
+header{display:flex;align-items:center;gap:18px;padding:10px 20px;border-bottom:1px solid var(--line);background:var(--panel)}
+header h1{font-size:17px;margin:0;font-weight:650;letter-spacing:.2px;white-space:nowrap}
 header h1 span{color:var(--accent)}
-.stats{display:flex;gap:10px;margin-left:auto;flex-wrap:wrap}
-.stat{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:4px 10px;font-size:12px;color:var(--muted)}
+nav{display:flex;gap:4px}
+nav a{padding:6px 12px;border-radius:8px;color:var(--muted);cursor:pointer;text-decoration:none;font-weight:550}
+nav a.on{background:var(--panel2);color:var(--text);box-shadow:inset 0 -2px 0 var(--accent)}
+.stats{display:flex;gap:8px;margin-left:auto;flex-wrap:wrap}
+.stat{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:3px 9px;font-size:12px;color:var(--muted)}
 .stat b{color:var(--text);font-variant-numeric:tabular-nums}
-main{flex:1;display:grid;grid-template-columns:minmax(360px,42%) 1fr;min-height:0}
+.view{flex:1;min-height:0;display:none}
+.view.on{display:grid}
+#v-chat{grid-template-columns:minmax(360px,42%) 1fr}
 #chat{display:flex;flex-direction:column;border-right:1px solid var(--line);min-height:0}
 #log{flex:1;overflow:auto;padding:18px}
 .msg{margin-bottom:14px;max-width:96%}
 .user{margin-left:auto;background:var(--accent2);color:#fff;padding:9px 13px;border-radius:14px 14px 4px 14px;width:fit-content}
 .bot{background:var(--panel2);border:1px solid var(--line);padding:12px 14px;border-radius:14px 14px 14px 4px}
-.bot .meta{font-size:11.5px;color:var(--muted);margin-top:8px;display:flex;gap:10px;flex-wrap:wrap}
+.bot .meta{font-size:11.5px;color:var(--muted);margin-top:8px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .bot a.cite{color:var(--accent);text-decoration:none;font-weight:600;cursor:pointer}
-.chip{display:inline-block;font-size:11.5px;padding:2px 8px;border-radius:99px;background:#262b36;margin:2px 4px 2px 0;color:var(--text)}
+.chip{display:inline-block;font-size:11.5px;padding:2px 8px;border-radius:99px;background:#262b36;margin:2px 4px 2px 0;color:var(--text);cursor:pointer}
+.tool{font-size:11px;padding:1px 7px;border-radius:6px;background:#2b2140;color:#c4b5fd}
 .sugg{padding:0 18px 10px;display:flex;flex-wrap:wrap;gap:6px}
 .sugg button{background:transparent;border:1px solid var(--line);color:var(--muted);border-radius:99px;padding:5px 11px;font-size:12px;cursor:pointer}
 .sugg button:hover{border-color:var(--accent);color:var(--text)}
 form{display:flex;gap:8px;padding:12px 18px;border-top:1px solid var(--line);background:var(--panel)}
-input{flex:1;background:var(--panel2);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:11px 13px;font-size:14px;outline:none}
+input,select{background:var(--panel2);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:10px 12px;font-size:14px;outline:none}
+form input{flex:1}
 input:focus{border-color:var(--accent2)}
-form button{background:var(--accent);border:0;color:#fff;border-radius:10px;padding:0 18px;font-weight:600;cursor:pointer}
-form button:disabled{opacity:.5}
+button.pri{background:var(--accent);border:0;color:#fff;border-radius:10px;padding:0 18px;font-weight:600;cursor:pointer}
+button.pri:disabled{opacity:.5}
 #side{display:flex;flex-direction:column;min-height:0}
 .tabs{display:flex;gap:4px;padding:10px 14px 0;border-bottom:1px solid var(--line)}
 .tab{padding:8px 14px;cursor:pointer;color:var(--muted);border-bottom:2px solid transparent}
 .tab.on{color:var(--text);border-color:var(--accent)}
 .pane{flex:1;min-height:0;display:none;overflow:auto}
 .pane.on{display:block}
-#graph{width:100%;height:100%}
+.netbox{width:100%;height:100%}
 #pane-graph{position:relative;overflow:hidden}
 .legend{position:absolute;left:12px;bottom:12px;background:rgba(23,26,33,.9);border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:11.5px;display:flex;flex-wrap:wrap;gap:8px;max-width:70%}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;vertical-align:-1px}
 .pad{padding:16px 18px}
 .step{border-left:2px solid var(--accent2);padding:2px 0 10px 12px;margin-left:4px}
 .step b{display:block}
-.step span{color:var(--muted)}
+.step span{color:var(--muted);word-break:break-word}
 pre{background:#0b0d11;border:1px solid var(--line);border-radius:8px;padding:12px;overflow:auto;font-size:12.5px;white-space:pre-wrap}
 table{border-collapse:collapse;width:100%;font-size:12.5px}
 th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
 th{color:var(--muted);font-weight:600}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+tr.click{cursor:pointer}
+tr.click:hover td{background:#1b1f27}
 .ev{border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:10px;background:var(--panel)}
 .ev.hl{border-color:var(--accent)}
 .ev .h{font-size:12px;color:var(--muted);margin-bottom:4px}
 .ev .h b{color:var(--text)}
 .ev a{color:var(--accent2);font-size:12px;word-break:break-all}
-.card{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px;margin-bottom:14px}
-.card div{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
-.card small{color:var(--muted);display:block}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px;margin-bottom:14px}
+.cards>div{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.cards small{color:var(--muted);display:block}
+.kpi b{font-size:22px;display:block;font-variant-numeric:tabular-nums}
+.kpi small{font-size:11.5px}
 .path{font-size:13px;margin:6px 0;padding:8px 10px;background:var(--panel2);border-radius:8px}
 .path em{color:var(--accent);font-style:normal;font-size:11.5px}
 .empty{color:var(--muted);padding:40px;text-align:center}
 .typing{color:var(--muted);font-style:italic}
-@media (max-width:860px){main{grid-template-columns:1fr;grid-template-rows:55% 45%}#chat{border-right:0;border-bottom:1px solid var(--line)}}
+h2{font-size:15px;margin:22px 0 10px}
+h3{font-size:13.5px;margin:16px 0 8px;color:#cfd3da}
+.note{color:var(--muted);font-size:12.5px}
+/* dashboard */
+#v-dash{overflow:auto;display:none}
+#v-dash.on{display:block}
+.dash{max-width:1280px;margin:0 auto;padding:18px 22px 40px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.box canvas{max-height:280px}
+.comms{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.comm{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.comm .t{font-weight:650}
+.comm .s{color:var(--muted);font-size:12px;margin:2px 0 8px}
+.bar{height:6px;border-radius:3px;background:var(--panel2);overflow:hidden;display:flex;margin:6px 0}
+.bar i{display:block;height:100%}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-bottom:8px}
+.seg a{padding:4px 10px;font-size:12px;cursor:pointer;color:var(--muted)}
+.seg a.on{background:var(--panel2);color:var(--text)}
+/* chân dung */
+#v-node{grid-template-columns:400px 1fr}
+#nleft{border-right:1px solid var(--line);overflow:auto;padding:16px}
+#nright{display:flex;flex-direction:column;min-height:0}
+.searchbox{position:relative}
+.searchbox input{width:100%}
+.dd{position:absolute;left:0;right:0;top:44px;background:var(--panel2);border:1px solid var(--line);border-radius:10px;z-index:5;max-height:320px;overflow:auto}
+.dd div{padding:7px 12px;cursor:pointer}
+.dd div:hover{background:#2a2f3a}
+.badge{display:inline-block;font-size:11px;padding:1px 7px;border-radius:6px;color:#0f1115;font-weight:650}
+@media (max-width:960px){#v-chat,#v-node{grid-template-columns:1fr;grid-template-rows:55% 45%}.grid2{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <header>
-  <h1>K-Graph <span>Chatbot</span> · Hỏi đáp mạng lưới nghệ sĩ – công ty – nhãn hàng</h1>
+  <h1>K-Graph <span>Chatbot</span></h1>
+  <nav><a data-v="chat" class="on">💬 Hỏi đáp</a><a data-v="dash">📊 Phân tích mạng</a><a data-v="node">🧭 Chân dung nút</a></nav>
   <div class="stats" id="stats"></div>
 </header>
-<main>
+
+<!-- ================= Hỏi đáp ================= -->
+<main class="view on" id="v-chat">
   <section id="chat">
-    <div id="log"><div class="msg bot">Xin chào! Hãy hỏi về nghệ sĩ K-pop/US-UK, công ty giải trí hoặc nhãn hàng. Mỗi câu trả lời được suy luận trên đồ thị tri thức Neo4j (xây dựng từ 33.118 bài báo) và kèm dẫn chứng báo chí.</div></div>
+    <div id="log"><div class="msg bot">Xin chào! Hãy hỏi về nghệ sĩ K-pop/US-UK, công ty giải trí hoặc nhãn hàng. Mỗi câu trả lời được suy luận nhiều bước trên đồ thị tri thức Neo4j (xây dựng từ 33.118 bài báo) bằng mô hình Qwen2.5-7B và kèm dẫn chứng báo chí.</div></div>
     <div class="sugg" id="sugg"></div>
-    <form id="f"><input id="q" placeholder="Ví dụ: Nhãn hàng nào có đại sứ cùng công ty với Jennie?" autocomplete="off"><button id="send">Hỏi</button></form>
+    <form id="f"><select id="mode" title="Chế độ"><option value="graphrag">GraphRAG</option><option value="cypher">Text2Cypher</option><option value="textrag">RAG văn bản</option><option value="llm">Chỉ LLM</option></select><input id="q" placeholder="Ví dụ: Nhãn hàng nào có đại sứ cùng công ty với Jennie?" autocomplete="off"><button class="pri" id="send">Hỏi</button></form>
   </section>
   <section id="side">
     <div class="tabs">
@@ -85,98 +131,238 @@ th{color:var(--muted);font-weight:600}
       <div class="tab" data-p="reason">Suy luận</div>
       <div class="tab" data-p="ev">Dẫn chứng</div>
     </div>
-    <div class="pane on" id="pane-graph"><div id="graph"><div class="empty">Đồ thị con của câu trả lời sẽ hiện ở đây.</div></div><div class="legend" id="legend"></div></div>
+    <div class="pane on" id="pane-graph"><div id="graph" class="netbox"><div class="empty">Đồ thị con của câu trả lời sẽ hiện ở đây.</div></div><div class="legend" id="legend"></div></div>
     <div class="pane pad" id="pane-reason"><div class="empty">Chưa có câu hỏi.</div></div>
     <div class="pane pad" id="pane-ev"><div class="empty">Chưa có câu hỏi.</div></div>
   </section>
 </main>
+
+<!-- ================= Dashboard ================= -->
+<main class="view" id="v-dash"><div class="dash" id="dash"><div class="empty">Đang tải số liệu phân tích mạng…</div></div></main>
+
+<!-- ================= Chân dung nút ================= -->
+<main class="view" id="v-node">
+  <section id="nleft">
+    <div class="searchbox"><input id="ns" placeholder="Tìm nghệ sĩ, nhóm, công ty, nhãn hàng…" autocomplete="off"><div class="dd" id="dd" hidden></div></div>
+    <div id="ninfo"><div class="empty">Chọn một nút để xem chân dung toàn cảnh: chỉ số mạng, cộng đồng, quan hệ và dòng thời gian.</div></div>
+  </section>
+  <section id="nright">
+    <div class="tabs"><div class="tab on" data-np="ego">Đồ thị ego</div><div class="tab" data-np="rels">Quan hệ & dẫn chứng</div><div class="tab" data-np="time">Dòng thời gian</div></div>
+    <div class="pane on" id="np-ego" style="position:relative;overflow:hidden"><div id="egonet" class="netbox"></div></div>
+    <div class="pane pad" id="np-rels"></div>
+    <div class="pane pad" id="np-time"></div>
+  </section>
+</main>
+
 <script>
 const COLORS={Artist:"#ff5c8a",Group:"#7c8cff",Company:"#f5a524",Brand:"#3ecf8e",Award:"#e879f9",Event:"#22d3ee",Song:"#6b7280",Album:"#9ca3af"};
-const SUGG=["Nhãn hàng nào có đại sứ cùng công ty với Jennie?","Những ai từng rời HYBE và sau đó ký với công ty nào?",
- "BLACKPINK và Dior liên hệ với nhau như thế nào?","Các công ty con của HYBE quản lý những nhóm nào?",
- "Ai có PageRank cao nhất trong cộng đồng của BTS?","NewJeans có quan hệ gì với ADOR?"];
+const REL_VI={MEMBER_OF:"thành viên",DEBUTED_UNDER:"ra mắt dưới",SIGNED_WITH:"ký với",RENEWED_CONTRACT:"tái ký",LEFT_COMPANY:"rời công ty",LEFT_GROUP:"rời nhóm",COLLABORATED_WITH:"hợp tác",BRAND_AMBASSADOR:"đại sứ",RELEASED:"phát hành",WON_AWARD:"đoạt giải",NOMINATED_FOR:"đề cử",PERFORMED_AT:"biểu diễn tại",SUBSIDIARY_OF:"công ty con của",ACQUIRED_STAKE:"mua cổ phần",PRODUCED_FOR:"sản xuất cho",LEGAL_ACTION:"kiện"};
+const SUGG=["Nhãn hàng nào có đại sứ cùng công ty với Jennie?","Những ai đã rời SM Entertainment và sau đó ký với công ty nào?",
+ "BLACKPINK và Dior liên hệ với nhau như thế nào?","HYBE và các công ty con quản lý những nhóm nào?",
+ "Cộng đồng của Stray Kids gồm những ai?","Dior nên chọn ai làm đại sứ tiếp theo?","Công ty nào có PageRank cao nhất?","IVE và aespa có điểm gì chung?"];
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-let net=null;
+const fmt=(v,d=0)=>typeof v==="number"?v.toLocaleString("vi-VN",{maximumFractionDigits:d,minimumFractionDigits:d}):esc(v);
+const badge=t=>`<span class="badge" style="background:${COLORS[t]||"#888"}">${t}</span>`;
+let net=null, egonet=null, SNA=null;
 
+/* ---------- điều hướng ---------- */
+document.querySelectorAll("nav a").forEach(a=>a.onclick=()=>go(a.dataset.v));
+function go(v){
+  document.querySelectorAll("nav a").forEach(x=>x.classList.toggle("on",x.dataset.v===v));
+  document.querySelectorAll(".view").forEach(x=>x.classList.toggle("on",x.id==="v-"+v));
+  if(v==="dash"&&!SNA)loadDash();
+  if(v==="node"&&egonet)setTimeout(()=>egonet.fit(),50);
+}
 fetch("/api/overview").then(r=>r.json()).then(o=>{
-  $("#stats").innerHTML=[["Nút",o.nodes],["Cạnh",o.edges],["Loại quan hệ",o.rel_types],["Cộng đồng Louvain",o.communities],["SLM",o.model]]
+  $("#stats").innerHTML=[["Nút",o.nodes],["Cạnh",o.edges],["Loại quan hệ",o.rel_types],["Cộng đồng",o.communities],["L",o.apl],["SLM",o.model]]
     .map(([k,v])=>`<div class="stat">${k}: <b>${typeof v==="number"?v.toLocaleString("vi-VN"):esc(v)}</b></div>`).join("");
 });
+
+/* ---------- hỏi đáp ---------- */
 $("#legend").innerHTML=Object.entries(COLORS).map(([k,c])=>`<span><i style="background:${c}"></i>${k}</span>`).join("");
 $("#sugg").innerHTML=SUGG.map(s=>`<button type="button">${esc(s)}</button>`).join("");
 $("#sugg").onclick=e=>{if(e.target.tagName==="BUTTON"){$("#q").value=e.target.textContent;ask();}};
-document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>show(t.dataset.p));
+document.querySelectorAll("#side .tab").forEach(t=>t.onclick=()=>show(t.dataset.p));
 function show(p){
-  document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("on",x.dataset.p===p));
-  document.querySelectorAll(".pane").forEach(x=>x.classList.toggle("on",x.id==="pane-"+p));
+  document.querySelectorAll("#side .tab").forEach(x=>x.classList.toggle("on",x.dataset.p===p));
+  document.querySelectorAll("#side .pane").forEach(x=>x.classList.toggle("on",x.id==="pane-"+p));
   if(p==="graph"&&net)net.fit();
 }
 $("#f").onsubmit=e=>{e.preventDefault();ask();};
-
 function add(html,cls){const d=document.createElement("div");d.className="msg "+cls;d.innerHTML=html;$("#log").appendChild(d);$("#log").scrollTop=1e9;return d;}
-
-async function ask(){
-  const q=$("#q").value.trim(); if(!q)return;
-  $("#q").value=""; $("#send").disabled=true;
+async function ask(q){
+  q=q||$("#q").value.trim(); if(!q)return;
+  go("chat"); $("#q").value=""; $("#send").disabled=true;
   add(esc(q),"user");
-  const w=add('<span class="typing">Đang nhận dạng thực thể, sinh Cypher và suy luận trên đồ thị…</span>',"bot");
+  const mode=$("#mode").value;
+  const w=add(`<span class="typing">${mode==="llm"?"Đang hỏi SLM (không truy xuất đồ thị)…":"Đang liên kết thực thể, định tuyến và suy luận nhiều bước trên đồ thị…"}</span>`,"bot");
   try{
-    const r=await fetch("/api/ask",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({question:q})});
+    const r=await fetch("/api/ask",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({question:q,mode})});
     const d=await r.json(); if(d.error)throw new Error(d.error);
     render(w,d);
   }catch(err){w.innerHTML="Lỗi: "+esc(err.message);}
   $("#send").disabled=false; $("#q").focus();
 }
-
 function fmtAnswer(t){
   return esc(t).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/\[(\d+)\]/g,'<a class="cite" data-n="$1">[$1]</a>').replace(/\n/g,"<br>");
 }
-
 function render(w,d){
-  const ents=d.entities.map(e=>`<span class="chip" style="border-left:3px solid ${COLORS[e.type]}">${esc(e.name)} · ${e.type}</span>`).join("");
-  w.innerHTML=`<div>${fmtAnswer(d.answer)}</div><div class="meta"><span>${ents}</span><span>${d.graph.nodes.length} nút · ${d.graph.edges.length} cạnh · ${d.evidence.length} dẫn chứng · ${d.seconds}s</span></div>`;
+  if(d.mode==="llm"){w.innerHTML=`<div>${fmtAnswer(d.answer)}</div><div class="meta"><span class="tool">chỉ LLM · không dẫn chứng</span><span>${d.seconds}s</span></div>`;return;}
+  if(d.mode==="textrag"){
+    w.innerHTML=`<div>${fmtAnswer(d.answer)}</div><div class="meta"><span class="tool">RAG văn bản (BM25)</span><span>${d.passages.length} đoạn · ${d.seconds}s</span></div>`;
+    $("#pane-ev").innerHTML=d.passages.map((p,i)=>`<div class="ev" id="ev${i+1}"><div class="h">[${i+1}]</div><div>“${esc(p.sentence)}”</div><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.url)}</a></div>`).join("");
+    w.querySelectorAll("a.cite").forEach(a=>a.onclick=()=>{show("ev");document.getElementById("ev"+a.dataset.n)?.scrollIntoView({block:"center"});});
+    return;}
+  const ents=d.entities.map(e=>`<span class="chip" data-id="${esc(e.id)}" style="border-left:3px solid ${COLORS[e.type]}">${esc(e.name)} · ${e.type}</span>`).join("");
+  w.innerHTML=`<div>${fmtAnswer(d.answer)}</div><div class="meta"><span class="tool">${esc(d.route?.tool||"cypher")}</span><span>${ents}</span><span>${d.graph.nodes.length} nút · ${d.graph.edges.length} cạnh · ${d.evidence.length} dẫn chứng · ${d.seconds}s</span></div>`;
   w.querySelectorAll("a.cite").forEach(a=>a.onclick=()=>{show("ev");const el=document.getElementById("ev"+a.dataset.n);if(el){el.scrollIntoView({block:"center"});el.classList.add("hl");setTimeout(()=>el.classList.remove("hl"),1600);}});
-  drawGraph(d.graph); drawReason(d); drawEvidence(d);
+  w.querySelectorAll(".chip").forEach(c=>c.onclick=()=>openNode(c.dataset.id));
+  net=drawNet("#graph",d.graph,true); drawReason(d); drawEvidence(d);
   $("#log").scrollTop=1e9;
 }
-
-function drawGraph(g){
+function drawNet(sel,g,clickable,noLabels){
   const nodes=g.nodes.map(n=>({id:n.id,label:n.label,title:`${n.label} (${n.type})${n.rank?" · hạng PageRank "+n.rank:""}`,
     color:{background:COLORS[n.type]||"#888",border:n.focus?"#fff":n.result?"#ffd166":"#0f1115"},borderWidth:n.focus?4:n.result?3:1,
-    size:n.focus?30:n.rank?Math.max(10,28-Math.log2(n.rank)*2.2):10,font:{color:"#e7e9ee",size:n.focus?16:12,strokeWidth:3,strokeColor:"#0f1115"}}));
-  const edges=g.edges.map((e,i)=>({id:i,from:e.from,to:e.to,label:e.label,arrows:e.label==="COLLABORATED_WITH"?"":"to",
+    size:n.focus?30:n.rank?Math.max(8,30-Math.log2(n.rank)*2.2):9,font:{color:"#e7e9ee",size:n.focus?16:12,strokeWidth:3,strokeColor:"#0f1115"}}));
+  const edges=g.edges.map((e,i)=>({id:i,from:e.from,to:e.to,label:noLabels?undefined:(REL_VI[e.label]||e.label),arrows:e.label==="COLLABORATED_WITH"?"":"to",
     width:e.path?3.5:Math.min(1+Math.log2(e.support||1),4),color:{color:e.path?"#ff5c8a":"#4b5263"},
-    font:{color:"#9aa1ad",size:9,strokeWidth:0,align:"middle"},title:`${e.label} · support ${e.support}`}));
-  const el=$("#graph"); el.innerHTML="";
-  net=new vis.Network(el,{nodes:new vis.DataSet(nodes),edges:new vis.DataSet(edges)},{
+    font:{color:"#9aa1ad",size:9,strokeWidth:0,align:"middle"},title:`${e.label} · ${e.support} bài báo`}));
+  const el=$(sel); el.innerHTML="";
+  const n=new vis.Network(el,{nodes:new vis.DataSet(nodes),edges:new vis.DataSet(edges)},{
     physics:{solver:"forceAtlas2Based",forceAtlas2Based:{gravitationalConstant:-60,springLength:110},stabilization:{iterations:200}},
     interaction:{hover:true,tooltipDelay:120},nodes:{shape:"dot"},edges:{smooth:{type:"continuous"}}});
+  if(clickable)n.on("doubleClick",p=>{if(p.nodes.length)openNode(p.nodes[0]);});
+  return n;
 }
-
+function table(rows){
+  if(!rows.length)return"";
+  const cols=Object.keys(rows[0]);
+  return `<table><tr>${cols.map(c=>`<th>${esc(c)}</th>`).join("")}</tr>`+rows.map(r=>`<tr>${cols.map(c=>`<td>${esc(Array.isArray(r[c])?r[c].join(" → "):typeof r[c]==="string"&&r[c].length>160?r[c].slice(0,160)+"…":r[c])}</td>`).join("")}</tr>`).join("")+`</table>`;
+}
 function drawReason(d){
   let h=d.steps.map((s,i)=>`<div class="step"><b>${i+1}. ${esc(s.title)}</b><span>${esc(s.detail)}</span></div>`).join("");
   const pf=Object.entries(d.profiles);
   if(pf.length){
-    h+=`<h3>Chỉ số mạng của thực thể</h3><div class="card">`+pf.map(([id,p])=>{
+    h+=`<h3>Chỉ số mạng của thực thể</h3><div class="cards">`+pf.map(([id,p])=>{
       const e=d.entities.find(x=>x.id===id);
-      return `<div><b>${esc(e.name)}</b><small>${e.type}</small><small>PageRank ${p.pagerank} · hạng ${p.rank??"-"}</small><small>Bậc ${p.degree}</small><small>Cộng đồng #${p.community} (${p.community_size} nút)</small></div>`;}).join("")+`</div>`;
+      return `<div><b>${esc(e.name)}</b> ${badge(e.type)}<small>PageRank ${p.pagerank}e-3 · hạng ${p.rank??"-"}</small><small>Bậc ${p.degree} · betweenness ${p.betweenness}</small><small>Coreness ${p.coreness} · cộng đồng #${p.community} (${p.community_size} nút)</small></div>`;}).join("")+`</div>`;
   }
   if(d.paths.length){
-    h+=`<h3>Đường đi ngắn nhất (multi-hop)</h3>`+d.paths.map(p=>`<div class="path">`+p.nodes.map((n,i)=>esc(n)+(i<p.rels.length?` <em>—${p.rels[i]}—</em> `:"")).join("")+`</div>`).join("");
+    h+=`<h3>Đường đi ngắn nhất (multi-hop)</h3>`+d.paths.map(p=>`<div class="path">`+p.nodes.map((n,i)=>esc(n)+(i<p.rels.length?` <em>—${REL_VI[p.rels[i]]||p.rels[i]}—</em> `:"")).join("")+`</div>`).join("");
   }
-  h+=`<h3>Truy vấn Cypher do SLM sinh</h3><pre>${esc(d.cypher||"(không có)")}</pre>`;
+  h+=`<h3>Truy vấn Cypher (${esc(d.route?.tool||"cypher")})</h3><pre>${esc(d.cypher||"(không có)")}</pre>`;
   if(d.cypher_error)h+=`<p style="color:var(--warn)">${esc(d.cypher_error)}</p>`;
-  if(d.rows.length){
-    const cols=Object.keys(d.rows[0]);
-    h+=`<table><tr>${cols.map(c=>`<th>${esc(c)}</th>`).join("")}</tr>`+d.rows.map(r=>`<tr>${cols.map(c=>`<td>${esc(Array.isArray(r[c])?r[c].join(" → "):typeof r[c]==="string"&&r[c].length>160?r[c].slice(0,160)+"…":r[c])}</td>`).join("")}</tr>`).join("")+`</table>`;
-  }
+  h+=table(d.rows);
   $("#pane-reason").innerHTML=h;
 }
-
 function drawEvidence(d){
-  $("#pane-ev").innerHTML=d.evidence.length?d.evidence.map(e=>`<div class="ev" id="ev${e.n}"><div class="h">[${e.n}] <b>${esc(e.s)}</b> —${e.rel}→ <b>${esc(e.t)}</b> · ${e.support} bài báo · ${esc(e.date||"")}</div>
+  $("#pane-ev").innerHTML=d.evidence.length?d.evidence.map(e=>`<div class="ev" id="ev${e.n}"><div class="h">[${e.n}] <b>${esc(e.s)}</b> —${REL_VI[e.rel]||e.rel}→ <b>${esc(e.t)}</b> · ${e.support} bài báo · ${esc(e.date||"")}</div>
     <div>“${esc(e.sentence)}”</div>${e.url?`<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.url)}</a>`:""}</div>`).join(""):'<div class="empty">Không có dẫn chứng.</div>';
+}
+
+/* ---------- dashboard phân tích mạng ---------- */
+Chart.defaults.color="#9aa1ad"; Chart.defaults.borderColor="#2a2f3a"; Chart.defaults.font.size=11.5;
+async function loadDash(){
+  SNA=await (await fetch("/api/sna")).json();
+  const s=SNA, sw=s.small_world.full, swc=s.small_world.core, cf=s.communities.full.louvain, cc=s.communities.core.louvain, q=s.quality||null;
+  const kpi=(v,l,sub)=>`<div class="kpi"><b>${v}</b><small>${l}</small>${sub?`<small>${sub}</small>`:""}</div>`;
+  let h=`<h2>Tổng quan mạng</h2><div class="cards">
+   ${kpi(fmt(s.nodes),"nút",`lõi: ${fmt(s.core_nodes)}`)}${kpi(fmt(s.edges),"cạnh",`lõi: ${fmt(s.core_edges)}`)}
+   ${kpi(fmt(sw.apl,2),"đường đi ngắn nhất TB (L)",`đường kính ${sw.diameter} · ${fmt(sw.share_pairs_within_6*100,1)}% cặp ≤ 6 bước`)}
+   ${kpi(fmt(sw.sigma,1),"hệ số small-world σ",`σ > 1 ⇒ thế giới nhỏ`)}
+   ${kpi(fmt(cf.count),"cộng đồng Louvain",`Q = ${fmt(cf.modularity,3)}`)}
+   ${kpi(fmt(s.kcore.core_kmax),"k-core lớn nhất (lõi)",`${s.kcore.core_nucleus_size} nút hạt nhân`)}
+   ${q?kpi(fmt(q.precision_after*100,1)+"%","độ chính xác cạnh (ước lượng)",`giữa kỳ: ${fmt(q.precision_before*100,1)}%`):""}
+  </div>
+  <h2>1 · Thế giới nhỏ</h2>
+  <div class="grid2"><div class="box"><h3>Phân bố khoảng cách ngắn nhất (mọi cặp nút)</h3><canvas id="cDist"></canvas></div>
+  <div class="box"><h3>So sánh với đồ thị ngẫu nhiên cùng số nút/cạnh</h3>
+   <table><tr><th></th><th class="num">L</th><th class="num">C (transitivity)</th></tr>
+   ${[["Mạng thực (đầy đủ)",sw.apl,sw.transitivity],["Erdős–Rényi",sw.random.erdos_renyi.apl,sw.random.erdos_renyi.transitivity],["Mô hình cấu hình",sw.random.configuration.apl,sw.random.configuration.transitivity],
+      ["Mạng thực (lõi)",swc.apl,swc.transitivity],["Erdős–Rényi (lõi)",swc.random.erdos_renyi.apl,swc.random.erdos_renyi.transitivity]]
+      .map(r=>`<tr><td>${r[0]}</td><td class="num">${fmt(r[1],2)}</td><td class="num">${fmt(r[2],4)}</td></tr>`).join("")}</table>
+   <p class="note">L của mạng thực xấp xỉ ln N / ln ⟨k⟩ = ${fmt(sw.ln_n_over_ln_k,2)}, trong khi hệ số phân cụm cao hơn đồ thị ngẫu nhiên ${fmt(sw.transitivity/sw.random.erdos_renyi.transitivity,0)} lần ⇒ σ = ${fmt(sw.sigma,1)}: mạng có tính chất thế giới nhỏ. Thành phần liên thông lớn nhất chứa ${fmt(sw.lcc_ratio*100,1)}% số nút; phân bố bậc đuôi dài (α ≈ ${fmt(s.powerlaw_alpha,2)}).</p></div></div>
+  <h2>2 · Xếp hạng nút</h2>
+  <div class="grid2"><div class="box"><div class="seg" id="segM">${["pagerank","betweenness","degree","eigenvector"].map((m,i)=>`<a data-m="${m}" class="${i?"":"on"}">${m}</a>`).join("")}</div><div id="rankT"></div></div>
+  <div class="box"><div class="seg" id="segT">${["Artist","Group","Company","Brand","Award","Event"].map((t,i)=>`<a data-t="${t}" class="${i?"":"on"}">${t}</a>`).join("")}</div><div id="rankTy"></div>
+  <p class="note">Tương quan hạng Spearman trên đồ thị lõi: PageRank–bậc ${fmt(s.rank_correlation_core["pagerank~degree"].spearman,2)}, PageRank–betweenness ${fmt(s.rank_correlation_core["pagerank~betweenness"].spearman,2)}, bậc–betweenness ${fmt(s.rank_correlation_core["degree~betweenness"].spearman,2)}. PageRank đề cao các nút được nhiều nút quan trọng trỏ tới (công ty, giải thưởng), còn bậc đề cao nghệ sĩ/nhóm có nhiều quan hệ.</p></div></div>
+  <h2>3 · Cộng đồng và hạt nhân</h2>
+  <div class="grid2"><div class="box"><h3>So sánh thuật toán phát hiện cộng đồng</h3><table><tr><th>Thuật toán</th><th class="num">Số cộng đồng</th><th class="num">Modularity</th><th class="num">NMI so với Louvain</th></tr>
+   <tr><td>Louvain (tốt nhất / 10 seed)</td><td class="num">${cf.count}</td><td class="num">${fmt(cf.modularity,3)}</td><td class="num">${fmt(cf.stability_nmi_mean,3)}*</td></tr>
+   ${s.communities.full.leiden?`<tr><td>Leiden</td><td class="num">${s.communities.full.leiden.count}</td><td class="num">${fmt(s.communities.full.leiden.modularity,3)}</td><td class="num">${fmt(s.communities.full.leiden.nmi_vs_louvain,3)}</td></tr>`:""}
+   <tr><td>Label Propagation</td><td class="num">${s.communities.full.label_propagation.count}</td><td class="num">${fmt(s.communities.full.label_propagation.modularity,3)}</td><td class="num">${fmt(s.communities.full.label_propagation.nmi_vs_louvain,3)}</td></tr></table>
+   <p class="note">* NMI trung bình giữa các lần chạy Louvain với seed khác nhau (độ ổn định).</p></div>
+   <div class="box"><h3>Hạt nhân toàn mạng lõi: ${s.kcore.core_kmax}-core (${s.kcore.core_nucleus_size} nút)</h3><div>${s.kcore.core_nucleus.slice(0,40).map(n=>`<span class="chip" data-name="${esc(n.name)}" style="border-left:3px solid ${COLORS[n.type]}">${esc(n.name)}</span>`).join("")}</div><canvas id="cCore" style="margin-top:10px;max-height:180px"></canvas></div></div>
+  <h3>Các cộng đồng lớn nhất của đồ thị lõi (đặt tên theo 3 nút PageRank cao nhất)</h3>
+  <div class="comms">${s.core_communities_top.slice(0,12).map(c=>{
+     const tot=Object.values(c.types).reduce((a,b)=>a+b,0);
+     return `<div class="comm"><div class="t">#${c.id} · ${esc(c.label)}</div><div class="s">${c.size} nút · mật độ ${fmt(c.density,3)} · hạt nhân ${c.nucleus_k}-core</div>
+      <div class="bar">${Object.entries(c.types).map(([t,v])=>`<i title="${t}: ${v}" style="width:${100*v/tot}%;background:${COLORS[t]}"></i>`).join("")}</div>
+      <div class="note"><b>Hạt nhân:</b> ${c.nucleus.slice(0,8).map(esc).join(", ")}</div>
+      ${c.companies.length?`<div class="note"><b>Công ty:</b> ${c.companies.map(esc).join(", ")}</div>`:""}
+      ${c.brands.length?`<div class="note"><b>Nhãn hàng:</b> ${c.brands.map(esc).join(", ")}</div>`:""}</div>`;}).join("")}</div>`;
+  if(q){
+    h+=`<h2>4 · Chất lượng đồ thị sau làm giàu</h2><div class="box"><table><tr><th>Quan hệ</th><th class="num">Giữa kỳ</th><th class="num">Cuối kỳ</th><th class="num">Số cạnh cuối kỳ</th></tr>
+    ${Object.entries(q.by_rel).map(([r,v])=>`<tr><td>${r}</td><td class="num">${fmt(v.before*100,0)}%</td><td class="num">${fmt(v.after*100,0)}%</td><td class="num">${fmt(v.edges)}</td></tr>`).join("")}</table></div>`;
+  }
+  $("#dash").innerHTML=h;
+  const hist=sw.distance_hist, histc=swc.distance_hist, xs=[...new Set([...Object.keys(hist),...Object.keys(histc)].map(Number))].sort((a,b)=>a-b);
+  new Chart($("#cDist"),{type:"bar",data:{labels:xs,datasets:[
+    {label:"Đồ thị đầy đủ",data:xs.map(x=>100*(hist[x]||0)/sw.pairs),backgroundColor:"#7c8cff"},
+    {label:"Đồ thị lõi",data:xs.map(x=>100*(histc[x]||0)/swc.pairs),backgroundColor:"#ff5c8a"}]},
+    options:{scales:{x:{title:{display:true,text:"số bước"}},y:{title:{display:true,text:"% cặp nút"}}}}});
+  const sh=s.kcore.core_shell_sizes;
+  new Chart($("#cCore"),{type:"bar",data:{labels:Object.keys(sh).map(k=>"k="+k),datasets:[{label:"số nút theo coreness",data:Object.values(sh),backgroundColor:"#3ecf8e"}]},options:{plugins:{legend:{display:false}},scales:{y:{type:"logarithmic"}}}});
+  const rank=(m)=>{$("#rankT").innerHTML=`<table><tr><th>#</th><th>Nút</th><th>Loại</th><th class="num">${m}</th></tr>`+s.top[m].map((n,i)=>`<tr class="click" data-id="${esc(n.id)}"><td>${i+1}</td><td>${esc(n.name)}</td><td>${badge(n.type)}</td><td class="num">${fmt(n.value,4)}</td></tr>`).join("")+`</table>`;bindRows("#rankT");};
+  const rankTy=(t)=>{$("#rankTy").innerHTML=`<table><tr><th>#</th><th>${t}</th><th class="num">PageRank ×10³</th></tr>`+s.top_by_type[t].map((n,i)=>`<tr class="click" data-id="${esc(n.id)}"><td>${i+1}</td><td>${esc(n.name)}</td><td class="num">${fmt(n.value*1000,3)}</td></tr>`).join("")+`</table>`;bindRows("#rankTy");};
+  rank("pagerank"); rankTy("Artist");
+  $("#segM").onclick=e=>{if(e.target.dataset.m){$("#segM").querySelectorAll("a").forEach(a=>a.classList.toggle("on",a===e.target));rank(e.target.dataset.m);}};
+  $("#segT").onclick=e=>{if(e.target.dataset.t){$("#segT").querySelectorAll("a").forEach(a=>a.classList.toggle("on",a===e.target));rankTy(e.target.dataset.t);}};
+  $("#dash").querySelectorAll(".chip[data-name]").forEach(c=>c.onclick=async()=>{const r=await (await fetch("/api/search?q="+encodeURIComponent(c.dataset.name))).json();if(r.length)openNode(r[0].id);});
+}
+function bindRows(sel){$(sel).querySelectorAll("tr.click").forEach(r=>r.onclick=()=>openNode(r.dataset.id));}
+
+/* ---------- chân dung nút ---------- */
+document.querySelectorAll("#nright .tab").forEach(t=>t.onclick=()=>{
+  document.querySelectorAll("#nright .tab").forEach(x=>x.classList.toggle("on",x===t));
+  document.querySelectorAll("#nright .pane").forEach(x=>x.classList.toggle("on",x.id==="np-"+t.dataset.np));
+  if(t.dataset.np==="ego"&&egonet)egonet.fit();
+});
+let st=null;
+$("#ns").oninput=()=>{clearTimeout(st);st=setTimeout(async()=>{
+  const q=$("#ns").value.trim(); if(!q){$("#dd").hidden=true;return;}
+  const r=await (await fetch("/api/search?q="+encodeURIComponent(q))).json();
+  $("#dd").innerHTML=r.map(n=>`<div data-id="${esc(n.id)}">${esc(n.name)} ${badge(n.type)}</div>`).join("")||'<div class="note">Không tìm thấy</div>';
+  $("#dd").hidden=false;
+  $("#dd").querySelectorAll("div[data-id]").forEach(d=>d.onclick=()=>{$("#dd").hidden=true;openNode(d.dataset.id);});
+},180);};
+async function openNode(id){
+  go("node");
+  const d=await (await fetch("/api/node?id="+encodeURIComponent(id))).json();
+  if(d.error){$("#ninfo").innerHTML=`<div class="empty">${esc(d.error)}</div>`;return;}
+  const p=d.profile, byRel={};
+  d.relations.forEach(r=>{(byRel[r.rel]=byRel[r.rel]||[]).push(r);});
+  $("#ns").value=d.name;
+  $("#ninfo").innerHTML=`<h2 style="margin-top:16px">${esc(d.name)} ${badge(d.type)}</h2>
+   <div class="cards">
+    <div class="kpi"><b>#${p.rank??"-"}</b><small>hạng PageRank toàn mạng</small></div>
+    <div class="kpi"><b>#${d.type_rank??"-"}</b><small>trong ${d.type_total} nút ${d.type}</small></div>
+    <div class="kpi"><b>${p.degree}</b><small>số quan hệ (bậc)</small></div>
+    <div class="kpi"><b>${p.coreness??"-"}</b><small>coreness (k-core)</small></div>
+    <div class="kpi"><b>${fmt(p.betweenness,4)}</b><small>betweenness</small></div>
+    <div class="kpi"><b>#${p.community??"-"}</b><small>cộng đồng · ${p.community_size} nút</small></div>
+   </div>
+   <h3>Cơ cấu quan hệ</h3><canvas id="cRel" style="max-height:220px"></canvas>
+   <h3>Nút quan trọng cùng cộng đồng</h3><div>${d.community_peers.map(n=>`<span class="chip" data-id="${esc(n.id)}" style="border-left:3px solid ${COLORS[n.type]}">${esc(n.name)}</span>`).join("")||'<span class="note">—</span>'}</div>
+   <p style="margin-top:14px"><button class="pri" style="padding:8px 14px" id="askAbout">Hỏi chatbot về ${esc(d.name)}</button></p>`;
+  $("#ninfo").querySelectorAll(".chip").forEach(c=>c.onclick=()=>openNode(c.dataset.id));
+  $("#askAbout").onclick=()=>ask(`Cho tôi biết tổng quan về ${d.name}`);
+  const rels=Object.entries(byRel).sort((a,b)=>b[1].length-a[1].length);
+  new Chart($("#cRel"),{type:"bar",data:{labels:rels.map(r=>REL_VI[r[0]]||r[0]),datasets:[{data:rels.map(r=>r[1].length),backgroundColor:"#7c8cff"}]},options:{indexAxis:"y",plugins:{legend:{display:false}},scales:{y:{ticks:{autoSkip:false}}}}});
+  egonet=drawNet("#egonet",d.ego,true,true);
+  $("#np-rels").innerHTML=rels.map(([rel,rs])=>`<h3>${REL_VI[rel]||rel} (${rs.length})</h3>`+rs.slice(0,15).map(r=>`<div class="ev"><div class="h">${r.dir==="out"?`<b>${esc(d.name)}</b> → <b>${esc(r.name)}</b>`:`<b>${esc(r.name)}</b> → <b>${esc(d.name)}</b>`} · ${r.support} bài báo · ${esc(r.first||"")}</div>${r.ev?`<div>“${esc(r.ev)}”</div>`:""}${r.url?`<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.url)}</a>`:""}</div>`).join("")).join("");
+  $("#np-time").innerHTML=d.timeline.length?`<table><tr><th>Ngày (bài báo sớm nhất)</th><th>Sự kiện</th><th class="num">Số bài</th></tr>`+d.timeline.slice().reverse().map(r=>`<tr><td>${esc(r.first)}</td><td>${r.dir==="out"?esc(d.name):esc(r.name)} <em style="color:var(--accent);font-style:normal">${REL_VI[r.rel]||r.rel}</em> ${r.dir==="out"?esc(r.name):esc(d.name)}</td><td class="num">${r.support}</td></tr>`).join("")+`</table>`:'<div class="empty">Không có mốc thời gian.</div>';
 }
 </script>
 </body>

@@ -1,0 +1,416 @@
+\documentclass[11pt,a4paper]{article}
+% ---------------------------------------------------------------- arXiv-style preprint
+\usepackage[utf8]{inputenc}
+\usepackage[T5]{fontenc}
+\usepackage{mathptmx}
+\usepackage[vietnamese,english]{babel}
+\usepackage[margin=2.3cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs,tabularx,multirow,makecell}
+\usepackage[table]{xcolor}
+\usepackage{caption,subcaption}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit,backgrounds,shapes.geometric}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{fvextra}
+\usepackage{titlesec}
+\usepackage{natbib}
+
+\definecolor{kpink}{HTML}{E8618C}
+\definecolor{kblue}{HTML}{4C5BD4}
+\definecolor{kgray}{HTML}{F3F4F7}
+\hypersetup{colorlinks=true,linkcolor=kblue,citecolor=kblue,urlcolor=kblue}
+\captionsetup{font=small,labelfont=bf}
+\setlist{nosep,leftmargin=1.4em}
+\titleformat{\section}{\large\bfseries}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.6em}{}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyhead[C]{\small\itshape Bản thảo (preprint) -- INT3035, Trường Đại học Công nghệ, ĐHQGHN}
+\fancyfoot[C]{\thepage}
+
+\input{numbers.tex}
+
+\title{\textbf{K-Graph: Đồ thị tri thức mạng lưới nghệ sĩ K-pop/US-UK -- tập đoàn giải trí -- nhãn hàng
+từ dữ liệu báo chí và chatbot GraphRAG suy luận đa bước với mô hình ngôn ngữ nhỏ}}
+\author{
+  Nguyễn Nhật Nam\thanks{Đóng góp ngang nhau. Nhóm 22, học phần Phân tích mạng phương tiện xã hội trong kinh doanh (INT3035).} \quad
+  Lưu Đạt Tuấn Nghĩa\footnotemark[1]\\[2pt]
+  \small Khoa Công nghệ Thông tin, Trường Đại học Công nghệ, Đại học Quốc gia Hà Nội\\
+  \small MSSV: 23020557, 23020559 \quad Giảng viên: TS. Trần Mai Vũ
+}
+\date{Tháng 12 năm 2026}
+
+\begin{document}
+\selectlanguage{vietnamese}
+\maketitle
+
+\begin{abstract}
+\selectlanguage{english}
+\noindent We present \textbf{K-Graph}, an end-to-end system that builds a heterogeneous knowledge graph of K-pop and
+US-UK artists, entertainment companies and brands from \NArticles{} Vietnamese and English news articles, enriches it with
+a small language model (Qwen2.5-7B-Instruct, 7.6B parameters), analyses it with social network analysis, and exposes it
+through a multi-hop GraphRAG chatbot. A rule- and gazetteer-based pipeline first extracts \VoneNodes{} entities and
+\VoneEdges{} relations of 15 types. We then add an LLM relation verifier and an LLM entity/relation extractor: on
+\VerTestN{} held-out manually labelled edges the verifier raises precision from \VerTestPb{} to \VerTestPa{}, and the
+estimated precision of the whole graph rises from \PrecBefore{} to \PrecAfter{}. The enriched graph (\VtwoNodes{} nodes,
+\VtwoEdges{} edges) is a small world: the average shortest path over all pairs of its giant component is \APL{}
+(Erdős--Rényi: \ERapl{}) while its clustering is \ClustRatio{}$\times$ higher than random ($\sigma=\SWsigma$). We rank
+nodes with PageRank and four other centralities, detect \LouvainCount{} Louvain communities (modularity \LouvainQ) and
+extract the \KmaxCore-core nucleus of the industry. Finally, a router lets the SLM choose among 16 multi-hop graph tools
+(or fall back to Text2Cypher). On a 30-question multi-hop benchmark, GraphRAG reaches an answer recall of \QAgr{}, versus
+\QAcy{} for Text2Cypher, \QAtr{} for text RAG and \QAllm{} for the SLM alone.
+\selectlanguage{vietnamese}
+
+\medskip
+\noindent\textbf{Tóm tắt.} Bài báo trình bày \textbf{K-Graph}, hệ thống xây dựng đồ thị tri thức dị thể về nghệ sĩ
+K-pop/US-UK, tập đoàn giải trí và nhãn hàng từ \NArticles{} bài báo tiếng Việt và tiếng Anh; làm giàu đồ thị bằng mô hình
+ngôn ngữ nhỏ Qwen2.5-7B (7,6 tỷ tham số); phân tích mạng xã hội (thế giới nhỏ, PageRank, cộng đồng, hạt nhân k-core) và
+xây dựng chatbot hỏi đáp GraphRAG suy luận đa bước. Bộ kiểm chứng quan hệ bằng SLM nâng độ chính xác ước lượng của đồ thị
+từ \PrecBefore{} lên \PrecAfter{}; chatbot GraphRAG đạt recall đáp án \QAgr{} trên bộ 30 câu hỏi đa bước, vượt RAG văn bản
+(\QAtr) và SLM đơn thuần (\QAllm). Mã nguồn và dữ liệu: \url{\GithubURL}.
+\end{abstract}
+
+% =====================================================================================
+\section{Giới thiệu}
+Ngành công nghiệp âm nhạc K-pop và US-UK vận hành như một mạng lưới dày đặc: nghệ sĩ là thành viên của nhóm, nhóm ký
+hợp đồng với công ty quản lý, công ty là công ty con của các tập đoàn (HYBE, SM, YG, JYP, Universal Music\ldots), còn nghệ
+sĩ lại là đại sứ của các nhãn hàng xa xỉ. Báo chí đưa tin liên tục về các mối quan hệ này (ký mới, tái ký, rời công ty,
+làm đại sứ, hợp tác), nhưng thông tin nằm rải rác trong hàng chục nghìn bài báo phi cấu trúc. Với nhãn hàng, câu hỏi
+\emph{``idol nào đang là đại sứ của đối thủ, idol nào có sức ảnh hưởng cao trong cộng đồng fan của nhóm X''} hay với nhà
+đầu tư, câu hỏi \emph{``những ai đã rời công ty Y và đi đâu''} đều đòi hỏi suy luận \emph{nhiều bước} trên mạng quan hệ.
+
+Ở bài giữa kỳ, nhóm đã xây dựng đồ thị từ \NArticles{} bài báo bằng từ điển thực thể và luật trích xuất song ngữ
+(\VoneNodes{} nút, \VoneEdges{} cạnh, 15 loại quan hệ), nhưng độ chính xác ước lượng chỉ \VonePrecSample{} trên mẫu
+\citep{nhom22midterm}. Bài cuối kỳ giải quyết ba câu hỏi:
+\begin{enumerate}
+  \item \textbf{Làm giàu dữ liệu:} có thể dùng một mô hình ngôn ngữ nhỏ ($\le$ 9 tỷ tham số, chạy cục bộ) để nhận dạng
+  thực thể, nhận dạng và kiểm chứng quan hệ nhằm nâng chất lượng đồ thị không? Đánh giá chất lượng đồ thị thế nào?
+  \item \textbf{Phân tích mạng:} mạng có tính chất thế giới nhỏ không; nút nào quan trọng nhất; ngành giải trí chia thành
+  những cộng đồng nào và đâu là hạt nhân?
+  \item \textbf{Ứng dụng:} chatbot hỏi đáp dùng GraphRAG suy luận đa bước có trả lời tốt hơn RAG văn bản và SLM đơn thuần?
+\end{enumerate}
+
+\noindent\textbf{Đóng góp.} (i) Quy trình làm giàu lai luật + SLM với bộ kiểm chứng quan hệ có đánh giá trên tập gán nhãn
+tay tách dev/test, bộ NER đánh giá trên \NerSent{} câu, và khung đánh giá chất lượng bốn lớp (mẫu tay, khoảng tin cậy
+Wilson, đối chiếu Wikidata, kiểm tra cấu trúc); (ii) phân tích mạng xã hội đầy đủ với đường đi ngắn nhất tính trên
+\emph{mọi} cặp nút và so sánh với hai mô hình ngẫu nhiên; (iii) ứng dụng K-Graph gồm chatbot GraphRAG với bộ định tuyến 16
+công cụ đa bước, dashboard phân tích mạng và trang ``chân dung toàn cảnh'' của từng nút; (iv) bộ đánh giá 30 câu hỏi đa
+bước có đáp án chuẩn từ đồ thị.
+
+% =====================================================================================
+\section{Công trình liên quan}
+\textbf{Xây dựng đồ thị tri thức từ văn bản.} Các hệ thống cổ điển kết hợp nhận dạng thực thể (NER), liên kết thực thể và
+trích xuất quan hệ (RE) theo luật hoặc học có giám sát \citep{ji2022survey}. Gần đây, mô hình ngôn ngữ lớn (LLM) được dùng
+trực tiếp để trích xuất bộ ba và kiểm chứng sự kiện \citep{pan2024unifying}; chúng tôi dùng một SLM chạy cục bộ để vừa
+trích xuất vừa \emph{kiểm chứng} cạnh do luật sinh ra.
+
+\textbf{Phân tích mạng xã hội.} Mạng thế giới nhỏ có độ dài đường đi trung bình ngắn như đồ thị ngẫu nhiên nhưng hệ số
+phân cụm cao hơn nhiều \citep{watts1998collective}; hệ số $\sigma$ của \citet{humphries2008network} lượng hóa tính chất
+này. PageRank \citep{brin1998anatomy} xếp hạng nút theo bước ngẫu nhiên; Louvain \citep{blondel2008fast} và Leiden
+\citep{traag2019louvain} tối ưu modularity \citep{newman2004finding}; phân rã k-core \citep{seidman1983network} xác định
+hạt nhân của mạng.
+
+\textbf{GraphRAG và hỏi đáp đa bước.} RAG \citep{lewis2020retrieval} bổ sung tri thức truy xuất vào LLM; GraphRAG
+\citep{edge2024local} và các biến thể dùng cấu trúc đồ thị để truy xuất ngữ cảnh có quan hệ. Text-to-Cypher/SPARQL cho
+phép LLM truy vấn đồ thị trực tiếp; các phương pháp dạng ``tác tử'' \citep{sun2024think,yao2023react} để LLM chọn công cụ
+và suy luận theo từng bước.
+
+% =====================================================================================
+\section{Dữ liệu và đồ thị nền}
+\label{sec:data}
+\textbf{Nguồn dữ liệu.} Năm trang báo cho phép thu thập theo \texttt{robots.txt}: Kênh14, Thanh Niên, Tuổi Trẻ, Znews
+(tiếng Việt) và Soompi (tiếng Anh), giai đoạn 07/2023 -- 11/2026. Sau lọc URL theo slug, tải, bóc tách và khử trùng lặp
+còn \NArticles{} bài (\NArticlesVi{} tiếng Việt, \NArticlesEn{} tiếng Anh), \NSentences{} câu.
+
+\textbf{Lược đồ.} Nút thuộc 8 loại: \emph{Artist, Group, Company, Brand, Award, Event} (lớp lõi) và \emph{Song, Album}
+(lớp phụ). Cạnh thuộc 15 loại có ràng buộc kiểu nguồn$\to$đích (Bảng~\ref{tab:prec}), ví dụ
+\texttt{MEMBER\_OF} (Artist$\to$Group), \texttt{BRAND\_AMBASSADOR} (Artist/Group$\to$Brand),
+\texttt{SUBSIDIARY\_OF} (Company$\to$Company). Mỗi cạnh có \emph{support} (số bài báo độc lập), ngày đầu/cuối và tối đa ba
+câu dẫn chứng kèm URL; bài báo và câu văn không phải là nút.
+
+\textbf{Đồ thị giữa kỳ (v1).} Từ điển \NGazetteer{} thực thể (Wikidata + thủ công) được khớp bằng Aho--Corasick có kiểm
+tra biên từ và khử nhập nhằng; quan hệ được trích bằng luật trigger song ngữ. Kết quả: \VoneNodes{} nút, \VoneEdges{} cạnh;
+độ chính xác \VonePrecSample{} trên mẫu 471 cạnh gán nhãn tay.
+
+% =====================================================================================
+\section{Làm giàu dữ liệu bằng phân tích văn bản}
+\label{sec:enrich}
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[node distance=4mm and 6mm, every node/.style={font=\footnotesize},
+  box/.style={draw, rounded corners=2pt, align=center, minimum height=9mm, text width=24mm, fill=white},
+  llm/.style={box, fill=kpink!12, draw=kpink}, arr/.style={-{Stealth[length=2mm]}, thick, gray!70!black}]
+\node[box] (news) {33.118 bài báo\\5 trang báo};
+\node[box, right=of news] (pre) {Tiền xử lý\\tách câu};
+\node[box, right=of pre] (ner) {NER từ điển\\Aho--Corasick};
+\node[box, right=of ner] (re) {RE luật\\trigger + kiểu};
+\node[box, below=7mm of re] (v1) {Đồ thị v1\\(giữa kỳ)};
+\node[llm, left=of v1] (ver) {SLM kiểm chứng\\YES/NO/REVERSED};
+\node[llm, left=of ver] (ext) {SLM trích xuất\\NER + RE (JSON)};
+\node[box, left=of ext] (link) {Liên kết\\thực thể};
+\node[box, below=7mm of ver, text width=30mm] (v2) {Đồ thị v2 (Neo4j)\\+ chỉ số SNA};
+\node[box, right=of v2] (eval) {Đánh giá\\4 lớp};
+\node[llm, left=of v2, text width=30mm] (app) {Chatbot GraphRAG\\Qwen2.5-7B};
+\draw[arr] (news)--(pre); \draw[arr] (pre)--(ner); \draw[arr] (ner)--(re); \draw[arr] (re)--(v1);
+\draw[arr] (v1)--(ver); \draw[arr] (pre.south) |- ++(0,-3mm) -| (ext.north); \draw[arr] (ext)--(link);
+\draw[arr] (ver)--(v2); \draw[arr] (link.south) |- (v2.west); \draw[arr] (v2)--(eval); \draw[arr] (v2)--(app);
+\end{tikzpicture}
+\caption{Kiến trúc K-Graph. Khối hồng là các bước dùng mô hình ngôn ngữ nhỏ Qwen2.5-7B chạy cục bộ.}
+\label{fig:arch}
+\end{figure}
+
+\subsection{Tập dữ liệu làm giàu}
+Dữ liệu làm giàu là \emph{văn bản báo chí} -- cùng nguồn với đồ thị, phù hợp yêu cầu ``làm giàu đồ thị bằng phân tích dữ
+liệu văn bản'' và nguồn được phân công (báo chí). Chúng tôi dùng hai tập: (a) \NEvidSent{} câu dẫn chứng duy nhất gắn với
+các cạnh (dùng để kiểm chứng toàn bộ cạnh); (b) một mẫu phân tầng \NLLMSent{} câu từ các loại quan hệ lõi để SLM trích xuất
+thực thể và quan hệ mới. Mã nguồn hỗ trợ chạy (b) trên toàn bộ \NSentences{} câu của bài báo gốc khi có GPU
+(\texttt{llm\_extract.py --source articles}).
+
+\subsection{Mô hình ngôn ngữ nhỏ}
+Chúng tôi chọn \textbf{Qwen2.5-7B-Instruct} \citep{qwen2025qwen25} (7,6 tỷ tham số, lượng tử hóa Q4\_K\_M 4,7 GB, chạy qua
+Ollama/llama.cpp trên CPU 4 nhân hoặc laptop) vì: hỗ trợ tốt tiếng Việt và tiếng Anh trong cùng câu; hỗ trợ \emph{structured
+output} (ràng buộc JSON Schema) và gọi công cụ; ngữ cảnh 32K token; giấy phép Apache 2.0. Các lựa chọn khác cùng cỡ
+(Llama-3.1-8B, Gemma-2-9B, Vistral-7B) được cân nhắc nhưng hoặc kém hơn ở tiếng Việt, hoặc không có structured output ổn định.
+Mọi lời gọi dùng nhiệt độ 0 và seed cố định để tái lập.
+
+\subsection{Mô hình nhận dạng thực thể (nút)}
+\label{sec:ner}
+\textbf{(1) NER từ điển.} Aho--Corasick trên \NGazetteer{} thực thể và bí danh, khớp theo biến thể viết hoa hợp lệ, ưu
+tiên khớp dài, khử nhập nhằng theo ngữ cảnh nhóm trong bài và độ phổ biến Wikipedia (kế thừa giữa kỳ).
+\textbf{(2) NER bằng SLM.} SLM nhận một câu và trả về JSON \texttt{\{entities:[\{name,type\}], relations:[\ldots]\}} theo
+JSON Schema với 8 loại nút; thực thể có tên không xuất hiện trong câu bị loại (chống ``bịa''). \textbf{(3) Liên kết thực
+thể.} Tên do SLM trả về được chuẩn hóa (bỏ dấu, chữ thường, bỏ khoảng trắng/gạch nối) và khớp với bí danh trong từ điển,
+ưu tiên nút đã có trong đồ thị; không khớp thì tạo nút mới \texttt{NEW:<loại>:<tên>}. \textbf{(4) Kết hợp:} giữ kết quả từ
+điển (đã có ID chuẩn) và bổ sung thực thể SLM tìm thêm.
+
+\textbf{Đánh giá.} Nhóm gán nhãn tay \NerGold{} thực thể thuộc 6 loại lõi trong \NerSent{} câu chọn ngẫu nhiên (tiếng Việt
+và tiếng Anh). Bảng~\ref{tab:ner} cho thấy từ điển có precision cao nhưng bỏ sót tên ngoài từ điển (nghệ sĩ mới, nhóm dự
+án), còn SLM bù được recall; kết hợp hai cách cho F1 tốt nhất.
+\input{tables/ner.tex}
+
+\subsection{Mô hình nhận dạng quan hệ (cạnh)}
+\label{sec:re}
+\textbf{(1) Luật (giữa kỳ).} 16 luật trigger song ngữ + ràng buộc kiểu + vị trí chủ thể/đối tượng, xử lý câu bị động và
+mẫu cấu trúc \emph{``Jennie (BLACKPINK)''}. Ưu điểm: nhanh, recall cao trên 694 nghìn câu; nhược điểm: ghép sai trong câu
+liệt kê, nhầm thành viên với cả nhóm, không nhận ra tin đồn/giả định, sai chiều (công ty mẹ--con).
+
+\textbf{(2) Bộ kiểm chứng quan hệ bằng SLM.} Với mỗi cạnh ứng viên $(A, r, B)$ và các câu dẫn chứng, SLM được hỏi câu có
+\emph{khẳng định} quan hệ đúng loại, đúng hai thực thể và đúng chiều hay không, trả lời một nhãn trong
+\{\texttt{YES}, \texttt{NO}, \texttt{REVERSED}\}. Lời nhắc gồm định nghĩa từng quan hệ và năm quy tắc rút ra từ phân tích
+lỗi giữa kỳ (đúng chủ thể nhóm/thành viên, đúng thực thể, sự thật đã xảy ra, đúng ngữ cảnh âm nhạc, đúng chiều), kèm bí
+danh của hai thực thể (vd.\ \emph{Taemin} = \emph{Lee Taemin}). SLM thấy tối đa 2 câu dẫn chứng (mỗi câu cắt ở 300 ký
+tự). Nhãn được chuyển thành quyết định theo một chính sách chọn trên tập dev: cạnh \texttt{REVERSED} được đảo chiều; cạnh
+\texttt{NO} bị loại trừ khi có support $\ge 5$ bài báo độc lập; \texttt{MEMBER\_OF} được giữ nếu Wikidata (P463) xác nhận
+hoặc SLM trả lời \texttt{YES}; \texttt{RELEASED} chỉ bị loại khi SLM trả lời \texttt{NO} và support bằng 1 (SLM đơn thuần có
+recall rất thấp ở hai quan hệ này: 0,20 và 0,35). Biến thể suy luận chuỗi (chain-of-thought) cho kết quả tương đương nhưng
+chậm gấp 3 lần nên không dùng.
+
+\textbf{(3) Trích xuất quan hệ bằng SLM.} Cùng lời gọi JSON ở mục~\ref{sec:ner} trả về các quan hệ trong 16 loại của lược
+đồ; quan hệ sai ràng buộc kiểu bị loại. Cạnh mới gắn \texttt{origin=llm}; cạnh trùng với luật được đánh dấu
+\texttt{rule+llm} (hai mô hình độc lập cùng xác nhận). \texttt{LEGAL\_ACTION} -- bị loại ở giữa kỳ do luật chỉ đúng 51\%
+-- được đưa lại qua SLM.
+
+\textbf{Đánh giá bộ kiểm chứng.} Dùng \VerAllN{} cạnh đã gán nhãn tay ở giữa kỳ, chia phân tầng theo loại quan hệ thành
+dev (\VerDevN) và test (\VerTestN). Lời nhắc chỉ được tinh chỉnh trên một phần dev. Trên tập test, bộ kiểm chứng đạt
+accuracy \VerTestAcc; precision của các cạnh được giữ tăng từ \VerTestPb{} lên \VerTestPa{} trong khi vẫn giữ \VerTestRec{}
+cạnh đúng (Bảng~\ref{tab:prec}). Precision tăng mạnh nhất ở \texttt{LEGAL\_ACTION} (51\%$\to$77\%),
+\texttt{SUBSIDIARY\_OF} (74\%$\to$100\%), \texttt{WON\_AWARD} và \texttt{SIGNED\_WITH}; \texttt{COLLABORATED\_WITH}
+vẫn là quan hệ khó nhất (55\%) vì báo chí thường liệt kê nhiều nghệ sĩ trong cùng một câu.
+\input{tables/prec.tex}
+
+\subsection{Đồ thị sau làm giàu}
+\input{tables/enrich.tex}
+
+\subsection{Phương án đánh giá chất lượng đồ thị}
+\label{sec:quality}
+Chúng tôi đánh giá theo bốn lớp bổ sung cho nhau:
+\begin{enumerate}
+\item \textbf{Mẫu gán nhãn tay phân tầng} (precision): tối đa 35 cạnh mỗi loại, nhãn đúng khi câu dẫn chứng thể hiện đúng
+loại, đúng hai thực thể, đúng chiều. Độ chính xác toàn đồ thị ước lượng bằng trung bình có trọng số theo số cạnh của từng
+loại; báo cáo kèm khoảng tin cậy Wilson 95\% \citep{wilson1927probable}.
+\item \textbf{Đánh giá mô hình thành phần} trên tập test tách riêng (NER: Bảng~\ref{tab:ner}; kiểm chứng quan hệ:
+Bảng~\ref{tab:prec}).
+\item \textbf{Đối chiếu tri thức ngoài:} cạnh \texttt{MEMBER\_OF} được so với quan hệ thành viên (P463) trên Wikidata. Vì
+Wikidata không đầy đủ, tỷ lệ trùng khớp là \emph{cận dưới} của precision; recall đo trên các cặp (nghệ sĩ, nhóm) mà cả hai
+nút đều có trong đồ thị.
+\item \textbf{Kiểm tra cấu trúc tự động:} vi phạm ràng buộc kiểu, khuyên, chu trình công ty con 2 chiều, nút cô lập, tỷ lệ
+cạnh có $\ge 2$ bài báo, độ phủ dẫn chứng.
+\end{enumerate}
+\input{tables/quality.tex}
+
+% =====================================================================================
+\section{Phân tích mạng xã hội}
+\label{sec:sna}
+Phân tích thực hiện bằng NetworkX \citep{hagberg2008exploring} và igraph/leidenalg trên hai góc nhìn: \emph{đồ thị đầy đủ} (\VtwoNodes{} nút) và \emph{đồ thị lõi}
+(\VtwoCoreNodes{} nút nghệ sĩ--nhóm--công ty--nhãn hàng--giải thưởng--sự kiện). Cạnh được coi là vô hướng khi đo khoảng
+cách và cộng đồng; PageRank chạy trên đồ thị có hướng, trọng số = support.
+
+\subsection{Chứng minh tính chất thế giới nhỏ}
+Khác bài giữa kỳ (lấy mẫu 300 nút), chúng tôi tính đường đi ngắn nhất cho \emph{mọi} cặp nút của thành phần liên thông lớn
+nhất (\LCCnodes{} nút, \LCCratio{} số nút, \NPairs{} cặp có thứ tự) bằng BFS từ từng nút. Kết quả: độ dài trung bình
+$L=\APL$, đường kính \Diam, và \WithinSix{} số cặp nút cách nhau không quá 6 bước -- tương tự ``sáu bậc phân cách''. Để kết
+luận thế giới nhỏ cần so với mạng ngẫu nhiên cùng số nút/cạnh (trung bình 5 lần sinh): $L$ của mạng thực xấp xỉ
+$L_{ER}=\ERapl$ (và $\ln N/\ln\langle k\rangle=\LnN$), trong khi hệ số phân cụm $C=\Clust$ lớn gấp \ClustRatio{} lần
+$C_{ER}=\ERclust$. Hệ số $\sigma = (C/C_{ER})/(L/L_{ER}) = \SWsigma \gg 1$ khẳng định mạng có tính chất thế giới nhỏ
+(Hình~\ref{fig:sw}). So với mô hình cấu hình (giữ nguyên dãy bậc), $L_{CM}=\CMapl$ thấp hơn mạng thực một chút: các hub
+(BTS, BLACKPINK, HYBE, Grammy) rút ngắn khoảng cách, nhưng cấu trúc cộng đồng mạnh làm đường đi thực tế dài hơn so với
+nối ngẫu nhiên giữ bậc. Phân bố bậc đuôi dài (số mũ power-law ước lượng bằng MLE rời rạc \citep{clauset2009power}, $\alpha\approx\PLalpha$).
+
+\begin{figure}[t]
+\centering
+\begin{subfigure}{0.49\linewidth}\includegraphics[width=\linewidth]{figures/distance_distribution.png}\caption{Phân bố khoảng cách ngắn nhất}\end{subfigure}
+\begin{subfigure}{0.49\linewidth}\includegraphics[width=\linewidth]{figures/small_world_vs_random.png}\caption{So với mạng ngẫu nhiên}\end{subfigure}
+\caption{Tính chất thế giới nhỏ của mạng K-Graph (đồ thị v2).}
+\label{fig:sw}
+\end{figure}
+
+\subsection{Xếp hạng nút}
+Chúng tôi xếp hạng bằng PageRank ($\alpha=0{,}85$, trọng số support, tính trên thành phần liên thông yếu lớn nhất để
+các cụm nhỏ khép kín -- vd.\ hai nút chỉ trỏ lẫn nhau -- không giữ lại khối lượng bước ngẫu nhiên và nhận điểm cao giả) và so sánh với bậc, betweenness, closeness,
+eigenvector và HITS. Bảng~\ref{tab:rank} cho thấy PageRank đưa các \emph{công ty} và \emph{giải thưởng} lên đầu vì chúng
+được rất nhiều nghệ sĩ ``trỏ tới'' (ra mắt dưới, ký hợp đồng, đoạt giải), trong khi bậc đề cao các nhóm nhạc có nhiều quan
+hệ (BTS, BLACKPINK). Tương quan hạng Spearman trên đồ thị lõi: PageRank--bậc \SpPRdeg, PageRank--betweenness \SpPRbtw,
+bậc--betweenness \SpDegBtw{}: mỗi độ đo nắm bắt một khía cạnh ảnh hưởng khác nhau. Ý nghĩa kinh doanh: PageRank theo loại
+nút giúp nhãn hàng chọn đại sứ có ảnh hưởng; betweenness chỉ ra các ``cầu nối'' giữa các cụm (ví dụ chương trình âm nhạc,
+lễ hội quốc tế).
+\input{tables/rank.tex}
+
+\subsection{Phát hiện cộng đồng và tìm hạt nhân}
+Louvain (chạy 10 seed, lấy modularity cao nhất) tìm được \LouvainCount{} cộng đồng trên đồ thị đầy đủ với modularity
+$Q=\LouvainQ$; độ ổn định giữa các seed NMI~$=\LouvainNMI$. Leiden cho kết quả tương đương ($Q=\LeidenQ$,
+NMI so với Louvain \LeidenNMI), Label Propagation có modularity thấp hơn ($Q=\LPQ$). Trên đồ thị lõi, các cộng đồng lớn nhất
+tương ứng rõ với các ``hệ sinh thái'' của ngành (Bảng~\ref{tab:comm}): cụm lớn nhất quanh HYBE cùng các nhóm và chương trình
+âm nhạc thế hệ 4--5, cụm US-UK quanh Grammy, hệ YG--BLACKPINK gắn với nhãn hàng xa xỉ, Coachella và tuần lễ thời trang,
+hệ SM--Kakao, cùng các cụm của công ty tầm trung (Cube, Jellyfish).
+
+\textbf{Hạt nhân.} Phân rã k-core trên đồ thị lõi cho lõi lớn nhất là \KmaxCore-core gồm \NucleusSize{} nút
+(Hình~\ref{fig:comm}b) -- là các nhóm nhạc lớn (BTS, BLACKPINK, Seventeen, Ateez, IVE\ldots) cùng các chương trình âm nhạc,
+lễ trao giải và lễ hội (Music Bank, MAMA, Coachella) nơi họ gặp nhau: đây là ``sân khấu chung'' kết nối chặt nhất của ngành. Trong mỗi cộng
+đồng, hạt nhân được định nghĩa là các nút có coreness cực đại trong đồ thị con của cộng đồng, sắp theo PageRank.
+\input{tables/comm.tex}
+\begin{figure}[t]
+\centering
+\begin{subfigure}{0.62\linewidth}\includegraphics[width=\linewidth]{figures/communities_top8.png}\caption{8 cộng đồng lớn nhất của đồ thị lõi (màu = cộng đồng, kích thước = PageRank)}\end{subfigure}
+\begin{subfigure}{0.36\linewidth}\includegraphics[width=\linewidth]{figures/kcore_distribution.png}\caption{Số nút theo coreness}\vspace{4mm}
+\includegraphics[width=\linewidth]{figures/degree_ccdf.png}\caption{Phân bố bậc (CCDF, log--log)}\end{subfigure}
+\caption{Cộng đồng, hạt nhân k-core và phân bố bậc.}
+\label{fig:comm}
+\end{figure}
+
+% =====================================================================================
+\section{Ứng dụng: chatbot GraphRAG suy luận đa bước}
+\label{sec:app}
+\subsection{Biểu diễn đồ thị tri thức}
+Đồ thị v2 được nạp vào Neo4j 5: mỗi nút có nhãn \texttt{:Entity} và nhãn loại, thuộc tính tên, mã Wikidata và các chỉ số
+SNA (\texttt{pagerank}, \texttt{betweenness}, \texttt{coreness}, \texttt{core\_community}\ldots); mỗi quan hệ là một
+relationship type với support, ngày, nguồn gốc (\texttt{rule}/\texttt{llm}), trạng thái kiểm chứng và câu dẫn chứng. Nhờ
+vậy chatbot có thể trả lời cả câu hỏi tri thức (``ai là thành viên'') lẫn câu hỏi phân tích (``ai có ảnh hưởng nhất trong
+cộng đồng'').
+
+\subsection{Kiến trúc GraphRAG}
+Một câu hỏi được xử lý qua 4 bước:
+\begin{enumerate}
+\item \textbf{Liên kết thực thể} bằng Aho--Corasick trên bí danh của các nút trong đồ thị (\emph{Jungkook}, \emph{Jung
+Kook}, \emph{JK}\ldots).
+\item \textbf{Định tuyến:} SLM đọc câu hỏi và chọn một trong 16 công cụ (structured output JSON): \texttt{facts} (1 bước), \texttt{member\_facts},
+\texttt{labelmates}, \texttt{labelmate\_brands}, \texttt{company\_roster}, \texttt{company\_alumni}, \texttt{brand\_network}, \texttt{company\_brands},
+\texttt{path}, \texttt{common}, \texttt{community}, \texttt{ranking}, \texttt{recommend\_ambassadors},
+\texttt{recommend\_brands}, \texttt{portrait} và \texttt{cypher}. Mỗi công cụ là một mẫu Cypher đa bước (1--5 bước) đã kiểm
+thử; \texttt{cypher} là Text2Cypher do SLM tự viết, qua bộ lọc chỉ-đọc, dùng cho câu hỏi ngoài mẫu hoặc khi công cụ trả về
+rỗng.
+\item \textbf{Truy xuất đồ thị con (GraphRAG):} láng giềng có dẫn chứng của từng thực thể, đường đi ngắn nhất giữa các cặp
+thực thể (bỏ qua lớp bài hát/album), các cạnh giữa nút kết quả, và hồ sơ chỉ số mạng của thực thể.
+\item \textbf{Sinh câu trả lời:} SLM tổng hợp câu trả lời tiếng Việt chỉ từ dữ kiện đồ thị, nêu ``chuỗi suy luận'' (vd.\
+\emph{Jennie $\to$ thành viên BLACKPINK $\to$ ra mắt dưới YG $\leftarrow$ BABYMONSTER $\to$ đại sứ \ldots}) và trích dẫn
+câu báo gốc [n].
+\end{enumerate}
+Công cụ \texttt{recommend\_ambassadors} là một bài toán \emph{dự đoán liên kết}: ứng viên được chấm điểm theo số láng giềng
+chung (cùng nhóm, cùng công ty, hợp tác, đồng đại sứ) với các đại sứ hiện tại của nhãn hàng, rồi theo PageRank -- trả lời
+câu hỏi kinh doanh ``nhãn hàng X nên chọn ai làm đại sứ tiếp theo''.
+
+\subsection{Giao diện}
+Ứng dụng web (Hình~\ref{fig:ui}) gồm ba màn hình: (1) \emph{Hỏi đáp} với đồ thị con tương tác, chuỗi suy luận, truy vấn
+Cypher và dẫn chứng; có thể chuyển chế độ GraphRAG / Text2Cypher / RAG văn bản / chỉ LLM để so sánh trực tiếp khi demo;
+(2) \emph{Phân tích mạng}: thế giới nhỏ, bảng xếp hạng theo 4 độ đo và 6 loại nút, so sánh thuật toán cộng đồng, hạt nhân
+k-core, các cộng đồng lớn nhất và chất lượng đồ thị; (3) \emph{Chân dung nút}: hạng PageRank toàn mạng và trong loại,
+coreness, betweenness, cộng đồng, cơ cấu quan hệ, đồ thị ego, dòng thời gian sự kiện và dẫn chứng.
+
+\begin{figure}[t]
+\centering
+\begin{subfigure}{0.49\linewidth}\includegraphics[width=\linewidth]{figures/ui_chat.png}\caption{Hỏi đáp GraphRAG}\end{subfigure}
+\begin{subfigure}{0.49\linewidth}\includegraphics[width=\linewidth]{figures/ui_dash.png}\caption{Dashboard phân tích mạng}\end{subfigure}
+\begin{subfigure}{0.49\linewidth}\includegraphics[width=\linewidth]{figures/ui_node.png}\caption{Chân dung nút}\end{subfigure}
+\begin{subfigure}{0.49\linewidth}\includegraphics[width=\linewidth]{figures/ui_reason.png}\caption{Chuỗi suy luận và Cypher}\end{subfigure}
+\caption{Giao diện ứng dụng K-Graph.}
+\label{fig:ui}
+\end{figure}
+
+\subsection{Đánh giá chatbot}
+\textbf{Bộ câu hỏi.} 30 câu hỏi tiếng Việt chia 6 nhóm: 1 bước (8), 2 bước (7), 3 bước (2), đường đi (3), phân tích mạng
+(6) và giao điều kiện (4). Đáp án chuẩn là tập thực thể trả về bởi truy vấn Cypher viết tay (giữ tối đa 10 thực thể có
+PageRank cao nhất). \textbf{Chỉ số:} recall đáp án = tỷ lệ thực thể chuẩn xuất hiện trong câu trả lời (khớp tên hoặc bí
+danh, không phân biệt dấu); Hit = recall $\ge 0{,}5$. \textbf{Hệ thống so sánh} (cùng Qwen2.5-7B): \emph{LLM} -- không truy
+xuất; \emph{RAG văn bản} -- BM25 lấy 12 câu báo liên quan nhất; \emph{Text2Cypher} -- bản đầu của nhóm (SLM tự sinh Cypher
++ đồ thị con); \emph{GraphRAG} -- bản cuối kỳ (định tuyến + công cụ + đồ thị con). Với hai hệ dùng đồ thị, câu trả lời
+gồm danh sách kết quả tất định do truy vấn trả về (tối đa 20 tên) và phần diễn giải, chuỗi suy luận do SLM viết; vì vậy
+recall của hai hệ này đo chủ yếu khả năng \emph{truy xuất đúng} (liên kết thực thể, định tuyến, truy vấn) hơn là khả năng
+viết của SLM. \textbf{Lưu ý về tính khách quan:} sau một lần chạy thử trên bộ câu hỏi, nhóm đã sửa một lỗi truy vấn
+(\texttt{company\_alumni}) và bổ sung hai công cụ tổng quát (\texttt{member\_facts}, \texttt{company\_brands}); mọi ví
+dụ trong lời nhắc định tuyến và Text2Cypher đã được đổi sang thực thể khác với bộ đánh giá, nhưng kết quả GraphRAG vẫn có
+thể lạc quan hơn so với câu hỏi hoàn toàn mới.
+\input{tables/qa.tex}
+
+\textbf{Thảo luận.} Trên 30 câu, GraphRAG đạt recall \QAgr{}, gần gấp đôi Text2Cypher (\QAcy), gấp gần 5 lần RAG văn
+bản (\QAtr) và 8 lần SLM đơn thuần (\QAllm) (Bảng~\ref{tab:qa}). SLM đơn thuần thường ``bịa'' hoặc dựa vào kiến thức cũ và
+không biết các chỉ số mạng. RAG văn bản chỉ trả lời được một phần câu hỏi 1 bước có câu báo nói trực tiếp; với câu hỏi đa
+bước và phân tích mạng, đáp án không nằm trong câu nào nên recall gần 0. Text2Cypher tốt ở câu 1 bước và câu giao điều kiện
+(một mẫu \texttt{MATCH} kép đơn giản), nhưng SLM 7B thường viết sai hướng cạnh, bỏ bước trung gian hoặc không biết thuộc tính
+\texttt{pagerank}/\texttt{core\_community} (13\% ở nhóm phân tích mạng). Khoảng cách lớn nhất của GraphRAG nằm đúng ở các nhóm
+này (2--3 bước, phân tích mạng). Năm câu GraphRAG có recall $<0{,}5$ chủ yếu do \emph{định tuyến sai}: câu ``thành viên của
+nhóm thắng Grammy'' được đưa vào \texttt{facts} thay vì Text2Cypher; ``nghệ sĩ vừa là đại sứ Chanel vừa là thành viên
+nhóm'' bị hiểu thành gợi ý đại sứ; câu ``cầu nối quan trọng nhất'' chọn đúng công cụ \texttt{ranking} nhưng sai tham số. Thời gian trả lời trung bình
+64,7\,s/câu trên CPU 4 nhân (chủ yếu là sinh văn bản $\sim$6 token/s); trên GPU phổ thông thời gian này giảm còn vài giây.
+
+% =====================================================================================
+\section{Hạn chế và hướng phát triển}
+\begin{itemize}
+\item Bộ kiểm chứng chỉ thấy tối đa 2 câu dẫn chứng của mỗi cạnh và có thể loại nhầm cạnh đúng (recall \VerTestRec{} trên
+test); 1.880 cạnh \texttt{RELEASED} chỉ có một bài báo chưa được kiểm chứng. Có thể dùng nhiều câu hơn hoặc mô hình lớn
+hơn khi có GPU.
+\item Quan hệ do SLM trích xuất chưa được kiểm chứng lại (vd.\ hai anh chị em cùng nhận giải bị ghi là ``hợp tác''); có thể
+cho bộ kiểm chứng duyệt lại các cạnh này.
+\item Trích xuất bằng SLM mới chạy trên mẫu \NLLMSent{} câu do giới hạn tính toán CPU; chạy toàn bộ 694 nghìn câu cần
+khoảng 30 giờ GPU tầm trung.
+\item Quan hệ hợp đồng có tính thời điểm nhưng mới lưu ngày bài báo; cần chuẩn hóa thời gian hiệu lực để trả lời ``hiện
+tại''.
+\item Bộ câu hỏi đánh giá còn nhỏ (30 câu) và đáp án lấy từ chính đồ thị, nên đo khả năng suy luận chứ không đo độ đúng
+của dữ liệu.
+\end{itemize}
+
+\section{Kết luận}
+K-Graph cho thấy một mô hình ngôn ngữ nhỏ chạy cục bộ đủ để (i) làm giàu và làm sạch đồ thị tri thức xây từ báo chí,
+nâng độ chính xác ước lượng từ \PrecBefore{} lên \PrecAfter; (ii) làm lõi cho chatbot GraphRAG suy luận đa bước vượt RAG
+văn bản và SLM đơn thuần. Phân tích mạng cho thấy ngành giải trí K-pop/US-UK là một mạng thế giới nhỏ ($L=\APL$,
+$\sigma=\SWsigma$) có cấu trúc cộng đồng mạnh ($Q=\LouvainQ$) xoay quanh các tập đoàn lớn và một hạt nhân \KmaxCore-core
+gồm \NucleusSize{} thực thể.
+
+\section*{Phân công công việc}
+\textbf{Nguyễn Nhật Nam}: lược đồ, từ điển thực thể, thu thập dữ liệu, NER/RE bằng luật, bộ kiểm chứng và trích xuất bằng
+SLM, Neo4j, backend chatbot GraphRAG và các công cụ đa bước.
+\textbf{Lưu Đạt Tuấn Nghĩa}: tiền xử lý, gộp cạnh, gán nhãn và khung đánh giá chất lượng, phân tích mạng xã hội (thế giới
+nhỏ, xếp hạng, cộng đồng, k-core), giao diện dashboard và chân dung nút, bộ đánh giá chatbot, báo cáo và slide.
+
+\bibliographystyle{plainnat}
+\bibliography{refs}
+
+\appendix
+\section{Lời nhắc (prompt) của bộ kiểm chứng quan hệ}
+\VerbatimInput[fontsize=\footnotesize,frame=single,breaklines=true,breaksymbolleft={}]{prompt_verifier.txt}
+\end{document}
