@@ -173,7 +173,11 @@ SLM trích xuất thêm """
       + vn(lg.get("llm_new_edges", 0)) + r""" cạnh mới (trong đó """ + vn(lg.get("llm_new_LEGAL_ACTION", 0)) + r""" cạnh \texttt{LEGAL\_ACTION})
 và """ + vn(lg.get("new_nodes", 0)) + r""" nút mới, gồm """ + vn(lg.get("new_nodes_not_in_gazetteer", 0)) + r""" thực thể không có trong từ điển
 (nghệ sĩ mới, nhóm dự án, công ty nhỏ) -- điều mà NER từ điển không thể làm; """ + vn(lg.get("llm_confirms_rule", 0)) + r""" cạnh luật được SLM
-xác nhận độc lập.
+xác nhận độc lập. Cuối cùng, lớp bài hát/album được làm sạch: """ + vn(lg.get("works_merged", 0)) + r""" nút tác phẩm trùng
+tên (vd.\ \emph{APT / Apt. / APT.}) được gộp; khi cả nhóm và thành viên cùng ``phát hành'' một tác phẩm, tác phẩm được quy
+cho thành viên nếu thành viên có nhiều bài báo hơn hoặc mọi câu dẫn chứng của nhóm nhắc tới thành viên/``solo''
+(""" + vn(lg.get("released_group_to_member", 0)) + r""" cạnh, vd.\ \emph{SOLO} của Jennie, \emph{APT.} của Rosé), ngược lại cạnh
+của thành viên bị loại (""" + vn(lg.get("released_member_dropped", 0)) + r""" cạnh).
 \begin{table}[h]\centering\small
 \caption{Đồ thị trước (v1, giữa kỳ) và sau làm giàu (v2, cuối kỳ).}\label{tab:enrich}
 \begin{tabular}{lrr}\toprule

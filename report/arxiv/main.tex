@@ -368,7 +368,7 @@ thể lạc quan hơn so với câu hỏi hoàn toàn mới.
 \input{tables/qa.tex}
 
 \textbf{Thảo luận.} Trên 30 câu, GraphRAG đạt recall \QAgr{}, gần gấp đôi Text2Cypher (\QAcy), gấp gần 5 lần RAG văn
-bản (\QAtr) và 8 lần SLM đơn thuần (\QAllm) (Bảng~\ref{tab:qa}). SLM đơn thuần thường ``bịa'' hoặc dựa vào kiến thức cũ và
+bản (\QAtr) và gần 8 lần SLM đơn thuần (\QAllm) (Bảng~\ref{tab:qa}). SLM đơn thuần thường ``bịa'' hoặc dựa vào kiến thức cũ và
 không biết các chỉ số mạng. RAG văn bản chỉ trả lời được một phần câu hỏi 1 bước có câu báo nói trực tiếp; với câu hỏi đa
 bước và phân tích mạng, đáp án không nằm trong câu nào nên recall gần 0. Text2Cypher tốt ở câu 1 bước và câu giao điều kiện
 (một mẫu \texttt{MATCH} kép đơn giản), nhưng SLM 7B thường viết sai hướng cạnh, bỏ bước trung gian hoặc không biết thuộc tính
@@ -376,13 +376,13 @@ bước và phân tích mạng, đáp án không nằm trong câu nào nên reca
 này (2--3 bước, phân tích mạng). Năm câu GraphRAG có recall $<0{,}5$ chủ yếu do \emph{định tuyến sai}: câu ``thành viên của
 nhóm thắng Grammy'' được đưa vào \texttt{facts} thay vì Text2Cypher; ``nghệ sĩ vừa là đại sứ Chanel vừa là thành viên
 nhóm'' bị hiểu thành gợi ý đại sứ; câu ``cầu nối quan trọng nhất'' chọn đúng công cụ \texttt{ranking} nhưng sai tham số. Thời gian trả lời trung bình
-64,7\,s/câu trên CPU 4 nhân (chủ yếu là sinh văn bản $\sim$6 token/s); trên GPU phổ thông thời gian này giảm còn vài giây.
+khoảng 65--105\,s/câu trên CPU 4 nhân (chủ yếu là sinh văn bản $\sim$6 token/s); trên GPU phổ thông thời gian này giảm còn vài giây.
 
 % =====================================================================================
 \section{Hạn chế và hướng phát triển}
 \begin{itemize}
 \item Bộ kiểm chứng chỉ thấy tối đa 2 câu dẫn chứng của mỗi cạnh và có thể loại nhầm cạnh đúng (recall \VerTestRec{} trên
-test); 1.880 cạnh \texttt{RELEASED} chỉ có một bài báo chưa được kiểm chứng. Có thể dùng nhiều câu hơn hoặc mô hình lớn
+test); 1.448 cạnh \texttt{RELEASED} chỉ có một bài báo chưa được kiểm chứng. Có thể dùng nhiều câu hơn hoặc mô hình lớn
 hơn khi có GPU.
 \item Quan hệ do SLM trích xuất chưa được kiểm chứng lại (vd.\ hai anh chị em cùng nhận giải bị ghi là ``hợp tác''); có thể
 cho bộ kiểm chứng duyệt lại các cạnh này.
