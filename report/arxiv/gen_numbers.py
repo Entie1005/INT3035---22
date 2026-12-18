@@ -30,7 +30,7 @@ def vn(x, d=0):
     if x is None:
         return "--"
     if isinstance(x, int) or d == 0:
-        return f"{int(round(x)):,}".replace(",", ".")
+        return f"{int(round(x + 1e-9)):,}".replace(",", ".")
     return f"{x:,.{d}f}".replace(",", "X").replace(".", ",").replace("X", ".")
 
 
