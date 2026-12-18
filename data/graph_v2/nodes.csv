@@ -841,14 +841,13 @@ M_Artist_30241,Nayeon,Artist,,60,8
 M_Artist_30243,Nicki Minaj,Artist,,60,3
 M_Artist_30244,Lorde,Artist,,60,1
 M_Artist_30246,Shakira,Artist,,60,1
-M_Artist_30247,Tyla,Artist,,60,4
-M_Artist_30248,Raye,Artist,,60,1
+M_Artist_30247,Tyla,Artist,,60,3
 M_Artist_30249,Alex Warren,Artist,,60,4
-M_Artist_30251,Rosalía,Artist,,60,4
+M_Artist_30251,Rosalía,Artist,,60,2
 M_Artist_30253,J Balvin,Artist,,60,1
 M_Artist_30254,Anitta,Artist,,60,3
 M_Award_29910,MAMA Awards,Award,,50,48
-M_Award_29911,Melon Music Awards,Award,,50,10
+M_Award_29911,Melon Music Awards,Award,,50,11
 M_Award_29912,Golden Disc Awards,Award,,50,5
 M_Award_29913,Seoul Music Awards,Award,,50,4
 M_Award_29914,Circle Chart Music Awards,Award,,50,3
@@ -869,44 +868,42 @@ M_Award_29944,Daesang,Award,,50,18
 M_Award_29945,Bonsang,Award,,50,2
 M_Award_29946,Rookie of the Year,Award,,50,1
 M_Award_29951,Làn Sóng Xanh,Award,,50,1
-M_Brand_29779,Louis Vuitton,Brand,,50,7
-M_Brand_29780,Chanel,Brand,,50,8
-M_Brand_29781,Dior,Brand,,50,7
+M_Brand_29779,Louis Vuitton,Brand,,50,6
+M_Brand_29780,Chanel,Brand,,50,6
+M_Brand_29781,Dior,Brand,,50,4
 M_Brand_29782,Gucci,Brand,,50,5
 M_Brand_29783,Prada,Brand,,50,7
-M_Brand_29784,Celine,Brand,,50,8
-M_Brand_29785,Saint Laurent,Brand,,50,4
+M_Brand_29784,Celine,Brand,,50,6
+M_Brand_29785,Saint Laurent,Brand,,50,3
 M_Brand_29786,Givenchy,Brand,,50,2
 M_Brand_29787,Fendi,Brand,,50,1
-M_Brand_29788,Valentino,Brand,,50,3
+M_Brand_29788,Valentino,Brand,,50,2
 M_Brand_29790,Burberry,Brand,,50,3
 M_Brand_29791,Bottega Veneta,Brand,,50,2
 M_Brand_29792,Loewe,Brand,,50,1
 M_Brand_29793,Miu Miu,Brand,,50,3
-M_Brand_29794,Versace,Brand,,50,3
+M_Brand_29794,Versace,Brand,,50,2
 M_Brand_29800,Moschino,Brand,,50,1
 M_Brand_29804,Tommy Hilfiger,Brand,,50,2
 M_Brand_29805,Calvin Klein,Brand,,50,5
-M_Brand_29812,Tiffany & Co.,Brand,,50,1
 M_Brand_29813,Cartier,Brand,,50,3
-M_Brand_29814,Bulgari,Brand,,50,4
+M_Brand_29814,Bulgari,Brand,,50,3
 M_Brand_29816,Chaumet,Brand,,50,1
 M_Brand_29821,Omega,Brand,,50,1
 M_Brand_29824,Hublot,Brand,,50,1
 M_Brand_29825,Montblanc,Brand,,50,1
 M_Brand_29826,Rimowa,Brand,,50,1
 M_Brand_29827,Lancôme,Brand,,50,1
-M_Brand_29828,Estée Lauder,Brand,,50,2
+M_Brand_29828,Estée Lauder,Brand,,50,1
 M_Brand_29830,MAC Cosmetics,Brand,,50,1
 M_Brand_29831,Sulwhasoo,Brand,,50,3
 M_Brand_29834,Shiseido,Brand,,50,2
 M_Brand_29840,Hera,Brand,,50,2
-M_Brand_29841,Nike,Brand,,50,2
+M_Brand_29841,Nike,Brand,,50,1
 M_Brand_29843,Puma,Brand,,50,1
 M_Brand_29845,Converse,Brand,,50,1
 M_Brand_29853,Levi's,Brand,,50,1
 M_Brand_29881,Gentle Monster,Brand,,50,2
-M_Brand_29885,Tod's,Brand,,50,1
 M_Brand_29895,Tamburins,Brand,,50,2
 M_Brand_30239,Qeelin,Brand,,60,1
 M_Brand_30240,Ray-Ban,Brand,,60,1
@@ -931,9 +928,9 @@ M_Company_30021,Attrakt,Company,,50,1
 M_Company_30024,Galaxy Corporation,Company,,50,4
 M_Company_30026,Big Planet Made,Company,,50,3
 M_Company_30027,INB100,Company,,50,3
-M_Company_30030,Sony Music Entertainment,Company,,50,3
+M_Company_30030,Sony Music Entertainment,Company,,50,2
 M_Company_30034,Ticketmaster,Company,,50,1
-M_Event_29953,Coachella,Event,,50,33
+M_Event_29953,Coachella,Event,,50,32
 M_Event_29954,Lollapalooza,Event,,50,9
 M_Event_29955,Glastonbury,Event,,50,3
 M_Event_29956,Summer Sonic,Event,,50,6
@@ -941,7 +938,7 @@ M_Event_29957,Rock in Rio,Event,,50,1
 M_Event_29958,Global Citizen Festival,Event,,50,5
 M_Event_29959,Super Bowl Halftime Show,Event,,50,11
 M_Event_29960,Met Gala,Event,,50,12
-M_Event_29961,Paris Fashion Week,Event,,50,19
+M_Event_29961,Paris Fashion Week,Event,,50,18
 M_Event_29962,Milan Fashion Week,Event,,50,2
 M_Event_29963,New York Fashion Week,Event,,50,1
 M_Event_29966,Victoria's Secret Fashion Show,Event,,50,5
@@ -951,7 +948,7 @@ M_Event_29970,M Countdown,Event,,50,45
 M_Event_29971,Show! Music Core,Event,,50,47
 M_Event_29972,Show Champion,Event,,50,46
 M_Event_29973,The Show,Event,,50,29
-M_Event_29974,KCON,Event,,50,7
+M_Event_29974,KCON,Event,,50,6
 M_Event_29976,SMTOWN Live,Event,,50,1
 M_Event_29977,Waterbomb,Event,,50,12
 M_Event_29978,8Wonder,Event,,50,13
@@ -959,9 +956,8 @@ M_Event_29983,Governors Ball,Event,,50,1
 M_Event_29984,Jingle Ball,Event,,50,3
 M_Event_29985,Tiny Desk Concert,Event,,50,1
 M_Event_29990,Eurovision Song Contest,Event,,50,1
-M_Event_29994,Gayo Daejeon,Event,,50,30
+M_Event_29994,Gayo Daejeon,Event,,50,31
 M_Event_29995,KBS Song Festival,Event,,50,2
-M_Event_29996,MBC Gayo Daejejeon,Event,,50,1
 M_Event_29997,Weverse Con Festival,Event,,50,4
 M_Event_30000,Produce 101,Event,,50,1
 M_Event_30002,Boys Planet,Event,,50,1
@@ -972,26 +968,17 @@ M_Event_30009,Show Me The Money,Event,,50,2
 M_Event_30010,American Idol,Event,,50,2
 M_Group_30236,KATSEYE,Group,,60,21
 M_Group_30237,MEOVV,Group,,60,16
-NEW:Artist:bigi,Bigi,Artist,,0,1
-NEW:Artist:brthr,BRTHR,Artist,,0,2
-NEW:Artist:jeonjihyun,Jeon Ji Hyun,Artist,,0,2
+NEW:Artist:jeonjihyun,Jeon Ji Hyun,Artist,,0,1
 NEW:Artist:jiyunseo,Ji Yunseo,Artist,,0,1
 NEW:Artist:leejoomyung,Lee Joo Myung,Artist,,0,2
 NEW:Artist:nucasi,Nữ ca sĩ,Artist,,0,1
-NEW:Artist:paris,Paris,Artist,,0,1
-NEW:Artist:sonheungmin,Son Heung Min,Artist,,0,1
-NEW:Artist:vana,Vana,Artist,,0,1
 NEW:Award:americanmusicawards(ama)2026,American Music Awards (AMA) 2026,Award,,0,1
 NEW:Award:letraogiaigrammy,lễ trao giải Grammy,Award,,0,1
 NEW:Award:nghesimoicuanam,Nghệ sĩ mới của năm,Award,,0,1
 NEW:Award:vmas2024,VMAs 2024,Award,,0,1
-NEW:Company:250,250,Company,,0,1
 NEW:Company:aliencompany,Alien Company,Company,,0,1
 NEW:Company:dearu,DearU,Company,,0,2
 NEW:Company:evnne,EVNNE,Company,,0,2
-NEW:Event:coachella2026,Coachella 2026,Event,,0,1
-NEW:Event:grammy,Grammy,Event,,0,1
-NEW:Event:mma2023,MMA 2023,Event,,0,2
 NEW:Group:nhom,Nhóm,Group,,0,3
 NEW:Song:inthesameplace,In the Same Place,Song,,0,1
 NEW:Song:whenthecherryblossomsfade,When the Cherry Blossoms Fade,Song,,0,1
@@ -1023,7 +1010,7 @@ Q105763560,Hold On,Song,Q105763560,0,1
 Q105956291,Belift Lab,Company,Q105956291,9,3
 Q1061903,Live Nation Entertainment,Company,Q1061903,23,1
 Q106291700,Deja Vu,Song,Q106291700,19,2
-Q106296918,Big Hit Music,Company,Q106296918,33,11
+Q106296918,Big Hit Music,Company,Q106296918,33,9
 Q106301562,Gracie Abrams,Artist,Q106301562,51,2
 Q106341957,Kakao Entertainment,Company,Q106341957,16,3
 Q106518333,Sumin,Artist,Q106518333,7,1
@@ -1067,7 +1054,7 @@ Q109308055,Bae,Artist,Q109308055,5,3
 Q109308189,Jiwoo,Artist,Q109308189,4,1
 Q109308262,Kyujin,Artist,Q109308262,7,1
 Q1093105,Lee Areum,Artist,Q1093105,11,1
-Q109375061,Ive,Group,Q109375061,34,51
+Q109375061,Ive,Group,Q109375061,34,49
 Q109412758,S2 Entertainment,Company,Q109412758,3,1
 Q109420011,Gaeul,Artist,Q109420011,14,1
 Q109420139,Liz,Artist,Q109420139,12,3
@@ -1085,7 +1072,7 @@ Q111199847,Younite,Group,Q111199847,11,3
 Q111260389,TAN,Group,Q111260389,10,1
 Q111262226,Tomboy,Song,Q111262226,3,1
 Q111264395,Nana,Artist,Q111264395,8,1
-Q111381707,Le Sserafim,Group,Q111381707,45,53
+Q111381707,Le Sserafim,Group,Q111381707,45,52
 Q111457865,ADOR,Company,Q111457865,9,5
 Q111537648,Huh Yun-jin,Artist,Q111537648,19,1
 Q111544443,Kim Ga-ram,Artist,Q111544443,5,1
@@ -1101,7 +1088,7 @@ Q11233843,TOP Media,Company,Q11233843,12,2
 Q11266766,Lee Min-hyuk,Artist,Q11266766,17,1
 Q112834233,&TEAM,Group,Q112834233,19,11
 Q112972232,ATBO,Group,Q112972232,8,2
-Q113189277,NewJeans,Group,Q113189277,43,53
+Q113189277,NewJeans,Group,Q113189277,43,47
 Q113357150,Kang Yu-chan,Artist,Q113357150,6,2
 Q113396104,New Jeans,Album,Q113396104,14,1
 Q113455973,Hanni Pham,Artist,Q113455973,12,2
@@ -1139,7 +1126,6 @@ Q117818049,Kim Gyu-vin,Artist,Q117818049,4,2
 Q117818064,Park Gun-wook,Artist,Q117818064,4,3
 Q117818067,Han Yu-jin,Artist,Q117818067,7,3
 Q117832250,Zhang Hao,Artist,Q117832250,14,4
-Q117970,Grimes,Artist,Q117970,48,1
 Q118178306,BoyNextDoor,Group,Q118178306,23,40
 Q118314702,Kiss of Life,Group,Q118314702,22,25
 Q118977203,The Wind,Group,Q118977203,9,1
@@ -1169,7 +1155,7 @@ Q121507,Alicia Keys,Artist,Q121507,99,3
 Q121605119,Baek Hyun-woo,Artist,Q121605119,2,3
 Q121975741,Loossemble,Group,Q121975741,17,4
 Q122155783,Love Me Again,Song,Q122155783,5,1
-Q122179261,Illit,Group,Q122179261,30,40
+Q122179261,Illit,Group,Q122179261,30,39
 Q122272723,Oh Sion,Artist,Q122272723,4,1
 Q122293880,Tokuno Yushi,Artist,Q122293880,5,4
 Q122309465,Maeda Riku,Artist,Q122309465,3,1
@@ -1197,7 +1183,7 @@ Q123554440,Rora,Artist,Q123554440,4,1
 Q123554441,Chiquita,Artist,Q123554441,4,2
 Q123560890,Ahyeon,Artist,Q123560890,9,5
 Q123582474,Allen,Artist,Q123582474,1,1
-Q123865358,Nexz,Group,Q123865358,16,20
+Q123865358,Nexz,Group,Q123865358,16,19
 Q123912453,Bailey Sok,Artist,Q123912453,6,1
 Q124047821,Odd Atelier,Company,Q124047821,5,1
 Q124091148,TWS,Group,Q124091148,19,31
@@ -1238,7 +1224,7 @@ Q12590744,Ahn Daniel,Artist,Q12590744,14,1
 Q12594099,Loco,Artist,Q12594099,14,3
 Q12596240,Bang Min-ah,Artist,Q12596240,30,2
 Q125995039,Assemble24,Album,Q125995039,6,3
-Q12599520,Beenzino,Artist,Q12599520,10,2
+Q12599520,Beenzino,Artist,Q12599520,10,1
 Q12599567,Bbaek Ga,Artist,Q12599567,1,1
 Q126015441,Ella Gross,Artist,Q126015441,13,3
 Q12602098,Lee Sung-jong,Artist,Q12602098,14,1
@@ -1249,7 +1235,6 @@ Q12605358,Irene,Artist,Q12605358,54,9
 Q12606289,Yang Se-chan,Artist,Q12606289,13,1
 Q12609731,Yura,Artist,Q12609731,24,1
 Q12610817,Lee Gai,Artist,Q12610817,1,1
-Q12611661,Lee Sang-yi,Artist,Q12611661,13,1
 Q12611724,Lee Seok-hoon,Artist,Q12611724,7,1
 Q12614205,Zion.T,Artist,Q12614205,17,3
 Q12616349,Jessi,Artist,Q12616349,28,4
@@ -1344,7 +1329,7 @@ Q135580628,Tarzzan,Artist,Q135580628,6,2
 Q135644965,Youngseo,Artist,Q135644965,5,1
 Q135668928,Cortis,Group,Q135668928,22,16
 Q135726298,The Life of a Showgirl,Album,Q135726298,34,1
-Q13580495,BTS,Group,Q13580495,126,81
+Q13580495,BTS,Group,Q13580495,126,79
 Q135921763,HUNTR/X,Group,Q135921763,8,6
 Q135963581,Keonho,Artist,Q135963581,2,1
 Q135963739,Martin,Artist,Q135963739,4,3
@@ -1377,7 +1362,7 @@ Q14313,Pharrell Williams,Artist,Q14313,64,2
 Q1438730,OneRepublic,Group,Q1438730,64,1
 Q1447659,VIXX,Group,Q1447659,28,6
 Q14493927,Kwon Na-ra,Artist,Q14493927,22,1
-Q1450,Bruno Mars,Artist,Q1450,107,11
+Q1450,Bruno Mars,Artist,Q1450,107,10
 Q14524548,Seventeen,Group,Q14524548,47,71
 Q146027,One Direction,Group,Q146027,102,9
 Q14931242,Coup D'Etat,Album,Q14931242,12,1
@@ -1414,7 +1399,6 @@ Q16071030,Lee Chan-hyuk,Artist,Q16071030,8,4
 Q16075083,Mark Tuan,Artist,Q16075083,20,1
 Q16080053,Gyeongree,Artist,Q16080053,14,1
 Q16080950,Min Do-hee,Artist,Q16080950,14,1
-Q16082706,Bang Si-hyuk,Artist,Q16082706,23,1
 Q16083143,Vicky,Artist,Q16083143,7,4
 Q16090220,Serri,Artist,Q16090220,12,1
 Q16091016,Lee Young Hyun,Artist,Q16091016,2,1
@@ -1423,7 +1407,7 @@ Q16091962,Cho Ha-rang,Artist,Q16091962,2,1
 Q16092552,Pyo Hye-mi,Artist,Q16092552,6,1
 Q16098027,Chen,Artist,Q16098027,31,5
 Q16156921,Ren,Artist,Q16156921,14,1
-Q16161254,Hybe,Company,Q16161254,30,28
+Q16161254,Hybe,Company,Q16161254,30,24
 Q16164774,AOMG,Company,Q16164774,11,2
 Q16167317,C9 Entertainment,Company,Q16167317,11,2
 Q16171180,Yook Sung-jae,Artist,Q16171180,23,6
@@ -1450,7 +1434,7 @@ Q16951368,Melody Day,Group,Q16951368,15,1
 Q169717,Kim Jae-joong,Artist,Q169717,31,14
 Q17140,Backstreet Boys,Group,Q17140,75,2
 Q17157637,Da-hee,Artist,Q17157637,1,1
-Q171885,2NE1,Group,Q171885,53,13
+Q171885,2NE1,Group,Q171885,53,12
 Q17198340,Shawn Mendes,Artist,Q17198340,72,1
 Q17198771,Park Sung-hoon,Artist,Q17198771,20,2
 Q17302045,Heo Young-ji,Artist,Q17302045,19,4
@@ -1465,16 +1449,16 @@ Q17682967,Song Min-ho,Artist,Q17682967,21,2
 Q17708811,Kim Jin-woo,Artist,Q17708811,17,1
 Q1775181,Mark Feehily,Artist,Q1775181,28,1
 Q17811824,B.I,Artist,Q17811824,21,7
-Q18015644,Bobby,Artist,Q18015644,18,4
+Q18015644,Bobby,Artist,Q18015644,18,2
 Q18116606,Nancy,Artist,Q18116606,22,2
 Q18161349,iKon,Group,Q18161349,37,8
 Q182223,Maroon 5,Group,Q182223,76,9
 Q18230780,Lee Seung-hyub,Artist,Q18230780,12,1
 Q183048,The Beach Boys,Group,Q183048,81,1
-Q183387,Columbia Records,Company,Q183387,54,4
+Q183387,Columbia Records,Company,Q183387,54,3
 Q18344661,Laboum,Group,Q18344661,19,3
 Q18381082,Berry Good,Group,Q18381082,18,1
-Q18388296,V,Artist,Q18388296,64,19
+Q18388296,V,Artist,Q18388296,64,16
 Q18390500,Yuehua Entertainment,Company,Q18390500,17,7
 Q18437003,Lovelyz,Group,Q18437003,26,5
 Q18444053,Kim Jae-hyun,Artist,Q18444053,9,1
@@ -1528,7 +1512,7 @@ Q19940498,Yeri,Artist,Q19940498,32,2
 Q20063575,Ryu Jun-yeol,Artist,Q20063575,39,3
 Q20145,IU,Artist,Q20145,70,26
 Q20150,Psy,Artist,Q20150,99,9
-Q20153,Girls' Generation,Group,Q20153,67,19
+Q20153,Girls' Generation,Group,Q20153,67,18
 Q201656,Nick Jonas,Artist,Q201656,75,1
 Q202440,Atlantic Records,Company,Q202440,53,3
 Q202585,RCA Records,Company,Q202585,50,4
@@ -1562,7 +1546,6 @@ Q21077,Warner Music Group,Company,Q21077,50,2
 Q2121062,The Weeknd,Artist,Q2121062,73,4
 Q212699,Geffen Records,Company,Q212699,42,1
 Q213495,Boyzone,Group,Q213495,48,1
-Q213710,Apple Records,Company,Q213710,0,1
 Q214466,Nick Carter,Artist,Q214466,47,1
 Q215215,John Mayer,Artist,Q215215,61,1
 Q215546,Carrie Underwood,Artist,Q215546,62,2
@@ -1574,11 +1557,11 @@ Q216936,Sean Combs,Artist,Q216936,72,6
 Q21706877,RUN,Song,Q21706877,13,1
 Q21709893,Hyun Seung-hee,Artist,Q21709893,15,1
 Q21709909,SinB,Artist,Q21709909,17,2
-Q21709935,Source Music,Company,Q21709935,23,5
+Q21709935,Source Music,Company,Q21709935,23,3
 Q21710217,Yooa,Artist,Q21710217,18,5
 Q21824862,Lee Seok-min,Artist,Q21824862,13,1
 Q21824868,Xu Minghao,Artist,Q21824868,20,1
-Q21824887,Kim Min-gyu,Artist,Q21824887,21,6
+Q21824887,Kim Min-gyu,Artist,Q21824887,21,5
 Q21824912,Vernon Chwe,Artist,Q21824912,17,1
 Q21824947,Boo Seung-kwan,Artist,Q21824947,20,3
 Q21824968,Choi Seung-cheol,Artist,Q21824968,16,2
@@ -1596,7 +1579,7 @@ Q22151,Muse,Group,Q22151,82,1
 Q222760,2PM,Group,Q222760,34,8
 Q22279572,Park Kyung,Artist,Q22279572,12,1
 Q223048,SISTAR,Group,Q223048,34,5
-Q22338877,Jung Kook,Artist,Q22338877,69,40
+Q22338877,Jung Kook,Artist,Q22338877,69,37
 Q223495,The Carpenters,Group,Q223495,195,1
 Q225105,NU'EST,Group,Q225105,31,3
 Q227129,Zoë Kravitz,Artist,Q227129,56,1
@@ -1638,7 +1621,7 @@ Q24000262,Ahn Hyo-seop,Artist,Q24000262,29,3
 Q240082,Seo Joo-hyun,Artist,Q240082,35,2
 Q240570,Kim Gordon,Artist,Q240570,35,1
 Q24239404,Black Eyed Pilseung,Group,Q24239404,12,1
-Q242676,Liu Yifei,Artist,Q242676,73,3
+Q242676,Liu Yifei,Artist,Q242676,73,2
 Q24276424,Kim Seok-jin,Artist,Q24276424,55,13
 Q24566664,Yoon Jeong-han,Artist,Q24566664,18,2
 Q24572927,Umji,Artist,Q24572927,15,1
@@ -1649,14 +1632,14 @@ Q24833180,Zhou Jieqiong,Artist,Q24833180,24,2
 Q24834621,Shownu,Artist,Q24834621,14,1
 Q24855768,Heize,Artist,Q24855768,19,1
 Q24857307,Lee Su-ji,Artist,Q24857307,12,1
-Q24866458,The Black Label,Company,Q24866458,20,15
+Q24866458,The Black Label,Company,Q24866458,20,14
 Q24867616,Dawon,Artist,Q24867616,15,1
 Q24945,Lee Hi,Artist,Q24945,29,2
 Q2495400,Yoon Bo-mi,Artist,Q2495400,25,1
 Q24958839,Exy,Artist,Q24958839,15,1
 Q24959132,Cheng Xiao,Artist,Q24959132,20,1
 Q24959134,Jung Chae-yeon,Artist,Q24959134,21,1
-Q25056945,Blackpink,Group,Q25056945,113,69
+Q25056945,Blackpink,Group,Q25056945,113,60
 Q25091773,Chonnasorn Sajakul,Artist,Q25091773,18,1
 Q253619,Kim Hyo-yeon,Artist,Q253619,31,4
 Q25374501,Yoo Jeong-yeon,Artist,Q25374501,35,2
@@ -1669,7 +1652,7 @@ Q26196972,Lily,Artist,Q26196972,14,2
 Q26214034,Chungha,Artist,Q26214034,30,12
 Q26220991,Jae Park,Artist,Q26220991,14,1
 Q262314,Chris Rea,Artist,Q262314,61,1
-Q26262599,Jennie,Artist,Q26262599,82,56
+Q26262599,Jennie,Artist,Q26262599,82,52
 Q26265886,Pristin,Group,Q26265886,25,3
 Q26267642,Jaehyun,Artist,Q26267642,19,6
 Q2632,Ringo Starr,Artist,Q2632,116,1
@@ -1679,16 +1662,16 @@ Q26451151,Ten,Artist,Q26451151,21,6
 Q26459163,Lee Tae-yong,Artist,Q26459163,25,9
 Q26689986,Mark Lee,Artist,Q26689986,27,2
 Q26689987,Kim Doyoung,Artist,Q26689987,16,9
-Q26707663,Lisa,Artist,Q26707663,83,47
+Q26707663,Lisa,Artist,Q26707663,83,46
 Q26707915,Jeon Soyeon,Artist,Q26707915,31,4
 Q26710973,Kim Do-yeon,Artist,Q26710973,14,2
 Q26710983,Choi Yoo-jung,Artist,Q26710983,18,2
 Q26856852,SF9,Group,Q26856852,29,14
-Q26876,Taylor Swift,Artist,Q26876,180,43
+Q26876,Taylor Swift,Artist,Q26876,180,42
 Q26919611,Huihyeon,Artist,Q26919611,15,1
 Q269595,Highlight,Group,Q269595,35,16
 Q26960605,Bolbbalgan4,Group,Q26960605,18,4
-Q269836,SHINee,Group,Q269836,53,26
+Q269836,SHINee,Group,Q269836,53,24
 Q272329,Uhm Jeong-hwa,Artist,Q272329,24,1
 Q272591,Daddy Yankee,Artist,Q272591,55,1
 Q27431345,Na Jaemin,Artist,Q27431345,20,4
@@ -1698,8 +1681,8 @@ Q27535796,Exo-CBX,Group,Q27535796,22,1
 Q2756226,Simon Dominic,Artist,Q2756226,18,1
 Q2756349,Liam Payne,Artist,Q2756349,68,1
 Q276158,Kwon Yu-ri,Artist,Q276158,33,1
-Q27655344,Rosé,Artist,Q27655344,88,44
-Q27655361,Jisoo,Artist,Q27655361,69,27
+Q27655344,Rosé,Artist,Q27655344,88,41
+Q27655361,Jisoo,Artist,Q27655361,69,25
 Q27671080,Playboi Carti,Artist,Q27671080,45,1
 Q27820706,Momoland,Group,Q27820706,33,7
 Q27861498,Victon,Group,Q27861498,21,4
@@ -1712,7 +1695,7 @@ Q27979,What Makes You Beautiful,Song,Q27979,28,1
 Q27989963,KARD,Group,Q27989963,24,3
 Q28025953,Loona,Group,Q28025953,37,6
 Q2808,Elton John,Artist,Q2808,118,2
-Q282104,BigBang,Group,Q282104,63,20
+Q282104,BigBang,Group,Q282104,63,19
 Q2831,Michael Jackson,Artist,Q2831,324,6
 Q28310645,Label SJ,Company,Q28310645,11,1
 Q28408492,Ahn Eun-jin,Artist,Q28408492,5,1
@@ -1782,7 +1765,7 @@ Q33574748,Eunseo,Artist,Q33574748,9,1
 Q336222,Tito Jackson,Artist,Q336222,38,1
 Q336924,Ol' Dirty Bastard,Artist,Q336924,34,2
 Q340123,Victoria Song,Artist,Q340123,26,1
-Q34086,Justin Bieber,Artist,Q34086,181,10
+Q34086,Justin Bieber,Artist,Q34086,181,9
 Q34389,Whitney Houston,Artist,Q34389,137,1
 Q34438189,Kim Dong-hyun,Artist,Q34438189,9,1
 Q3457830,Wang Feifei,Artist,Q3457830,26,1
@@ -1797,8 +1780,8 @@ Q36290,Diana Ross,Artist,Q36290,87,1
 Q36301,Anne Hathaway,Artist,Q36301,113,1
 Q3675341,Zelo,Artist,Q3675341,12,1
 Q368852,Seo Taiji,Artist,Q368852,21,1
-Q37079,Tom Cruise,Artist,Q37079,128,2
-Q37150,Lana Del Rey,Artist,Q37150,161,4
+Q37079,Tom Cruise,Artist,Q37079,128,1
+Q37150,Lana Del Rey,Artist,Q37150,161,3
 Q37814092,Reputation,Album,Q37814092,43,1
 Q380118,Hyun Bin,Artist,Q380118,40,1
 Q380123,Kim Hee-chul,Artist,Q380123,27,1
@@ -1817,7 +1800,6 @@ Q40096,Will Smith,Artist,Q40096,137,1
 Q40715,Jennifer Lopez,Artist,Q40715,138,4
 Q41076,Mariah Carey,Artist,Q41076,126,5
 Q4109,Chris Rock,Artist,Q4109,66,1
-Q41142,Jane Fonda,Artist,Q41142,122,1
 Q41173,Demi Lovato,Artist,Q41173,134,1
 Q41201062,Hongseok,Artist,Q41201062,11,2
 Q41949104,The Boyz,Group,Q41949104,29,32
@@ -1849,7 +1831,7 @@ Q45165,System of a Down,Group,Q45165,79,1
 Q45188,Coldplay,Group,Q45188,104,6
 Q45282,Pledis Entertainment,Company,Q45282,24,6
 Q45354,The Doors,Group,Q45354,187,1
-Q46134670,Stray Kids,Group,Q46134670,56,80
+Q46134670,Stray Kids,Group,Q46134670,56,76
 Q4636,Barbra Streisand,Artist,Q4636,110,1
 Q464645,Bae Suzy,Artist,Q464645,51,4
 Q466975,Lim Yoona,Artist,Q466975,49,11
@@ -1911,7 +1893,7 @@ Q483718,Foo Fighters,Group,Q483718,66,1
 Q483751,B1A4,Group,Q483751,26,5
 Q483842,Minzy,Artist,Q483842,30,3
 Q483926,Kim Hyung-jun,Artist,Q483926,19,1
-Q483938,SM Entertainment,Company,Q483938,47,61
+Q483938,SM Entertainment,Company,Q483938,47,59
 Q483980,Key,Artist,Q483980,29,8
 Q484082,Fin.K.L,Group,Q484082,18,3
 Q484187,Seo In-young,Artist,Q484187,12,1
@@ -1921,7 +1903,7 @@ Q484484,Kim Jong-hyun,Artist,Q484484,50,2
 Q484812,Shin Hye-sung,Artist,Q484812,13,1
 Q484815,Jun. K,Artist,Q484815,18,1
 Q484886,Park So-yeon,Artist,Q484886,25,1
-Q484928,Park Hyo-shin,Artist,Q484928,12,3
+Q484928,Park Hyo-shin,Artist,Q484928,12,2
 Q485149,Lee Yeon-hee,Artist,Q485149,20,1
 Q485174,Lee Hyun,Artist,Q485174,14,1
 Q485220,Good Charlotte,Group,Q485220,49,1
@@ -1931,7 +1913,6 @@ Q485698,Heo Ga-yoon,Artist,Q485698,24,1
 Q485884,1TYM,Group,Q485884,20,1
 Q485966,Kang Min-hyuk,Artist,Q485966,23,1
 Q486074,Jeon Bo-ram,Artist,Q486074,21,1
-Q486320,Kim You-jung,Artist,Q486320,35,1
 Q486443,Henry Lau,Artist,Q486443,25,1
 Q486634,Jang Hyun-seung,Artist,Q486634,20,2
 Q486776,Meri Kuri,Song,Q486776,10,1
@@ -2021,7 +2002,7 @@ Q496170,Sandara Park,Artist,Q496170,39,2
 Q496229,Bang Yong-guk,Artist,Q496229,22,5
 Q496329,Hyolyn,Artist,Q496329,28,2
 Q496362,Hwang Chansung,Artist,Q496362,19,1
-Q496491,Kim Soo-hyun,Artist,Q496491,52,3
+Q496491,Kim Soo-hyun,Artist,Q496491,52,2
 Q496580,Yubin,Artist,Q496580,22,1
 Q496694,JJ Project,Group,Q496694,24,1
 Q496846,Lee Joon,Artist,Q496846,25,1
@@ -2038,7 +2019,7 @@ Q498905,Kang Sung Hun,Artist,Q498905,11,1
 Q499183,MBLAQ,Group,Q499183,30,3
 Q5005884,C-JeS Studios,Company,Q5005884,13,1
 Q50594,Mithra Jin,Artist,Q50594,10,1
-Q50595,YG Entertainment,Company,Q50595,48,46
+Q50595,YG Entertainment,Company,Q50595,48,44
 Q50596,Woollim Entertainment,Company,Q50596,19,5
 Q50598,INFINITE,Group,Q50598,32,14
 Q508439,Mick Fleetwood,Artist,Q508439,29,1
@@ -2102,7 +2083,7 @@ Q58825825,Hyeju,Artist,Q58825825,10,2
 Q5909378,Kim Myung-soo,Artist,Q5909378,26,3
 Q59185,Busta Rhymes,Artist,Q59185,54,1
 Q59260597,Lee Know,Artist,Q59260597,24,4
-Q59268408,Megan Thee Stallion,Artist,Q59268408,56,7
+Q59268408,Megan Thee Stallion,Artist,Q59268408,56,6
 Q59313270,SuA,Artist,Q59313270,3,1
 Q59313326,Siyeon,Artist,Q59313326,5,1
 Q59313479,Yoohyeon,Artist,Q59313479,4,1
@@ -2237,7 +2218,7 @@ Q7468830,Apologize,Song,Q7468830,29,1
 Q7497227,Shin Soohyun,Artist,Q7497227,5,1
 Q7542,Prince,Artist,Q7542,112,1
 Q767609,Shane Filan,Artist,Q767609,29,1
-Q7694067,Teddy Park,Artist,Q7694067,22,5
+Q7694067,Teddy Park,Artist,Q7694067,22,3
 Q7696122,Zico,Artist,Q7696122,22,11
 Q775231,Niall Horan,Artist,Q775231,57,1
 Q7846352,Lee Sungyeol,Artist,Q7846352,18,1
@@ -2269,7 +2250,7 @@ Q8835339,Jang Dong-woo,Artist,Q8835339,17,1
 Q9013304,N,Artist,Q9013304,19,1
 Q9021940,Baek Ye-rin,Artist,Q9021940,18,1
 Q9027801,Ravi,Artist,Q9027801,18,1
-Q90628571,Cravity,Group,Q90628571,19,32
+Q90628571,Cravity,Group,Q90628571,19,31
 Q90713611,Heo Chan,Artist,Q90713611,5,1
 Q90872620,Lim Young-woong,Artist,Q90872620,11,4
 Q91176175,Lim Se-jun,Artist,Q91176175,5,3
@@ -2299,7 +2280,7 @@ Q98397068,When We Disco,Song,Q98397068,3,1
 Q98754857,Refund Sisters,Group,Q98754857,8,1
 Q98755017,Ice Cream,Song,Q98755017,18,2
 Q98764427,Yoo Kang-min,Artist,Q98764427,0,4
-Q99479445,Enhypen,Group,Q99479445,45,54
+Q99479445,Enhypen,Group,Q99479445,45,52
 Q99518024,minisode1: Blue Hour,Album,Q99518024,9,1
 Q99610002,BAE173,Group,Q99610002,13,5
 Q99902508,Ghost9,Group,Q99902508,11,2

@@ -1,206 +1,206 @@
 {
   "graph_dir": "data/graph_v2",
-  "nodes": 3772,
-  "edges": 4521,
-  "core_nodes": 1292,
-  "core_edges": 2138,
+  "nodes": 3753,
+  "edges": 4461,
+  "core_nodes": 1270,
+  "core_edges": 2078,
   "small_world": {
     "full": {
       "view": "full",
-      "lcc_nodes": 3139,
-      "lcc_edges": 3901,
-      "lcc_ratio": 0.8321845174973489,
-      "avg_degree": 2.4855049378783054,
-      "apl": 5.318814413784436,
+      "lcc_nodes": 3117,
+      "lcc_edges": 3850,
+      "lcc_ratio": 0.8305355715427658,
+      "avg_degree": 2.47032402951556,
+      "apl": 5.338572316375107,
       "diameter": 17,
-      "pairs": 9850182,
+      "pairs": 9712572,
       "distance_hist": {
-        "1": 7802,
-        "2": 104706,
-        "3": 519602,
-        "4": 2898592,
-        "5": 2310756,
-        "6": 2069232,
-        "7": 1057150,
-        "8": 504042,
-        "9": 236712,
-        "10": 91984,
-        "11": 31920,
-        "12": 13338,
-        "13": 3226,
-        "14": 856,
-        "15": 232,
-        "16": 26,
+        "1": 7700,
+        "2": 101294,
+        "3": 491508,
+        "4": 2847260,
+        "5": 2232428,
+        "6": 2100684,
+        "7": 1044934,
+        "8": 503454,
+        "9": 239256,
+        "10": 93330,
+        "11": 32504,
+        "12": 13588,
+        "13": 3388,
+        "14": 948,
+        "15": 260,
+        "16": 30,
         "17": 6
       },
-      "share_pairs_within_6": 0.8031008970189586,
-      "ln_n_over_ln_k": 8.843353401622148,
-      "transitivity": 0.014174198849630238,
-      "avg_clustering": 0.014600637713297478,
+      "share_pairs_within_6": 0.8011136494020328,
+      "ln_n_over_ln_k": 8.895485439123558,
+      "transitivity": 0.011238747936011931,
+      "avg_clustering": 0.013808872927570385,
       "random": {
         "erdos_renyi": {
-          "apl": 8.582574472677257,
-          "apl_std": 0.04419410274322822,
-          "transitivity": 0.0011828611539474593,
-          "avg_clustering": 0.0010624633943876153
+          "apl": 8.640432626157784,
+          "apl_std": 0.02119590025555675,
+          "transitivity": 0.0006356000810090439,
+          "avg_clustering": 0.00070903649495521
         },
         "configuration": {
-          "apl": 4.419734063920758,
-          "apl_std": 0.030545674403131398,
-          "transitivity": 0.024001013615725323,
-          "avg_clustering": 0.00691706943281772
+          "apl": 4.425367147871167,
+          "apl_std": 0.017719282643967015,
+          "transitivity": 0.02140977462883371,
+          "avg_clustering": 0.007064348040328766
         },
         "trials": 5
       },
-      "sigma": 19.336038195081496,
-      "degree_assortativity": -0.1796973433324429
+      "sigma": 28.61833381209094,
+      "degree_assortativity": -0.18490938785039998
     },
     "core": {
       "view": "core",
-      "lcc_nodes": 1057,
-      "lcc_edges": 1802,
-      "lcc_ratio": 0.8181114551083591,
-      "avg_degree": 3.40964995269631,
-      "apl": 5.176593274275393,
+      "lcc_nodes": 1039,
+      "lcc_edges": 1755,
+      "lcc_ratio": 0.8181102362204724,
+      "avg_degree": 3.3782483156881615,
+      "apl": 5.198807212359594,
       "diameter": 17,
-      "pairs": 1116192,
+      "pairs": 1078482,
       "distance_hist": {
-        "1": 3604,
-        "2": 32958,
-        "3": 126652,
-        "4": 261920,
-        "5": 265522,
-        "6": 199312,
-        "7": 123508,
-        "8": 58682,
-        "9": 26578,
-        "10": 10904,
-        "11": 4332,
-        "12": 1550,
-        "13": 496,
-        "14": 138,
-        "15": 30,
-        "16": 4,
+        "1": 3510,
+        "2": 31560,
+        "3": 119332,
+        "4": 249688,
+        "5": 258412,
+        "6": 194066,
+        "7": 119966,
+        "8": 57896,
+        "9": 26510,
+        "10": 10760,
+        "11": 4492,
+        "12": 1576,
+        "13": 516,
+        "14": 146,
+        "15": 44,
+        "16": 6,
         "17": 2
       },
-      "share_pairs_within_6": 0.7973251913649264,
-      "ln_n_over_ln_k": 5.676777516939973,
-      "transitivity": 0.036375749500333114,
-      "avg_clustering": 0.06121432253479788,
+      "share_pairs_within_6": 0.7942348597380392,
+      "ln_n_over_ln_k": 5.705813606568829,
+      "transitivity": 0.029118058796080263,
+      "avg_clustering": 0.058484788076048,
       "random": {
         "erdos_renyi": {
-          "apl": 5.722998966604803,
-          "apl_std": 0.03614728151942097,
-          "transitivity": 0.004093323595195247,
-          "avg_clustering": 0.003373224183553286
+          "apl": 5.744373580026702,
+          "apl_std": 0.02491052110763598,
+          "transitivity": 0.004431594679264513,
+          "avg_clustering": 0.003887118157361518
         },
         "configuration": {
-          "apl": 4.25629051614645,
-          "apl_std": 0.01643342128475688,
-          "transitivity": 0.03007765235971913,
-          "avg_clustering": 0.018684231675493334
+          "apl": 4.337628905090902,
+          "apl_std": 0.019140207501891323,
+          "transitivity": 0.032873388995640566,
+          "avg_clustering": 0.01938854330043873
         },
         "trials": 5
       },
-      "sigma": 9.824613976700233,
-      "degree_assortativity": -0.07063155696570743
+      "sigma": 7.260079053980122,
+      "degree_assortativity": -0.07967918660142538
     }
   },
-  "powerlaw_alpha": 2.0254417080942386,
+  "powerlaw_alpha": 2.025060432344048,
   "rank_correlation_core": {
     "pagerank~degree": {
-      "spearman": 0.5483241100685339,
-      "kendall": 0.4552644977414711
+      "spearman": 0.5506344775475301,
+      "kendall": 0.45891579979184877
     },
     "pagerank~weighted_degree": {
-      "spearman": 0.43278249529530805,
-      "kendall": 0.3383646087322785
+      "spearman": 0.441171380092596,
+      "kendall": 0.3458435385189108
     },
     "pagerank~betweenness": {
-      "spearman": 0.5813245877848401,
-      "kendall": 0.4703647473683218
+      "spearman": 0.5862453336850225,
+      "kendall": 0.4757479377824391
     },
     "pagerank~closeness": {
-      "spearman": 0.6276412620980767,
-      "kendall": 0.4937883519151157
+      "spearman": 0.6259604921928488,
+      "kendall": 0.4924648273029715
     },
     "pagerank~eigenvector": {
-      "spearman": 0.6285753244871595,
-      "kendall": 0.4949637962774115
+      "spearman": 0.6259211813874952,
+      "kendall": 0.49262607574588774
     },
     "pagerank~hits_authority": {
-      "spearman": 0.7055877844708913,
-      "kendall": 0.5218743257328532
+      "spearman": 0.7031593700758724,
+      "kendall": 0.5248317280257025
     },
     "degree~weighted_degree": {
-      "spearman": 0.8056772006509256,
-      "kendall": 0.6888144761883991
+      "spearman": 0.8038981414327298,
+      "kendall": 0.6853248256520865
     },
     "degree~betweenness": {
-      "spearman": 0.9517552974024767,
-      "kendall": 0.8668907599596092
+      "spearman": 0.9519439846479305,
+      "kendall": 0.8673476511242245
     },
     "degree~closeness": {
-      "spearman": 0.5269313290519231,
-      "kendall": 0.41341431203668516
+      "spearman": 0.529357081008174,
+      "kendall": 0.41521982030998333
     },
     "degree~eigenvector": {
-      "spearman": 0.5215476165732492,
-      "kendall": 0.4088832565334819
+      "spearman": 0.5261023421385511,
+      "kendall": 0.4128184285908072
     },
     "degree~hits_authority": {
-      "spearman": 0.48018026254618484,
-      "kendall": 0.3894444153493735
+      "spearman": 0.4858154968607197,
+      "kendall": 0.394364550983882
     },
     "weighted_degree~betweenness": {
-      "spearman": 0.7550103625637665,
-      "kendall": 0.6163352381882418
+      "spearman": 0.7519725500157151,
+      "kendall": 0.6128871307696657
     },
     "weighted_degree~closeness": {
-      "spearman": 0.5069558890377119,
-      "kendall": 0.376963157915442
+      "spearman": 0.5164894459735353,
+      "kendall": 0.3837541898909841
     },
     "weighted_degree~eigenvector": {
-      "spearman": 0.4945939791517963,
-      "kendall": 0.36696480225870953
+      "spearman": 0.5062997183435557,
+      "kendall": 0.3751678031442958
     },
     "weighted_degree~hits_authority": {
-      "spearman": 0.30735139232462194,
-      "kendall": 0.23725749887283942
+      "spearman": 0.32172985908291296,
+      "kendall": 0.24872522496495603
     },
     "betweenness~closeness": {
-      "spearman": 0.5188565759743029,
-      "kendall": 0.39120128593102904
+      "spearman": 0.5253011228904594,
+      "kendall": 0.39577370677649526
     },
     "betweenness~eigenvector": {
-      "spearman": 0.510202528280389,
-      "kendall": 0.3838488316293999
+      "spearman": 0.5197553178448311,
+      "kendall": 0.39159650063414675
     },
     "betweenness~hits_authority": {
-      "spearman": 0.4368278465907489,
-      "kendall": 0.34976771899384
+      "spearman": 0.4445498913942787,
+      "kendall": 0.3567237137239223
     },
     "closeness~eigenvector": {
-      "spearman": 0.9894552069700884,
-      "kendall": 0.9261272932847219
+      "spearman": 0.9902778899874207,
+      "kendall": 0.9279588855828876
     },
     "closeness~hits_authority": {
-      "spearman": 0.35454310447149606,
-      "kendall": 0.26400290375338437
+      "spearman": 0.3335573790214234,
+      "kendall": 0.24730002448045663
     },
     "eigenvector~hits_authority": {
-      "spearman": 0.35605430545437355,
-      "kendall": 0.26752841377668385
+      "spearman": 0.3316311899317797,
+      "kendall": 0.24792323022597815
     }
   },
   "top20_overlap_with_pagerank": {
     "pagerank": 1.0,
-    "pagerank_unweighted": 0.65,
+    "pagerank_unweighted": 0.75,
     "degree": 0.25,
     "weighted_degree": 0.25,
-    "betweenness": 0.4,
-    "closeness": 0.15,
-    "eigenvector": 0.15,
+    "betweenness": 0.45,
+    "closeness": 0.2,
+    "eigenvector": 0.2,
     "hits_hub": 0.05,
     "hits_authority": 0.2
   },
@@ -210,91 +210,91 @@
         "id": "Q483938",
         "name": "SM Entertainment",
         "type": "Company",
-        "value": 0.012483116283504354
+        "value": 0.011640963595840602
       },
       {
         "id": "M_Award_29921",
         "name": "Grammy Awards",
         "type": "Award",
-        "value": 0.010730612032546162
+        "value": 0.010823706044191382
       },
       {
         "id": "Q106341957",
         "name": "Kakao Entertainment",
         "type": "Company",
-        "value": 0.010509456443636916
+        "value": 0.010080907980790244
       },
       {
         "id": "Q16161254",
         "name": "Hybe",
         "type": "Company",
-        "value": 0.00541776949170685
+        "value": 0.0032760690452039026
       },
       {
         "id": "Q50595",
         "name": "YG Entertainment",
         "type": "Company",
-        "value": 0.003228145165451122
+        "value": 0.003146013562976824
       },
       {
         "id": "Q14524548",
         "name": "Seventeen",
         "type": "Group",
-        "value": 0.0025840905505984326
+        "value": 0.0026257899259518962
       },
       {
         "id": "Q23725822",
         "name": "NCT",
         "type": "Group",
-        "value": 0.00256375010109112
+        "value": 0.0026029830254609945
       },
       {
         "id": "M_Event_29953",
         "name": "Coachella",
         "type": "Event",
-        "value": 0.0024552769350310796
+        "value": 0.002459958087543578
       },
       {
         "id": "Q25056945",
         "name": "Blackpink",
         "type": "Group",
-        "value": 0.0023167288271605468
+        "value": 0.0022318211929405747
       },
       {
         "id": "Q239693",
         "name": "Super Junior",
         "type": "Group",
-        "value": 0.0021979399167193245
+        "value": 0.0022315726267000207
       },
       {
         "id": "M_Event_29978",
         "name": "8Wonder",
         "type": "Event",
-        "value": 0.0021153923240756238
+        "value": 0.0021473303487614674
       },
       {
         "id": "Q115099831",
         "name": "TripleS",
         "type": "Group",
-        "value": 0.001971028394197012
+        "value": 0.002001185705063903
       },
       {
         "id": "Q21964258",
         "name": "WJSN",
         "type": "Group",
-        "value": 0.0019183582105982782
+        "value": 0.0019477028487574694
+      },
+      {
+        "id": "Q484449",
+        "name": "Cube Entertainment",
+        "type": "Company",
+        "value": 0.001821353378881839
       },
       {
         "id": "Q13580495",
         "name": "BTS",
         "type": "Group",
-        "value": 0.001861383006206114
-      },
-      {
-        "id": "Q21709935",
-        "name": "Source Music",
-        "type": "Company",
-        "value": 0.0018190750959886483
+        "value": 0.0018176227632064619
       }
     ],
     "degree": [
@@ -302,18 +302,18 @@
         "id": "Q13580495",
         "name": "BTS",
         "type": "Group",
-        "value": 77
-      },
-      {
-        "id": "Q46134670",
-        "name": "Stray Kids",
-        "type": "Group",
-        "value": 76
+        "value": 75
       },
       {
         "id": "M_Award_29921",
         "name": "Grammy Awards",
         "type": "Award",
+        "value": 72
+      },
+      {
+        "id": "Q46134670",
+        "name": "Stray Kids",
+        "type": "Group",
         "value": 72
       },
       {
@@ -326,25 +326,7 @@
         "id": "Q25056945",
         "name": "Blackpink",
         "type": "Group",
-        "value": 62
-      },
-      {
-        "id": "Q99479445",
-        "name": "Enhypen",
-        "type": "Group",
-        "value": 52
-      },
-      {
-        "id": "Q111381707",
-        "name": "Le Sserafim",
-        "type": "Group",
-        "value": 51
-      },
-      {
-        "id": "Q26262599",
-        "name": "Jennie",
-        "type": "Artist",
-        "value": 51
+        "value": 55
       },
       {
         "id": "M_Event_29968",
@@ -359,14 +341,20 @@
         "value": 50
       },
       {
-        "id": "Q109375061",
-        "name": "Ive",
+        "id": "Q111381707",
+        "name": "Le Sserafim",
         "type": "Group",
         "value": 50
       },
       {
         "id": "Q20645861",
         "name": "Twice",
+        "type": "Group",
+        "value": 50
+      },
+      {
+        "id": "Q99479445",
+        "name": "Enhypen",
         "type": "Group",
         "value": 50
       },
@@ -383,6 +371,18 @@
         "value": 49
       },
       {
+        "id": "Q109375061",
+        "name": "Ive",
+        "type": "Group",
+        "value": 48
+      },
+      {
+        "id": "Q26262599",
+        "name": "Jennie",
+        "type": "Artist",
+        "value": 48
+      },
+      {
         "id": "Q60550265",
         "name": "Tomorrow X Together",
         "type": "Group",
@@ -394,91 +394,91 @@
         "id": "M_Event_29972",
         "name": "Show Champion",
         "type": "Event",
-        "value": 0.0947959531042834
+        "value": 0.09504862094114519
       },
       {
         "id": "M_Event_29969",
         "name": "Inkigayo",
         "type": "Event",
-        "value": 0.08976873028130437
+        "value": 0.0946079177062274
       },
       {
         "id": "M_Event_29968",
         "name": "Music Bank",
         "type": "Event",
-        "value": 0.08963181803029355
+        "value": 0.09083788029799356
       },
       {
         "id": "M_Event_29971",
         "name": "Show! Music Core",
         "type": "Event",
-        "value": 0.07651703064528949
+        "value": 0.07833446171517935
       },
       {
         "id": "Q483938",
         "name": "SM Entertainment",
         "type": "Company",
-        "value": 0.06406476359813458
+        "value": 0.06413963000686301
       },
       {
         "id": "M_Event_29970",
         "name": "M Countdown",
         "type": "Event",
-        "value": 0.05960559128552868
+        "value": 0.06095018137702706
       },
       {
         "id": "M_Event_29973",
         "name": "The Show",
         "type": "Event",
-        "value": 0.05495031252795493
+        "value": 0.055634131663125266
       },
       {
         "id": "Q13580495",
         "name": "BTS",
         "type": "Group",
-        "value": 0.053117148754094026
-      },
-      {
-        "id": "Q25056945",
-        "name": "Blackpink",
-        "type": "Group",
-        "value": 0.04625204631315199
-      },
-      {
-        "id": "Q51885404",
-        "name": "I-dle",
-        "type": "Group",
-        "value": 0.04312228913695626
-      },
-      {
-        "id": "Q46134670",
-        "name": "Stray Kids",
-        "type": "Group",
-        "value": 0.04088703512637854
+        "value": 0.05355316430201698
       },
       {
         "id": "M_Event_29994",
         "name": "Gayo Daejeon",
         "type": "Event",
-        "value": 0.040609476418450995
+        "value": 0.04376520794750083
+      },
+      {
+        "id": "Q51885404",
+        "name": "I-dle",
+        "type": "Group",
+        "value": 0.043444976278416
+      },
+      {
+        "id": "Q25056945",
+        "name": "Blackpink",
+        "type": "Group",
+        "value": 0.042422041034229495
       },
       {
         "id": "Q100877982",
         "name": "Aespa",
         "type": "Group",
-        "value": 0.04058551125690332
+        "value": 0.04181007432141389
       },
       {
         "id": "Q14524548",
         "name": "Seventeen",
         "type": "Group",
-        "value": 0.03901031268101785
+        "value": 0.04047971197936042
       },
       {
         "id": "M_Award_29910",
         "name": "MAMA Awards",
         "type": "Award",
-        "value": 0.03861307485198501
+        "value": 0.03843496191846665
+      },
+      {
+        "id": "M_Award_29921",
+        "name": "Grammy Awards",
+        "type": "Award",
+        "value": 0.0378232657552836
       }
     ],
     "eigenvector": [
@@ -486,183 +486,183 @@
         "id": "M_Event_29969",
         "name": "Inkigayo",
         "type": "Event",
-        "value": 0.23755227592924227
+        "value": 0.2422957270615169
       },
       {
         "id": "M_Event_29971",
         "name": "Show! Music Core",
         "type": "Event",
-        "value": 0.2329095096934952
+        "value": 0.24033192470820136
       },
       {
         "id": "M_Event_29968",
         "name": "Music Bank",
         "type": "Event",
-        "value": 0.22682300967615499
+        "value": 0.23640509085234274
       },
       {
         "id": "M_Event_29970",
         "name": "M Countdown",
         "type": "Event",
-        "value": 0.22483587725151574
+        "value": 0.23087037894749746
       },
       {
         "id": "M_Event_29972",
         "name": "Show Champion",
         "type": "Event",
-        "value": 0.20572174399666307
-      },
-      {
-        "id": "Q25056945",
-        "name": "Blackpink",
-        "type": "Group",
-        "value": 0.19532317113454115
-      },
-      {
-        "id": "Q46134670",
-        "name": "Stray Kids",
-        "type": "Group",
-        "value": 0.1881222747933438
+        "value": 0.21391838283922024
       },
       {
         "id": "M_Award_29910",
         "name": "MAMA Awards",
         "type": "Award",
-        "value": 0.17781976755235
+        "value": 0.17819296007822014
       },
       {
-        "id": "Q13580495",
-        "name": "BTS",
+        "id": "Q46134670",
+        "name": "Stray Kids",
         "type": "Group",
-        "value": 0.16964491661636832
+        "value": 0.1749589900429313
       },
       {
         "id": "M_Event_29994",
         "name": "Gayo Daejeon",
         "type": "Event",
-        "value": 0.16582261719677094
+        "value": 0.1743816686374904
       },
       {
-        "id": "Q113189277",
-        "name": "NewJeans",
+        "id": "Q25056945",
+        "name": "Blackpink",
         "type": "Group",
-        "value": 0.15302807808471702
+        "value": 0.16723621244598297
+      },
+      {
+        "id": "Q13580495",
+        "name": "BTS",
+        "type": "Group",
+        "value": 0.1605872162422111
       },
       {
         "id": "Q495577",
         "name": "G-Dragon",
         "type": "Artist",
-        "value": 0.14749079235632861
-      },
-      {
-        "id": "Q111381707",
-        "name": "Le Sserafim",
-        "type": "Group",
-        "value": 0.14733410217503212
-      },
-      {
-        "id": "Q26262599",
-        "name": "Jennie",
-        "type": "Artist",
-        "value": 0.14160239689853357
+        "value": 0.15183495110100398
       },
       {
         "id": "Q14524548",
         "name": "Seventeen",
         "type": "Group",
-        "value": 0.14040796320996732
-      }
-    ],
-    "closeness": [
-      {
-        "id": "M_Event_29968",
-        "name": "Music Bank",
-        "type": "Event",
-        "value": 0.3059970745977572
-      },
-      {
-        "id": "M_Event_29969",
-        "name": "Inkigayo",
-        "type": "Event",
-        "value": 0.30531231757151195
-      },
-      {
-        "id": "M_Event_29972",
-        "name": "Show Champion",
-        "type": "Event",
-        "value": 0.30368721571663604
-      },
-      {
-        "id": "M_Event_29971",
-        "name": "Show! Music Core",
-        "type": "Event",
-        "value": 0.3023121387283237
-      },
-      {
-        "id": "M_Event_29970",
-        "name": "M Countdown",
-        "type": "Event",
-        "value": 0.30149884704073787
-      },
-      {
-        "id": "Q25056945",
-        "name": "Blackpink",
-        "type": "Group",
-        "value": 0.29280582252496035
-      },
-      {
-        "id": "Q495577",
-        "name": "G-Dragon",
-        "type": "Artist",
-        "value": 0.289110005527916
-      },
-      {
-        "id": "Q13580495",
-        "name": "BTS",
-        "type": "Group",
-        "value": 0.2881542699724518
+        "value": 0.14692764048694937
       },
       {
         "id": "Q100877982",
         "name": "Aespa",
         "type": "Group",
-        "value": 0.28691597330163665
-      },
-      {
-        "id": "Q26262599",
-        "name": "Jennie",
-        "type": "Artist",
-        "value": 0.2866276945560833
-      },
-      {
-        "id": "Q46134670",
-        "name": "Stray Kids",
-        "type": "Group",
-        "value": 0.2851431167651068
-      },
-      {
-        "id": "M_Event_29994",
-        "name": "Gayo Daejeon",
-        "type": "Event",
-        "value": 0.2842648790651327
-      },
-      {
-        "id": "Q121075203",
-        "name": "Riize",
-        "type": "Group",
-        "value": 0.28359692724807956
-      },
-      {
-        "id": "M_Award_29910",
-        "name": "MAMA Awards",
-        "type": "Award",
-        "value": 0.28191537148504175
+        "value": 0.14670810852650995
       },
       {
         "id": "Q111381707",
         "name": "Le Sserafim",
         "type": "Group",
-        "value": 0.2815107203731946
+        "value": 0.14444401468616197
+      },
+      {
+        "id": "Q113189277",
+        "name": "NewJeans",
+        "type": "Group",
+        "value": 0.14176989230323433
+      }
+    ],
+    "closeness": [
+      {
+        "id": "M_Event_29969",
+        "name": "Inkigayo",
+        "type": "Event",
+        "value": 0.3050714705306442
+      },
+      {
+        "id": "M_Event_29968",
+        "name": "Music Bank",
+        "type": "Event",
+        "value": 0.30450503273722274
+      },
+      {
+        "id": "M_Event_29971",
+        "name": "Show! Music Core",
+        "type": "Event",
+        "value": 0.3016748959240972
+      },
+      {
+        "id": "M_Event_29972",
+        "name": "Show Champion",
+        "type": "Event",
+        "value": 0.30129568748791336
+      },
+      {
+        "id": "M_Event_29970",
+        "name": "M Countdown",
+        "type": "Event",
+        "value": 0.30068512978867123
+      },
+      {
+        "id": "Q495577",
+        "name": "G-Dragon",
+        "type": "Artist",
+        "value": 0.2887323943661972
+      },
+      {
+        "id": "Q25056945",
+        "name": "Blackpink",
+        "type": "Group",
+        "value": 0.28763961968060553
+      },
+      {
+        "id": "Q100877982",
+        "name": "Aespa",
+        "type": "Group",
+        "value": 0.28726836913432285
+      },
+      {
+        "id": "Q26262599",
+        "name": "Jennie",
+        "type": "Artist",
+        "value": 0.28584533529034034
+      },
+      {
+        "id": "Q13580495",
+        "name": "BTS",
+        "type": "Group",
+        "value": 0.28513909224011713
+      },
+      {
+        "id": "Q121075203",
+        "name": "Riize",
+        "type": "Group",
+        "value": 0.28324697754749567
+      },
+      {
+        "id": "M_Event_29994",
+        "name": "Gayo Daejeon",
+        "type": "Event",
+        "value": 0.2828356176817646
+      },
+      {
+        "id": "Q46134670",
+        "name": "Stray Kids",
+        "type": "Group",
+        "value": 0.28034188034188035
+      },
+      {
+        "id": "M_Award_29910",
+        "name": "MAMA Awards",
+        "type": "Award",
+        "value": 0.27923649072497536
+      },
+      {
+        "id": "Q59793088",
+        "name": "Ateez",
+        "type": "Group",
+        "value": 0.2787119856887299
       }
     ],
     "hits_authority": [
@@ -670,91 +670,91 @@
         "id": "Q25056945",
         "name": "Blackpink",
         "type": "Group",
-        "value": 0.7046911131679507
+        "value": 0.7069051683169895
       },
       {
         "id": "M_Event_29953",
         "name": "Coachella",
         "type": "Event",
-        "value": 0.034279452140738034
+        "value": 0.03387011065936436
       },
       {
         "id": "Q50595",
         "name": "YG Entertainment",
         "type": "Company",
-        "value": 0.03182193491861179
+        "value": 0.03186956175440162
       },
       {
         "id": "M_Award_29924",
         "name": "MTV Video Music Awards",
         "type": "Award",
-        "value": 0.018021340129099804
+        "value": 0.01807040559036168
       },
       {
         "id": "Q1450",
         "name": "Bruno Mars",
         "type": "Artist",
-        "value": 0.015288286261633999
+        "value": 0.015333195663359172
       },
       {
         "id": "M_Event_29960",
         "name": "Met Gala",
         "type": "Event",
-        "value": 0.013254075554717235
+        "value": 0.013290524483081793
       },
       {
         "id": "M_Event_29961",
         "name": "Paris Fashion Week",
         "type": "Event",
-        "value": 0.010549206676976302
+        "value": 0.01057933968389342
       },
       {
         "id": "M_Brand_29780",
         "name": "Chanel",
         "type": "Brand",
-        "value": 0.009268793039588883
+        "value": 0.009285019005985337
       },
       {
         "id": "M_Brand_29784",
         "name": "Celine",
         "type": "Brand",
-        "value": 0.009166002207518757
+        "value": 0.009192720326475556
       },
       {
         "id": "Q7696122",
         "name": "Zico",
         "type": "Artist",
-        "value": 0.007253863655685437
+        "value": 0.007276110870868262
       },
       {
         "id": "M_Award_29921",
         "name": "Grammy Awards",
         "type": "Award",
-        "value": 0.007039722060667024
+        "value": 0.007051725777680931
       },
       {
         "id": "M_Brand_29779",
         "name": "Louis Vuitton",
         "type": "Brand",
-        "value": 0.007026106394234429
+        "value": 0.007047603562603151
       },
       {
         "id": "M_Event_29958",
         "name": "Global Citizen Festival",
         "type": "Event",
-        "value": 0.006733852677701373
+        "value": 0.006752122667770462
       },
       {
         "id": "M_Artist_30251",
         "name": "Rosalía",
         "type": "Artist",
-        "value": 0.006110839054772871
+        "value": 0.0061282107485135
       },
       {
         "id": "M_Brand_29814",
         "name": "Bulgari",
         "type": "Brand",
-        "value": 0.005940510500771876
+        "value": 0.005821948159989483
       }
     ]
   },
@@ -764,61 +764,61 @@
         "id": "Q41076",
         "name": "Mariah Carey",
         "type": "Artist",
-        "value": 0.0013901206960286994
+        "value": 0.001411406007182579
       },
       {
         "id": "Q26707663",
         "name": "Lisa",
         "type": "Artist",
-        "value": 0.0009920955369079397
+        "value": 0.0008765018461547574
       },
       {
         "id": "Q55694544",
         "name": "Choi Ye-na",
         "type": "Artist",
-        "value": 0.0008212920293834202
+        "value": 0.0008338158513628809
       },
       {
         "id": "Q2121062",
         "name": "The Weeknd",
         "type": "Artist",
-        "value": 0.000817472964453839
+        "value": 0.0008239394549728294
       },
       {
         "id": "Q26262599",
         "name": "Jennie",
         "type": "Artist",
-        "value": 0.0007944801726372571
-      },
-      {
-        "id": "NEW:Artist:brthr",
-        "name": "BRTHR",
-        "type": "Artist",
-        "value": 0.000778438420527934
+        "value": 0.0007854238450379072
       },
       {
         "id": "Q27953522",
         "name": "Woodz",
         "type": "Artist",
-        "value": 0.0007399096468619
-      },
-      {
-        "id": "NEW:Artist:jeonjihyun",
-        "name": "Jeon Ji Hyun",
-        "type": "Artist",
-        "value": 0.0006582081501848544
+        "value": 0.0007511514581708732
       },
       {
         "id": "Q26876",
         "name": "Taylor Swift",
         "type": "Artist",
-        "value": 0.0006539681752906871
+        "value": 0.0006637813819183635
       },
       {
         "id": "Q20670730",
         "name": "Lily-Rose Depp",
         "type": "Artist",
-        "value": 0.0006374303047148802
+        "value": 0.0006430230802740001
+      },
+      {
+        "id": "Q27655361",
+        "name": "Jisoo",
+        "type": "Artist",
+        "value": 0.0006359185961037442
+      },
+      {
+        "id": "Q483283",
+        "name": "J.Y. Park",
+        "type": "Artist",
+        "value": 0.0005626234073329129
       }
     ],
     "Group": [
@@ -826,61 +826,61 @@
         "id": "Q14524548",
         "name": "Seventeen",
         "type": "Group",
-        "value": 0.0025840905505984326
+        "value": 0.0026257899259518962
       },
       {
         "id": "Q23725822",
         "name": "NCT",
         "type": "Group",
-        "value": 0.00256375010109112
+        "value": 0.0026029830254609945
       },
       {
         "id": "Q25056945",
         "name": "Blackpink",
         "type": "Group",
-        "value": 0.0023167288271605468
+        "value": 0.0022318211929405747
       },
       {
         "id": "Q239693",
         "name": "Super Junior",
         "type": "Group",
-        "value": 0.0021979399167193245
+        "value": 0.0022315726267000207
       },
       {
         "id": "Q115099831",
         "name": "TripleS",
         "type": "Group",
-        "value": 0.001971028394197012
+        "value": 0.002001185705063903
       },
       {
         "id": "Q21964258",
         "name": "WJSN",
         "type": "Group",
-        "value": 0.0019183582105982782
+        "value": 0.0019477028487574694
       },
       {
         "id": "Q13580495",
         "name": "BTS",
         "type": "Group",
-        "value": 0.001861383006206114
+        "value": 0.0018176227632064619
       },
       {
         "id": "Q41949104",
         "name": "The Boyz",
         "type": "Group",
-        "value": 0.0017773118366154368
+        "value": 0.0018045021657043
       },
       {
         "id": "Q494717",
         "name": "EXO",
         "type": "Group",
-        "value": 0.0017680122622097296
+        "value": 0.0017950622583556666
       },
       {
         "id": "Q495383",
         "name": "T-ara",
         "type": "Group",
-        "value": 0.001767013462812173
+        "value": 0.0017940445054705411
       }
     ],
     "Company": [
@@ -888,61 +888,61 @@
         "id": "Q483938",
         "name": "SM Entertainment",
         "type": "Company",
-        "value": 0.012483116283504354
+        "value": 0.011640963595840602
       },
       {
         "id": "Q106341957",
         "name": "Kakao Entertainment",
         "type": "Company",
-        "value": 0.010509456443636916
+        "value": 0.010080907980790244
       },
       {
         "id": "Q16161254",
         "name": "Hybe",
         "type": "Company",
-        "value": 0.00541776949170685
+        "value": 0.0032760690452039026
       },
       {
         "id": "Q50595",
         "name": "YG Entertainment",
         "type": "Company",
-        "value": 0.003228145165451122
-      },
-      {
-        "id": "Q21709935",
-        "name": "Source Music",
-        "type": "Company",
-        "value": 0.0018190750959886483
+        "value": 0.003146013562976824
       },
       {
         "id": "Q484449",
         "name": "Cube Entertainment",
         "type": "Company",
-        "value": 0.0017939853600618838
-      },
-      {
-        "id": "M_Company_30015",
-        "name": "Ithaca Holdings",
-        "type": "Company",
-        "value": 0.001732883050210416
+        "value": 0.001821353378881839
       },
       {
         "id": "Q429296",
         "name": "MBK Entertainment",
         "type": "Company",
-        "value": 0.001732169533981893
+        "value": 0.0017583722473707847
       },
       {
         "id": "Q2902300",
         "name": "Big Machine Records",
         "type": "Company",
-        "value": 0.0016916270340156412
+        "value": 0.0014425630400846867
+      },
+      {
+        "id": "M_Company_30015",
+        "name": "Ithaca Holdings",
+        "type": "Company",
+        "value": 0.0014255275227165526
       },
       {
         "id": "Q12581039",
         "name": "FNC Entertainment",
         "type": "Company",
-        "value": 0.0012713086080786754
+        "value": 0.0012906384061721714
+      },
+      {
+        "id": "NEW:Company:dearu",
+        "name": "DearU",
+        "type": "Company",
+        "value": 0.0012651812363801036
       }
     ],
     "Brand": [
@@ -950,61 +950,61 @@
         "id": "M_Brand_29783",
         "name": "Prada",
         "type": "Brand",
-        "value": 0.0005654912062679344
-      },
-      {
-        "id": "M_Brand_29790",
-        "name": "Burberry",
-        "type": "Brand",
-        "value": 0.0005499843574668723
-      },
-      {
-        "id": "M_Brand_29788",
-        "name": "Valentino",
-        "type": "Brand",
-        "value": 0.0005382535314608163
+        "value": 0.000611308447135957
       },
       {
         "id": "M_Brand_29784",
         "name": "Celine",
         "type": "Brand",
-        "value": 0.0004844713859362472
+        "value": 0.00047970157038200293
+      },
+      {
+        "id": "M_Brand_29790",
+        "name": "Burberry",
+        "type": "Brand",
+        "value": 0.0004717370394723237
       },
       {
         "id": "M_Brand_29779",
         "name": "Louis Vuitton",
         "type": "Brand",
-        "value": 0.0004288281967021847
+        "value": 0.00046279019902840067
+      },
+      {
+        "id": "M_Brand_29788",
+        "name": "Valentino",
+        "type": "Brand",
+        "value": 0.00042977966488155544
       },
       {
         "id": "M_Brand_29834",
         "name": "Shiseido",
         "type": "Brand",
-        "value": 0.00042244219402305053
-      },
-      {
-        "id": "M_Brand_29781",
-        "name": "Dior",
-        "type": "Brand",
-        "value": 0.0003661317284965448
-      },
-      {
-        "id": "M_Brand_29828",
-        "name": "Estée Lauder",
-        "type": "Brand",
-        "value": 0.000325927782119636
-      },
-      {
-        "id": "M_Brand_29780",
-        "name": "Chanel",
-        "type": "Brand",
-        "value": 0.0003235439614926693
+        "value": 0.00042873059269967606
       },
       {
         "id": "M_Brand_30246",
         "name": "Polo Ralph Lauren",
         "type": "Brand",
-        "value": 0.0002936520811512339
+        "value": 0.00029811850792995715
+      },
+      {
+        "id": "M_Brand_29780",
+        "name": "Chanel",
+        "type": "Brand",
+        "value": 0.0002968117455036453
+      },
+      {
+        "id": "M_Brand_29782",
+        "name": "Gucci",
+        "type": "Brand",
+        "value": 0.00029665827417636774
+      },
+      {
+        "id": "M_Brand_29827",
+        "name": "Lancôme",
+        "type": "Brand",
+        "value": 0.00028063564499829896
       }
     ],
     "Award": [
@@ -1012,61 +1012,61 @@
         "id": "M_Award_29921",
         "name": "Grammy Awards",
         "type": "Award",
-        "value": 0.010730612032546162
+        "value": 0.010823706044191382
       },
       {
         "id": "M_Award_29910",
         "name": "MAMA Awards",
         "type": "Award",
-        "value": 0.0017340417968141437
+        "value": 0.0017723597643210212
       },
       {
         "id": "M_Award_29924",
         "name": "MTV Video Music Awards",
         "type": "Award",
-        "value": 0.0010887218594513362
+        "value": 0.001105193253642211
       },
       {
         "id": "M_Award_29922",
         "name": "Billboard Music Awards",
         "type": "Award",
-        "value": 0.0007867686361510738
+        "value": 0.0007991980267003041
       },
       {
         "id": "M_Award_29944",
         "name": "Daesang",
         "type": "Award",
-        "value": 0.0007559650129033347
+        "value": 0.0007743087545144353
       },
       {
         "id": "M_Award_29923",
         "name": "American Music Awards",
         "type": "Award",
-        "value": 0.0005332664528432347
+        "value": 0.0005405404164823373
       },
       {
         "id": "M_Award_29925",
         "name": "MTV Europe Music Awards",
         "type": "Award",
-        "value": 0.0005220343071646931
+        "value": 0.0005298769346554739
       },
       {
         "id": "M_Award_29915",
         "name": "Asia Artist Awards",
         "type": "Award",
-        "value": 0.0004077072155034713
+        "value": 0.0004141917381324502
       },
       {
         "id": "M_Award_29913",
         "name": "Seoul Music Awards",
         "type": "Award",
-        "value": 0.00036902749350028243
+        "value": 0.0003746290952480827
       },
       {
         "id": "M_Award_29912",
         "name": "Golden Disc Awards",
         "type": "Award",
-        "value": 0.0003668273203734795
+        "value": 0.00037228452518375235
       }
     ],
     "Event": [
@@ -1074,105 +1074,103 @@
         "id": "M_Event_29953",
         "name": "Coachella",
         "type": "Event",
-        "value": 0.0024552769350310796
+        "value": 0.002459958087543578
       },
       {
         "id": "M_Event_29978",
         "name": "8Wonder",
         "type": "Event",
-        "value": 0.0021153923240756238
+        "value": 0.0021473303487614674
       },
       {
         "id": "M_Event_29968",
         "name": "Music Bank",
         "type": "Event",
-        "value": 0.001701788721183858
+        "value": 0.0017254665313573036
       },
       {
         "id": "M_Event_29972",
         "name": "Show Champion",
         "type": "Event",
-        "value": 0.0014122704987566312
+        "value": 0.0014342931518321344
       },
       {
         "id": "M_Event_29977",
         "name": "Waterbomb",
         "type": "Event",
-        "value": 0.0013747525558408659
+        "value": 0.001395562625769257
       },
       {
         "id": "M_Event_29973",
         "name": "The Show",
         "type": "Event",
-        "value": 0.0011753688456163447
-      },
-      {
-        "id": "M_Event_29961",
-        "name": "Paris Fashion Week",
-        "type": "Event",
-        "value": 0.001168647682686429
+        "value": 0.0011942870842216074
       },
       {
         "id": "M_Event_29971",
         "name": "Show! Music Core",
         "type": "Event",
-        "value": 0.0011611063758214652
+        "value": 0.0011794366753814405
       },
       {
         "id": "M_Event_29969",
         "name": "Inkigayo",
         "type": "Event",
-        "value": 0.0011361264484508104
+        "value": 0.0011550535921185923
       },
       {
         "id": "M_Event_29994",
         "name": "Gayo Daejeon",
         "type": "Event",
-        "value": 0.0010516066563260075
+        "value": 0.0010714556692278004
+      },
+      {
+        "id": "M_Event_29961",
+        "name": "Paris Fashion Week",
+        "type": "Event",
+        "value": 0.0010231008478391555
       }
     ]
   },
   "communities": {
     "full": {
       "louvain": {
-        "modularity": 0.8650235505816377,
+        "modularity": 0.8662176981837206,
         "count": 254,
-        "modularity_mean": 0.8648709074659544,
-        "modularity_std": 0.00012235111841881312,
-        "stability_nmi_mean": 0.9748419032754323,
+        "modularity_mean": 0.8661075255186387,
+        "modularity_std": 0.00010370343135670595,
+        "stability_nmi_mean": 0.9759731856518474,
         "sizes": [
           180,
           174,
-          161,
+          154,
           150,
-          126,
-          121,
+          139,
+          125,
+          124,
           116,
-          114,
-          112,
+          116,
+          111,
           110,
-          109,
-          97,
+          98,
+          98,
           94,
-          85,
-          84,
           78,
           70,
           67,
           67,
-          60,
-          54,
+          65,
+          65,
+          55,
           54,
           53,
-          50,
-          49,
-          47,
+          52,
+          48,
+          46,
           42,
-          41,
+          42,
           40,
           38,
-          38,
-          37,
           37,
           37,
           33,
@@ -1183,6 +1181,7 @@
           26,
           23,
           23,
+          20,
           19,
           19,
           17,
@@ -1194,10 +1193,11 @@
           11,
           11,
           11,
+          11,
           10,
           10,
           10,
-          10,
+          9,
           9,
           9,
           9,
@@ -1225,7 +1225,6 @@
           5,
           5,
           5,
-          5,
           4,
           4,
           4,
@@ -1243,6 +1242,7 @@
           4,
           4,
           4,
+          3,
           3,
           3,
           3,
@@ -1398,37 +1398,39 @@
         ]
       },
       "leiden": {
-        "modularity": 0.865414056019165,
+        "modularity": 0.8665652093240032,
         "count": 254,
-        "nmi_vs_louvain": 0.9462485651611431
+        "nmi_vs_louvain": 0.9380421640941975
       },
       "label_propagation": {
-        "modularity": 0.4616582700079378,
-        "count": 643,
-        "nmi_vs_louvain": 0.8290908165352748
+        "modularity": 0.460087288453926,
+        "count": 642,
+        "nmi_vs_louvain": 0.8283259803064493
       }
     },
     "core": {
       "louvain": {
-        "modularity": 0.8022241042960071,
-        "count": 125,
-        "modularity_mean": 0.8009393791239272,
-        "modularity_std": 0.001097512110931823,
-        "stability_nmi_mean": 0.92810691904556,
+        "modularity": 0.8045286228722097,
+        "count": 123,
+        "modularity_mean": 0.8031033820647346,
+        "modularity_std": 0.0009401171248378282,
+        "stability_nmi_mean": 0.9502590576215574,
         "sizes": [
-          256,
-          94,
-          88,
-          83,
+          206,
+          91,
+          80,
+          55,
           52,
-          45,
-          34,
-          30,
-          30,
+          48,
+          43,
+          37,
+          32,
           28,
           28,
+          27,
+          23,
+          20,
           18,
-          17,
           17,
           17,
           16,
@@ -1437,16 +1439,16 @@
           13,
           12,
           12,
+          11,
+          11,
           10,
           10,
           10,
           9,
-          9,
           8,
           8,
           8,
-          7,
-          7,
+          8,
           7,
           6,
           6,
@@ -1455,14 +1457,12 @@
           6,
           6,
           6,
-          6,
           5,
           5,
           5,
           5,
           5,
           5,
-          5,
           4,
           4,
           4,
@@ -1491,9 +1491,7 @@
           3,
           3,
           3,
-          2,
-          2,
-          2,
+          3,
           2,
           2,
           2,
@@ -1544,188 +1542,138 @@
         ]
       },
       "leiden": {
-        "modularity": 0.8039563364839666,
-        "count": 129,
-        "nmi_vs_louvain": 0.9334503720886049
+        "modularity": 0.8062838069286143,
+        "count": 127,
+        "nmi_vs_louvain": 0.9373272936555067
       },
       "label_propagation": {
-        "modularity": 0.4398191791657791,
-        "count": 232,
-        "nmi_vs_louvain": 0.761813907223731
+        "modularity": 0.3860597413041981,
+        "count": 220,
+        "nmi_vs_louvain": 0.7468904110907824
       }
     }
   },
   "kcore": {
     "full_kmax": 7,
     "core_kmax": 7,
-    "core_nucleus_size": 26,
+    "core_nucleus_size": 16,
     "core_nucleus": [
-      {
-        "name": "Seventeen",
-        "type": "Group",
-        "pagerank": 0.0025840905505984326
-      },
-      {
-        "name": "Coachella",
-        "type": "Event",
-        "pagerank": 0.0024552769350310796
-      },
-      {
-        "name": "Blackpink",
-        "type": "Group",
-        "pagerank": 0.0023167288271605468
-      },
-      {
-        "name": "BTS",
-        "type": "Group",
-        "pagerank": 0.001861383006206114
-      },
       {
         "name": "MAMA Awards",
         "type": "Award",
-        "pagerank": 0.0017340417968141437
+        "pagerank": 0.0017723597643210212
       },
       {
         "name": "Music Bank",
         "type": "Event",
-        "pagerank": 0.001701788721183858
+        "pagerank": 0.0017254665313573036
       },
       {
         "name": "Ateez",
         "type": "Group",
-        "pagerank": 0.001592522872912305
+        "pagerank": 0.0016168829561257897
       },
       {
         "name": "Le Sserafim",
         "type": "Group",
-        "pagerank": 0.0015591697660518767
+        "pagerank": 0.0015735395039504678
       },
       {
         "name": "Show Champion",
         "type": "Event",
-        "pagerank": 0.0014122704987566312
+        "pagerank": 0.0014342931518321344
       },
       {
         "name": "Riize",
         "type": "Group",
-        "pagerank": 0.0014097119415346338
-      },
-      {
-        "name": "Enhypen",
-        "type": "Group",
-        "pagerank": 0.0014093592417121932
+        "pagerank": 0.0014312544929331985
       },
       {
         "name": "Nmixx",
         "type": "Group",
-        "pagerank": 0.0013722856797810231
-      },
-      {
-        "name": "Ive",
-        "type": "Group",
-        "pagerank": 0.0013341078880860194
+        "pagerank": 0.0013932706383692488
       },
       {
         "name": "Illit",
         "type": "Group",
-        "pagerank": 0.0012646749242033037
+        "pagerank": 0.0012748032479716054
       },
       {
         "name": "Show! Music Core",
         "type": "Event",
-        "pagerank": 0.0011611063758214652
+        "pagerank": 0.0011794366753814405
       },
       {
         "name": "Inkigayo",
         "type": "Event",
-        "pagerank": 0.0011361264484508104
+        "pagerank": 0.0011550535921185923
       },
       {
         "name": "NewJeans",
         "type": "Group",
-        "pagerank": 0.0010890839835465708
-      },
-      {
-        "name": "MTV Video Music Awards",
-        "type": "Award",
-        "pagerank": 0.0010887218594513362
+        "pagerank": 0.001100448007951127
       },
       {
         "name": "Gayo Daejeon",
         "type": "Event",
-        "pagerank": 0.0010516066563260075
+        "pagerank": 0.0010714556692278004
       },
       {
         "name": "Aespa",
         "type": "Group",
-        "pagerank": 0.0009240336569908302
+        "pagerank": 0.0009381486072702841
       },
       {
         "name": "M Countdown",
         "type": "Event",
-        "pagerank": 0.0008625238506077356
+        "pagerank": 0.0008723192428764953
       },
       {
         "name": "Stray Kids",
         "type": "Group",
-        "pagerank": 0.0008617955544781011
-      },
-      {
-        "name": "Jennie",
-        "type": "Artist",
-        "pagerank": 0.0007944801726372571
-      },
-      {
-        "name": "Daesang",
-        "type": "Award",
-        "pagerank": 0.0007559650129033347
-      },
-      {
-        "name": "Rosé",
-        "type": "Artist",
-        "pagerank": 0.0004770678500820201
+        "pagerank": 0.0008636908894584357
       },
       {
         "name": "G-Dragon",
         "type": "Artist",
-        "pagerank": 0.0004275340869401906
+        "pagerank": 0.00043380515567318924
       }
     ],
     "core_shell_sizes": {
-      "1": 844,
-      "2": 241,
-      "3": 101,
-      "4": 33,
-      "5": 26,
-      "6": 21,
-      "7": 26
+      "1": 827,
+      "2": 244,
+      "3": 95,
+      "4": 34,
+      "5": 25,
+      "6": 29,
+      "7": 16
     }
   },
   "core_communities_top": [
     {
       "id": 0,
-      "size": 256,
-      "label": "Hybe / Source Music / The Boyz",
+      "size": 206,
+      "label": "Hybe / TripleS / Music Bank",
       "types": {
-        "Artist": 157,
-        "Group": 51,
-        "Event": 18,
-        "Company": 15,
+        "Artist": 124,
+        "Group": 42,
+        "Event": 16,
         "Brand": 9,
+        "Company": 9,
         "Award": 6
       },
-      "density": 0.012561274509803922,
+      "density": 0.01600757755150367,
       "top_members": [
         "Hybe",
-        "Source Music",
-        "The Boyz",
-        "Ithaca Holdings",
+        "TripleS",
         "Music Bank",
-        "Big Machine Records",
         "Ateez",
         "Cravity",
         "Le Sserafim",
-        "Zerobaseone"
+        "Zerobaseone",
+        "Big Machine Records",
+        "Show Champion",
+        "Ithaca Holdings"
       ],
       "nucleus_k": 6,
       "nucleus": [
@@ -1735,51 +1683,51 @@
         "Zerobaseone",
         "Show Champion",
         "Nmixx",
-        "Ive",
         "Illit",
         "Show! Music Core",
         "Inkigayo",
         "NewJeans",
-        "Gayo Daejeon"
+        "Gayo Daejeon",
+        "BoyNextDoor"
       ],
       "companies": [
         "Hybe",
-        "Source Music",
-        "Ithaca Holdings",
         "Big Machine Records",
-        "Big Hit Music"
+        "Ithaca Holdings",
+        "Source Music",
+        "Belift Lab"
       ],
       "brands": [
         "Burberry",
+        "Polo Ralph Lauren",
         "Gucci",
         "Lancôme",
-        "Versace",
-        "Fendi"
+        "Versace"
       ]
     },
     {
       "id": 1,
-      "size": 94,
+      "size": 91,
       "label": "Grammy Awards / Mariah Carey / Westlife",
       "types": {
-        "Artist": 77,
+        "Artist": 75,
         "Group": 7,
-        "Event": 5,
         "Award": 4,
+        "Event": 4,
         "Company": 1
       },
-      "density": 0.02493708533516358,
+      "density": 0.025885225885225887,
       "top_members": [
         "Grammy Awards",
         "Mariah Carey",
         "Westlife",
         "Fifty Fifty",
         "Super Bowl Halftime Show",
-        "BRTHR",
         "The Beatles",
         "The Jackson 5",
         "Taylor Swift",
-        "Grimes"
+        "Sean Combs",
+        "Céline Dion"
       ],
       "nucleus_k": 2,
       "nucleus": [
@@ -1803,75 +1751,27 @@
     },
     {
       "id": 2,
-      "size": 88,
-      "label": "TripleS / Cube Entertainment / Pentagon",
-      "types": {
-        "Artist": 58,
-        "Group": 21,
-        "Company": 7,
-        "Event": 1,
-        "Award": 1
-      },
-      "density": 0.025339602925809824,
-      "top_members": [
-        "TripleS",
-        "Cube Entertainment",
-        "Pentagon",
-        "Waterbomb",
-        "Highlight",
-        "Wonder Girls",
-        "BtoB",
-        "2AM",
-        "Rocket Punch",
-        "4Minute"
-      ],
-      "nucleus_k": 2,
-      "nucleus": [
-        "Cube Entertainment",
-        "Pentagon",
-        "Waterbomb",
-        "Highlight",
-        "Wonder Girls",
-        "Rocket Punch",
-        "EXID",
-        "Woollim Entertainment",
-        "Hyuna",
-        "Sunmi",
-        "Yong Jun-hyung",
-        "Jang Hyun-seung"
-      ],
-      "companies": [
-        "Cube Entertainment",
-        "C9 Entertainment",
-        "Woollim Entertainment",
-        "CJ ENM",
-        "TOP Media"
-      ],
-      "brands": []
-    },
-    {
-      "id": 3,
-      "size": 83,
+      "size": 80,
       "label": "YG Entertainment / Coachella / Blackpink",
       "types": {
-        "Artist": 38,
-        "Brand": 19,
+        "Artist": 36,
+        "Brand": 18,
         "Company": 10,
         "Event": 6,
         "Group": 6,
         "Award": 4
       },
-      "density": 0.03790772847487511,
+      "density": 0.03639240506329114,
       "top_members": [
         "YG Entertainment",
         "Coachella",
         "Blackpink",
         "Babymonster",
-        "Paris Fashion Week",
         "MTV Video Music Awards",
-        "Lisa",
+        "Paris Fashion Week",
         "The Black Label",
         "Met Gala",
+        "Lisa",
         "Jennie"
       ],
       "nucleus_k": 4,
@@ -1880,12 +1780,11 @@
         "Coachella",
         "Blackpink",
         "Paris Fashion Week",
-        "Lisa",
         "Met Gala",
+        "Lisa",
         "Jennie",
         "Jisoo",
-        "Rosé",
-        "Teddy Park"
+        "Rosé"
       ],
       "companies": [
         "YG Entertainment",
@@ -1898,9 +1797,57 @@
         "Celine",
         "Louis Vuitton",
         "Shiseido",
-        "Dior",
-        "Chanel"
+        "Chanel",
+        "Dior"
       ]
+    },
+    {
+      "id": 3,
+      "size": 55,
+      "label": "Waterbomb / Highlight / Wonder Girls",
+      "types": {
+        "Artist": 33,
+        "Group": 15,
+        "Company": 5,
+        "Award": 1,
+        "Event": 1
+      },
+      "density": 0.039057239057239054,
+      "top_members": [
+        "Waterbomb",
+        "Highlight",
+        "Wonder Girls",
+        "Choi Ye-na",
+        "Iz*One",
+        "Brown Eyed Girls",
+        "Rocket Punch",
+        "4Minute",
+        "Davichi",
+        "EXID"
+      ],
+      "nucleus_k": 2,
+      "nucleus": [
+        "Waterbomb",
+        "Highlight",
+        "Wonder Girls",
+        "Rocket Punch",
+        "EXID",
+        "Woollim Entertainment",
+        "Hyuna",
+        "Sunmi",
+        "Yong Jun-hyung",
+        "Juri Takahashi",
+        "Kwon Eun-bi",
+        "Kim Su-yun"
+      ],
+      "companies": [
+        "C9 Entertainment",
+        "Woollim Entertainment",
+        "CJ ENM",
+        "Wake One",
+        "Mnet"
+      ],
+      "brands": []
     },
     {
       "id": 4,
@@ -1933,11 +1880,11 @@
         "Red Velvet",
         "Antenna",
         "Super Junior Donghae & Eunhyuk",
-        "Lee Dong-hae",
-        "Cho Kyuhyun",
-        "Kang Seul-gi",
+        "Seunghan",
         "Irene",
-        "Eunhyuk"
+        "Han Geng",
+        "Lee Dong-hae",
+        "Jung Sung-chan"
       ],
       "companies": [
         "SM Entertainment",
@@ -1950,26 +1897,26 @@
     },
     {
       "id": 5,
-      "size": 45,
+      "size": 48,
       "label": "Weki Meki / VIXX / Kiss of Life",
       "types": {
-        "Artist": 28,
-        "Group": 10,
+        "Artist": 30,
+        "Group": 11,
         "Company": 6,
         "Event": 1
       },
-      "density": 0.046464646464646465,
+      "density": 0.04343971631205674,
       "top_members": [
         "Weki Meki",
         "VIXX",
         "Kiss of Life",
         "I.O.I",
         "Pristin",
+        "B1A4",
         "P Nation",
         "Bolbbalgan4",
         "Jellyfish Entertainment",
-        "More Vision",
-        "Leo"
+        "More Vision"
       ],
       "nucleus_k": 2,
       "nucleus": [
@@ -1979,8 +1926,8 @@
         "Jay Park",
         "Lngshot",
         "Chungha",
-        "Kim Se-jeong",
-        "Kang Mi-na"
+        "Kang Mi-na",
+        "Kim Se-jeong"
       ],
       "companies": [
         "P Nation",
@@ -1993,119 +1940,38 @@
     },
     {
       "id": 6,
-      "size": 34,
-      "label": "8Wonder / Maroon 5 / Aespa",
+      "size": 43,
+      "label": "Seventeen / TWS / After School",
       "types": {
-        "Artist": 21,
-        "Brand": 5,
-        "Group": 4,
-        "Event": 4
-      },
-      "density": 0.0659536541889483,
-      "top_members": [
-        "8Wonder",
-        "Maroon 5",
-        "Aespa",
-        "Imagine Dragons",
-        "Prada",
-        "Charlie Puth",
-        "iKon",
-        "Bobby",
-        "Kim Soo-hyun",
-        "Selena Gomez"
-      ],
-      "nucleus_k": 2,
-      "nucleus": [
-        "8Wonder",
-        "Maroon 5",
-        "Aespa",
-        "Prada",
-        "iKon",
-        "Bobby",
-        "Kim Soo-hyun",
-        "Winter",
-        "Karina",
-        "B.I",
-        "Adam Levine"
-      ],
-      "companies": [],
-      "brands": [
-        "Prada",
-        "Polo Ralph Lauren",
-        "Loewe",
-        "Givenchy",
-        "Converse"
-      ]
-    },
-    {
-      "id": 7,
-      "size": 30,
-      "label": "Oh My Girl / Kara / RBW",
-      "types": {
-        "Artist": 21,
-        "Group": 6,
-        "Company": 3
-      },
-      "density": 0.06896551724137931,
-      "top_members": [
-        "Oh My Girl",
-        "Kara",
-        "RBW",
-        "Oneus",
-        "Young Posse",
-        "B1A4",
-        "WM Entertainment",
-        "DSP Media",
-        "Jung Jin-young",
-        "Yooa"
-      ],
-      "nucleus_k": 2,
-      "nucleus": [
-        "Oh My Girl",
-        "WM Entertainment",
-        "Yooa",
-        "Mimi"
-      ],
-      "companies": [
-        "RBW",
-        "WM Entertainment",
-        "DSP Media"
-      ],
-      "brands": []
-    },
-    {
-      "id": 8,
-      "size": 30,
-      "label": "Seventeen / Epik High / Daesang",
-      "types": {
-        "Artist": 22,
-        "Group": 3,
+        "Artist": 32,
+        "Group": 5,
         "Brand": 2,
-        "Event": 1,
-        "Company": 1,
-        "Award": 1
+        "Company": 2,
+        "Award": 1,
+        "Event": 1
       },
-      "density": 0.07126436781609195,
+      "density": 0.048726467331118496,
       "top_members": [
         "Seventeen",
+        "TWS",
+        "After School",
+        "Pledis Entertainment",
         "Epik High",
         "Daesang",
         "AOMG",
         "Glastonbury",
         "Hoshi",
-        "Lee Hi",
-        "Turbo",
-        "DJ Khaled",
-        "Hugo Boss"
+        "Lee Hi"
       ],
       "nucleus_k": 2,
       "nucleus": [
         "Seventeen",
         "Daesang",
-        "Dino",
-        "Boo Seung-kwan"
+        "Boo Seung-kwan",
+        "Dino"
       ],
       "companies": [
+        "Pledis Entertainment",
         "AOMG"
       ],
       "brands": [
@@ -2114,7 +1980,135 @@
       ]
     },
     {
+      "id": 7,
+      "size": 37,
+      "label": "Cube Entertainment / Pentagon / BtoB",
+      "types": {
+        "Artist": 27,
+        "Group": 8,
+        "Company": 2
+      },
+      "density": 0.06456456456456457,
+      "top_members": [
+        "Cube Entertainment",
+        "Pentagon",
+        "BtoB",
+        "I-dle",
+        "2AM",
+        "Lightsum",
+        "TOP Media",
+        "Up10tion",
+        "Song Yuqi",
+        "Nowz"
+      ],
+      "nucleus_k": 2,
+      "nucleus": [
+        "Cube Entertainment",
+        "Pentagon",
+        "I-dle",
+        "Song Yuqi",
+        "Nowz",
+        "Yeo One",
+        "Hongseok",
+        "Jeon Soyeon",
+        "Dawn",
+        "Kino",
+        "Minnie",
+        "Wooseok"
+      ],
+      "companies": [
+        "Cube Entertainment",
+        "TOP Media"
+      ],
+      "brands": []
+    },
+    {
+      "id": 8,
+      "size": 32,
+      "label": "8Wonder / Maroon 5 / Aespa",
+      "types": {
+        "Artist": 20,
+        "Group": 4,
+        "Brand": 4,
+        "Event": 4
+      },
+      "density": 0.06854838709677419,
+      "top_members": [
+        "8Wonder",
+        "Maroon 5",
+        "Aespa",
+        "Imagine Dragons",
+        "Prada",
+        "iKon",
+        "Charlie Puth",
+        "Selena Gomez",
+        "Cardi B",
+        "Bobby"
+      ],
+      "nucleus_k": 2,
+      "nucleus": [
+        "8Wonder",
+        "Maroon 5",
+        "Aespa",
+        "Winter",
+        "Karina",
+        "Adam Levine"
+      ],
+      "companies": [],
+      "brands": [
+        "Prada",
+        "Loewe",
+        "Givenchy",
+        "Converse"
+      ]
+    },
+    {
       "id": 9,
+      "size": 28,
+      "label": "BTS / Jung Kook / American Music Awards",
+      "types": {
+        "Artist": 15,
+        "Brand": 7,
+        "Award": 3,
+        "Company": 2,
+        "Group": 1
+      },
+      "density": 0.07936507936507936,
+      "top_members": [
+        "BTS",
+        "Jung Kook",
+        "American Music Awards",
+        "MTV Europe Music Awards",
+        "Universal Music Group",
+        "Valentino",
+        "Jimin",
+        "RM",
+        "Bottega Veneta",
+        "V"
+      ],
+      "nucleus_k": 2,
+      "nucleus": [
+        "BTS",
+        "Jung Kook",
+        "American Music Awards",
+        "MTV Europe Music Awards",
+        "RM",
+        "Suga"
+      ],
+      "companies": [
+        "Universal Music Group",
+        "Geffen Records"
+      ],
+      "brands": [
+        "Valentino",
+        "Bottega Veneta",
+        "Calvin Klein",
+        "Cartier",
+        "Damiani"
+      ]
+    },
+    {
+      "id": 10,
       "size": 28,
       "label": "Twice / JYP Entertainment / AOA",
       "types": {
@@ -2133,8 +2127,8 @@
         "Coldplay",
         "Megan Thee Stallion",
         "YSL Beauty",
-        "Baek A-yeon",
-        "Wang Feifei"
+        "Chou Tzuyu",
+        "Meng Jia"
       ],
       "nucleus_k": 2,
       "nucleus": [
@@ -2142,9 +2136,9 @@
         "JYP Entertainment",
         "Miss A",
         "Chou Tzuyu",
+        "Yoo Jeong-yeon",
         "Park Ji-hyo",
-        "Bae Suzy",
-        "Yoo Jeong-yeon"
+        "Bae Suzy"
       ],
       "companies": [
         "JYP Entertainment",
@@ -2155,108 +2149,161 @@
       ]
     },
     {
-      "id": 10,
-      "size": 28,
-      "label": "BTS / Jung Kook / American Music Awards",
+      "id": 11,
+      "size": 27,
+      "label": "Oh My Girl / Kara / RBW",
       "types": {
-        "Artist": 16,
-        "Brand": 6,
-        "Award": 3,
-        "Company": 2,
-        "Group": 1
+        "Artist": 19,
+        "Group": 5,
+        "Company": 3
       },
-      "density": 0.08465608465608465,
+      "density": 0.07692307692307693,
       "top_members": [
-        "BTS",
-        "Jung Kook",
-        "American Music Awards",
-        "MTV Europe Music Awards",
-        "Universal Music Group",
-        "Jimin",
-        "V",
-        "RM",
-        "IU",
-        "Bottega Veneta"
+        "Oh My Girl",
+        "Kara",
+        "RBW",
+        "Oneus",
+        "Young Posse",
+        "WM Entertainment",
+        "DSP Media",
+        "Nicole Jung",
+        "Wheein",
+        "Lee Keon-hee"
       ],
       "nucleus_k": 2,
       "nucleus": [
-        "BTS",
-        "Jung Kook",
-        "American Music Awards",
-        "MTV Europe Music Awards",
-        "V",
-        "RM",
-        "IU",
-        "Suga",
-        "Psy"
+        "Oh My Girl",
+        "WM Entertainment",
+        "Mimi",
+        "Yooa"
       ],
       "companies": [
-        "Universal Music Group",
-        "Geffen Records"
+        "RBW",
+        "WM Entertainment",
+        "DSP Media"
       ],
-      "brands": [
-        "Bottega Veneta",
-        "Calvin Klein",
-        "Cartier",
-        "Damiani",
-        "Chanel Beauty"
-      ]
-    },
-    {
-      "id": 11,
-      "size": 18,
-      "label": "Girls' Generation / Valentino / Estée Lauder",
-      "types": {
-        "Artist": 11,
-        "Brand": 5,
-        "Group": 2
-      },
-      "density": 0.1111111111111111,
-      "top_members": [
-        "Girls' Generation",
-        "Valentino",
-        "Estée Lauder",
-        "Taeyeon",
-        "Qeelin",
-        "Mamonde",
-        "Moschino",
-        "Girls' Generation-Oh!GG",
-        "Sam Smith",
-        "Zendaya"
-      ],
-      "nucleus_k": 1,
-      "nucleus": [
-        "Girls' Generation",
-        "Valentino",
-        "Estée Lauder",
-        "Taeyeon",
-        "Qeelin",
-        "Mamonde",
-        "Moschino",
-        "Girls' Generation-Oh!GG",
-        "Sam Smith",
-        "Zendaya",
-        "Seo Joo-hyun",
-        "Jessica Jung"
-      ],
-      "companies": [],
-      "brands": [
-        "Valentino",
-        "Estée Lauder",
-        "Qeelin",
-        "Mamonde",
-        "Moschino"
-      ]
+      "brands": []
     },
     {
       "id": 12,
+      "size": 23,
+      "label": "The Boyz / Apink / Victon",
+      "types": {
+        "Artist": 18,
+        "Group": 4,
+        "Company": 1
+      },
+      "density": 0.09090909090909091,
+      "top_members": [
+        "The Boyz",
+        "Apink",
+        "Victon",
+        "IST Entertainment",
+        "Younghoon",
+        "Heo Chan",
+        "Han Seung-woo",
+        "Kevin Moon",
+        "Lee Ju Yeon",
+        "Oh Ha-young"
+      ],
+      "nucleus_k": 2,
+      "nucleus": [
+        "Victon",
+        "IST Entertainment",
+        "Han Seung-woo",
+        "Lim Se-jun"
+      ],
+      "companies": [
+        "IST Entertainment"
+      ],
+      "brands": []
+    },
+    {
+      "id": 13,
+      "size": 20,
+      "label": "Tomorrow X Together / Cortis / NU'EST",
+      "types": {
+        "Artist": 14,
+        "Group": 4,
+        "Company": 1,
+        "Award": 1
+      },
+      "density": 0.10526315789473684,
+      "top_members": [
+        "Tomorrow X Together",
+        "Cortis",
+        "NU'EST",
+        "Big Hit Music",
+        "Jonas Brothers",
+        "Baekho",
+        "Park Ji-won",
+        "Beomgyu",
+        "Yeonjun",
+        "Làn Sóng Xanh"
+      ],
+      "nucleus_k": 2,
+      "nucleus": [
+        "Tomorrow X Together",
+        "Beomgyu",
+        "Yeonjun"
+      ],
+      "companies": [
+        "Big Hit Music"
+      ],
+      "brands": []
+    },
+    {
+      "id": 14,
+      "size": 18,
+      "label": "Kep1er / Secret / H1-Key",
+      "types": {
+        "Artist": 12,
+        "Group": 4,
+        "Award": 1,
+        "Company": 1
+      },
+      "density": 0.09803921568627451,
+      "top_members": [
+        "Kep1er",
+        "Secret",
+        "H1-Key",
+        "Madein",
+        "TS Entertainment",
+        "Circle Chart Music Awards",
+        "Jung Ha-na",
+        "Jun Hyo-seong",
+        "Shen Xiaoting",
+        "Oh Ga-eun"
+      ],
+      "nucleus_k": 1,
+      "nucleus": [
+        "Kep1er",
+        "Secret",
+        "H1-Key",
+        "Madein",
+        "TS Entertainment",
+        "Circle Chart Music Awards",
+        "Jung Ha-na",
+        "Jun Hyo-seong",
+        "Shen Xiaoting",
+        "Oh Ga-eun",
+        "Riina",
+        "Han Seon-hwa"
+      ],
+      "companies": [
+        "TS Entertainment"
+      ],
+      "brands": []
+    },
+    {
+      "id": 15,
       "size": 17,
       "label": "WJSN / KiiiKiii / Starship Entertainment",
       "types": {
         "Artist": 12,
         "Group": 3,
-        "Company": 1,
-        "Award": 1
+        "Award": 1,
+        "Company": 1
       },
       "density": 0.11764705882352941,
       "top_members": [
@@ -2265,11 +2312,11 @@
         "Starship Entertainment",
         "Seoul Music Awards",
         "Dayoung",
-        "Jiyu",
-        "Bona",
+        "Leesol",
+        "Cheng Xiao",
         "Luda",
-        "Dawon",
-        "Sui"
+        "Idid",
+        "Jiyu"
       ],
       "nucleus_k": 1,
       "nucleus": [
@@ -2278,13 +2325,13 @@
         "Starship Entertainment",
         "Seoul Music Awards",
         "Dayoung",
-        "Jiyu",
-        "Bona",
+        "Leesol",
+        "Cheng Xiao",
         "Luda",
-        "Dawon",
-        "Sui",
-        "Seola",
-        "Eunseo"
+        "Idid",
+        "Jiyu",
+        "Eunseo",
+        "Exy"
       ],
       "companies": [
         "Starship Entertainment"
@@ -2292,52 +2339,55 @@
       "brands": []
     },
     {
-      "id": 13,
+      "id": 16,
       "size": 17,
-      "label": "SHINee / GFriend / Big Planet Made",
+      "label": "NCT / Jaehyun / Dong Sicheng",
       "types": {
-        "Artist": 11,
-        "Group": 4,
-        "Company": 2
+        "Artist": 16,
+        "Group": 1
       },
-      "density": 0.125,
+      "density": 0.11764705882352941,
       "top_members": [
-        "SHINee",
-        "GFriend",
-        "Big Planet Made",
-        "Viviz",
-        "Badvillain",
-        "BPM Entertainment",
-        "Onew",
-        "Lee Seung-gi",
-        "SinB",
-        "Yuju"
+        "NCT",
+        "Jaehyun",
+        "Dong Sicheng",
+        "Park Ji-sung",
+        "Yuta Nakamoto",
+        "Kim Doyoung",
+        "Lee Tae-yong",
+        "Ten",
+        "Lee Je-no",
+        "Renjun Huang"
       ],
-      "nucleus_k": 2,
+      "nucleus_k": 1,
       "nucleus": [
-        "Big Planet Made",
-        "BPM Entertainment",
-        "Lee Seung-gi",
-        "Lee Taemin"
+        "NCT",
+        "Jaehyun",
+        "Dong Sicheng",
+        "Park Ji-sung",
+        "Yuta Nakamoto",
+        "Kim Doyoung",
+        "Lee Tae-yong",
+        "Ten",
+        "Lee Je-no",
+        "Renjun Huang",
+        "Na Jaemin",
+        "Moon Tae-il"
       ],
-      "companies": [
-        "Big Planet Made",
-        "BPM Entertainment"
-      ],
+      "companies": [],
       "brands": []
     },
     {
-      "id": 14,
-      "size": 17,
+      "id": 17,
+      "size": 16,
       "label": "MAMA Awards / BigBang / HUNTR/X",
       "types": {
         "Artist": 10,
         "Group": 4,
-        "Company": 1,
-        "Event": 1,
-        "Award": 1
+        "Award": 1,
+        "Company": 1
       },
-      "density": 0.15441176470588236,
+      "density": 0.16666666666666666,
       "top_members": [
         "MAMA Awards",
         "BigBang",
@@ -2346,9 +2396,9 @@
         "G-Dragon",
         "Taeyang",
         "Galaxy Corporation",
-        "Coachella 2026",
         "Seungri",
-        "Leo"
+        "REI AMI",
+        "ELLA"
       ],
       "nucleus_k": 3,
       "nucleus": [
@@ -2363,86 +2413,7 @@
       "brands": []
     },
     {
-      "id": 15,
-      "size": 16,
-      "label": "NCT / Jaehyun / Lee Je-no",
-      "types": {
-        "Artist": 15,
-        "Group": 1
-      },
-      "density": 0.125,
-      "top_members": [
-        "NCT",
-        "Jaehyun",
-        "Lee Je-no",
-        "Johnny Suh",
-        "Dong Sicheng",
-        "Xiao Dejun",
-        "Park Ji-sung",
-        "Ten",
-        "Kim Jungwoo",
-        "Lee Tae-yong"
-      ],
-      "nucleus_k": 1,
-      "nucleus": [
-        "NCT",
-        "Jaehyun",
-        "Lee Je-no",
-        "Johnny Suh",
-        "Dong Sicheng",
-        "Xiao Dejun",
-        "Park Ji-sung",
-        "Ten",
-        "Kim Jungwoo",
-        "Lee Tae-yong",
-        "Kim Doyoung",
-        "Haechan"
-      ],
-      "companies": [],
-      "brands": []
-    },
-    {
-      "id": 16,
-      "size": 15,
-      "label": "Monsta X / Kep1er / Madein",
-      "types": {
-        "Artist": 11,
-        "Group": 3,
-        "Award": 1
-      },
-      "density": 0.12380952380952381,
-      "top_members": [
-        "Monsta X",
-        "Kep1er",
-        "Madein",
-        "Circle Chart Music Awards",
-        "Kim Chae-hyun",
-        "I.M",
-        "Wonho",
-        "Kihyun",
-        "Minhyuk",
-        "Kang Ye-seo"
-      ],
-      "nucleus_k": 1,
-      "nucleus": [
-        "Monsta X",
-        "Kep1er",
-        "Madein",
-        "Circle Chart Music Awards",
-        "Kim Chae-hyun",
-        "I.M",
-        "Wonho",
-        "Kihyun",
-        "Minhyuk",
-        "Kang Ye-seo",
-        "Oh Ga-eun",
-        "Shen Xiaoting"
-      ],
-      "companies": [],
-      "brands": []
-    },
-    {
-      "id": 17,
+      "id": 18,
       "size": 15,
       "label": "ARTMS / Loona / Modhaus",
       "types": {
@@ -2456,22 +2427,22 @@
         "Loona",
         "Modhaus",
         "Loossemble",
+        "Yves",
         "Jun. K",
+        "Kim Lip",
         "Yeojin",
-        "Kim Hyunjin",
         "Chuu",
-        "Haseul",
-        "Heejin"
+        "JinSoul"
       ],
       "nucleus_k": 2,
       "nucleus": [
         "ARTMS",
         "Loona",
         "Loossemble",
+        "Kim Lip",
         "Yeojin",
-        "Kim Hyunjin",
         "Heejin",
-        "Kim Lip"
+        "Kim Hyunjin"
       ],
       "companies": [
         "Modhaus"
@@ -2479,7 +2450,52 @@
       "brands": []
     },
     {
-      "id": 18,
+      "id": 19,
+      "size": 15,
+      "label": "Girls' Generation / Taeyeon / Qeelin",
+      "types": {
+        "Artist": 9,
+        "Brand": 4,
+        "Group": 2
+      },
+      "density": 0.13333333333333333,
+      "top_members": [
+        "Girls' Generation",
+        "Taeyeon",
+        "Qeelin",
+        "Mamonde",
+        "Moschino",
+        "Girls' Generation-Oh!GG",
+        "Sam Smith",
+        "Estée Lauder",
+        "Jessica Jung",
+        "Tiffany Young"
+      ],
+      "nucleus_k": 1,
+      "nucleus": [
+        "Girls' Generation",
+        "Taeyeon",
+        "Qeelin",
+        "Mamonde",
+        "Moschino",
+        "Girls' Generation-Oh!GG",
+        "Sam Smith",
+        "Estée Lauder",
+        "Jessica Jung",
+        "Tiffany Young",
+        "Seo Joo-hyun",
+        "Sooyoung"
+      ],
+      "companies": [],
+      "brands": [
+        "Qeelin",
+        "Mamonde",
+        "Moschino",
+        "Estée Lauder"
+      ]
+    },
+    {
+      "id": 20,
       "size": 13,
       "label": "EXO / Lee Young-ji / Byun Baek-hyun",
       "types": {
@@ -2496,9 +2512,9 @@
         "Exo-CBX",
         "INB100",
         "Suho",
-        "Huang Zitao",
         "Chen",
-        "Kris Wu"
+        "Kris Wu",
+        "Lay"
       ],
       "nucleus_k": 2,
       "nucleus": [
@@ -2513,49 +2529,7 @@
       "brands": []
     },
     {
-      "id": 19,
-      "size": 12,
-      "label": "FNC Entertainment / SF9 / Cherry Bullet",
-      "types": {
-        "Artist": 7,
-        "Group": 4,
-        "Company": 1
-      },
-      "density": 0.16666666666666666,
-      "top_members": [
-        "FNC Entertainment",
-        "SF9",
-        "Cherry Bullet",
-        "AxMxP",
-        "Ro Woon",
-        "Hwiyoung",
-        "Ampers&One",
-        "Ha Yoo-joon",
-        "Choi Yu-ju",
-        "Zuho"
-      ],
-      "nucleus_k": 1,
-      "nucleus": [
-        "FNC Entertainment",
-        "SF9",
-        "Cherry Bullet",
-        "AxMxP",
-        "Ro Woon",
-        "Hwiyoung",
-        "Ampers&One",
-        "Ha Yoo-joon",
-        "Choi Yu-ju",
-        "Zuho",
-        "Kim Bo-ra",
-        "Kim In Seong"
-      ],
-      "companies": [
-        "FNC Entertainment"
-      ],
-      "brands": []
-    },
-    {
-      "id": 20,
+      "id": 21,
       "size": 12,
       "label": "Everglow / Yuehua Entertainment / EVNNE",
       "types": {
@@ -2570,10 +2544,10 @@
         "EVNNE",
         "Tempest",
         "Evnne",
-        "Jo Se-rim",
-        "Hanbin",
         "Sihyeon",
-        "Han Eun-ji (Mia)",
+        "Hanbin",
+        "Jo Se-rim",
+        "Yoo Seung-eon",
         "Ji Yunseo"
       ],
       "nucleus_k": 2,
@@ -2589,166 +2563,120 @@
       "brands": []
     },
     {
-      "id": 21,
-      "size": 10,
-      "label": "T-ara / MBK Entertainment / Park Ji-yeon",
-      "types": {
-        "Artist": 8,
-        "Company": 1,
-        "Group": 1
-      },
-      "density": 0.2,
-      "top_members": [
-        "T-ara",
-        "MBK Entertainment",
-        "Park Ji-yeon",
-        "Park So-yeon",
-        "Hahm Eun-jung",
-        "Jeon Bo-ram",
-        "Ryu Hwa-young",
-        "Lee Areum",
-        "Hyomin",
-        "Qri"
-      ],
-      "nucleus_k": 1,
-      "nucleus": [
-        "T-ara",
-        "MBK Entertainment",
-        "Park Ji-yeon",
-        "Park So-yeon",
-        "Hahm Eun-jung",
-        "Jeon Bo-ram",
-        "Ryu Hwa-young",
-        "Lee Areum",
-        "Hyomin",
-        "Qri"
-      ],
-      "companies": [
-        "MBK Entertainment"
-      ],
-      "brands": []
-    },
-    {
       "id": 22,
-      "size": 10,
-      "label": "Momoland / HYBE America / MLD Entertainment",
+      "size": 12,
+      "label": "FNC Entertainment / SF9 / Cherry Bullet",
       "types": {
         "Artist": 7,
-        "Company": 2,
-        "Group": 1
+        "Group": 4,
+        "Company": 1
       },
-      "density": 0.2,
+      "density": 0.16666666666666666,
       "top_members": [
-        "Momoland",
-        "HYBE America",
-        "MLD Entertainment",
-        "Yeonwoo",
-        "Daisy",
-        "Nancy",
-        "Lee Hye-bin",
-        "Ahin",
-        "Scooter Braun",
-        "JooE"
+        "FNC Entertainment",
+        "SF9",
+        "Cherry Bullet",
+        "AxMxP",
+        "Ha Yoo-joon",
+        "Kim Bo-ra",
+        "Ro Woon",
+        "Kim In Seong",
+        "Ampers&One",
+        "Choi Yu-ju"
       ],
       "nucleus_k": 1,
       "nucleus": [
-        "Momoland",
-        "HYBE America",
-        "MLD Entertainment",
-        "Yeonwoo",
-        "Daisy",
-        "Nancy",
-        "Lee Hye-bin",
-        "Ahin",
-        "Scooter Braun",
-        "JooE"
+        "FNC Entertainment",
+        "SF9",
+        "Cherry Bullet",
+        "AxMxP",
+        "Ha Yoo-joon",
+        "Kim Bo-ra",
+        "Ro Woon",
+        "Kim In Seong",
+        "Ampers&One",
+        "Choi Yu-ju",
+        "Hwiyoung",
+        "Zuho"
       ],
       "companies": [
-        "HYBE America",
-        "MLD Entertainment"
+        "FNC Entertainment"
       ],
       "brands": []
     },
     {
       "id": 23,
-      "size": 10,
-      "label": "Girl's Day / Block B / Zico",
+      "size": 11,
+      "label": "SHINee / Big Planet Made / Badvillain",
       "types": {
         "Artist": 7,
         "Group": 2,
-        "Company": 1
+        "Company": 2
       },
       "density": 0.2,
       "top_members": [
-        "Girl's Day",
-        "Block B",
-        "Zico",
-        "C-JeS Studios",
-        "Lee Hye-ri",
-        "Park So-jin",
-        "Bang Min-ah",
-        "Park Kyung",
-        "P.O",
-        "Yura"
+        "SHINee",
+        "Big Planet Made",
+        "Badvillain",
+        "BPM Entertainment",
+        "Onew",
+        "Lee Seung-gi",
+        "Key",
+        "Emma Song",
+        "Choi Min-ho",
+        "Kim Jong-hyun"
       ],
-      "nucleus_k": 1,
+      "nucleus_k": 2,
       "nucleus": [
-        "Girl's Day",
-        "Block B",
-        "Zico",
-        "C-JeS Studios",
-        "Lee Hye-ri",
-        "Park So-jin",
-        "Bang Min-ah",
-        "Park Kyung",
-        "P.O",
-        "Yura"
+        "Big Planet Made",
+        "BPM Entertainment",
+        "Lee Seung-gi",
+        "Lee Taemin"
       ],
       "companies": [
-        "C-JeS Studios"
+        "Big Planet Made",
+        "BPM Entertainment"
       ],
       "brands": []
     },
     {
       "id": 24,
-      "size": 9,
-      "label": "Astro / Fantagio / Cha Eun-woo",
+      "size": 11,
+      "label": "Monsta X / P1Harmony / Jingle Ball",
       "types": {
-        "Artist": 5,
+        "Artist": 8,
         "Group": 2,
-        "Brand": 1,
-        "Company": 1
+        "Event": 1
       },
-      "density": 0.2222222222222222,
+      "density": 0.18181818181818182,
       "top_members": [
-        "Astro",
-        "Fantagio",
-        "Cha Eun-woo",
-        "Chaumet",
-        "Yoon San-ha",
-        "Lun8",
-        "Moonbin",
-        "Rocky",
-        "Jinjin"
+        "Monsta X",
+        "P1Harmony",
+        "Jingle Ball",
+        "Jongseob",
+        "I.M",
+        "Wonho",
+        "Kihyun",
+        "Yoon Kee-ho",
+        "Lee Jooheon",
+        "Shownu"
       ],
       "nucleus_k": 1,
       "nucleus": [
-        "Astro",
-        "Fantagio",
-        "Cha Eun-woo",
-        "Chaumet",
-        "Yoon San-ha",
-        "Lun8",
-        "Moonbin",
-        "Rocky",
-        "Jinjin"
+        "Monsta X",
+        "P1Harmony",
+        "Jingle Ball",
+        "Jongseob",
+        "I.M",
+        "Wonho",
+        "Kihyun",
+        "Yoon Kee-ho",
+        "Lee Jooheon",
+        "Shownu",
+        "Minhyuk"
       ],
-      "companies": [
-        "Fantagio"
-      ],
-      "brands": [
-        "Chaumet"
-      ]
+      "companies": [],
+      "brands": []
     }
   ]
 }

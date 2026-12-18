@@ -22,13 +22,13 @@
   },
   "final": {
     "structure": {
-      "nodes": 3772,
-      "edges": 4521,
+      "nodes": 3753,
+      "edges": 4461,
       "type_violations": 0,
       "self_loops": 0,
-      "subsidiary_2cycles": 2,
+      "subsidiary_2cycles": 0,
       "isolated_nodes": 0,
-      "support_ge2_ratio": 0.47179827471798275,
+      "support_ge2_ratio": 0.47478143913920645,
       "evidence_coverage": 1.0,
       "contradictions": 0
     },
@@ -43,25 +43,25 @@
   },
   "estimated_precision": {
     "before": 0.8189971216482352,
-    "after": 0.9047197272773226,
+    "after": 0.9078104749328442,
     "by_rel": {
       "ACQUIRED_STAKE": {
         "before": 0.5,
-        "after": 0.6296296296296295,
+        "after": 0.6458333333333333,
         "edges_before": 16,
-        "edges": 9
+        "edges": 8
       },
       "BRAND_AMBASSADOR": {
         "before": 0.6571428571428571,
-        "after": 0.7266883116883117,
+        "after": 0.7265984015984016,
         "edges_before": 147,
-        "edges": 120
+        "edges": 104
       },
       "COLLABORATED_WITH": {
         "before": 0.4,
-        "after": 0.5428082191780822,
+        "after": 0.5475409836065573,
         "edges_before": 262,
-        "edges": 146
+        "edges": 122
       },
       "DEBUTED_UNDER": {
         "before": 0.5142857142857142,
@@ -71,9 +71,9 @@
       },
       "LEFT_COMPANY": {
         "before": 0.7714285714285715,
-        "after": 0.8585034013605441,
+        "after": 0.8582633053221289,
         "edges_before": 114,
-        "edges": 105
+        "edges": 102
       },
       "LEFT_GROUP": {
         "before": 0.7741935483870968,
@@ -85,7 +85,7 @@
         "before": 0.5142857142857142,
         "after": 0.5142857142857142,
         "edges_before": 0,
-        "edges": 6
+        "edges": 2
       },
       "MEMBER_OF": {
         "before": 0.8571428571428571,
@@ -101,9 +101,9 @@
       },
       "PERFORMED_AT": {
         "before": 0.8,
-        "after": 0.8681659170414793,
+        "after": 0.8687586641461876,
         "edges_before": 478,
-        "edges": 348
+        "edges": 345
       },
       "PRODUCED_FOR": {
         "before": 0.9166666666666666,
@@ -125,21 +125,21 @@
       },
       "SIGNED_WITH": {
         "before": 0.7428571428571429,
-        "after": 0.9169957413859854,
+        "after": 0.9167724867724868,
         "edges_before": 102,
-        "edges": 82
+        "edges": 80
       },
       "SUBSIDIARY_OF": {
         "before": 0.7407407407407407,
-        "after": 0.9774557165861514,
+        "after": 0.9727095516569201,
         "edges_before": 27,
-        "edges": 23
+        "edges": 19
       },
       "WON_AWARD": {
         "before": 0.7714285714285715,
-        "after": 0.9975155279503106,
+        "after": 0.9974951076320939,
         "edges_before": 445,
-        "edges": 368
+        "edges": 365
       }
     }
   }

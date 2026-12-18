@@ -1,4 +1,4 @@
-Bảng~\ref{tab:enrich} tóm tắt tác động của làm giàu. Trong đồ thị v2, 1.102 cạnh được SLM xác nhận, 659 cạnh \texttt{MEMBER\_OF} khớp Wikidata, 347 cạnh có nhãn tay và 896 cạnh \texttt{RELEASED} có $\ge 2$ bài báo được giữ theo chính sách; 465 cạnh bị SLM loại, 128 cạnh bị loại theo nhãn tay; 1.448 cạnh \texttt{RELEASED} chỉ có một bài báo chưa được kiểm chứng (do giới hạn CPU).
+Bảng~\ref{tab:enrich} tóm tắt tác động của làm giàu. Trong đồ thị v2, 1.063 cạnh được SLM xác nhận, 659 cạnh \texttt{MEMBER\_OF} khớp Wikidata, 341 cạnh có nhãn tay và 896 cạnh \texttt{RELEASED} có $\ge 2$ bài báo được giữ theo chính sách; 465 cạnh bị SLM loại, 128 cạnh bị loại theo nhãn tay; 1.448 cạnh \texttt{RELEASED} chỉ có một bài báo chưa được kiểm chứng (do giới hạn CPU).
 SLM trích xuất thêm 52 cạnh mới (trong đó 6 cạnh \texttt{LEGAL\_ACTION})
 và 27 nút mới, gồm 23 thực thể không có trong từ điển
 (nghệ sĩ mới, nhóm dự án, công ty nhỏ) -- điều mà NER từ điển không thể làm; 37 cạnh luật được SLM
@@ -6,15 +6,21 @@ xác nhận độc lập. Cuối cùng, lớp bài hát/album được làm sạ
 tên (vd.\ \emph{APT / Apt. / APT.}) được gộp; khi cả nhóm và thành viên cùng ``phát hành'' một tác phẩm, tác phẩm được quy
 cho thành viên nếu thành viên có nhiều bài báo hơn hoặc mọi câu dẫn chứng của nhóm nhắc tới thành viên/``solo''
 (93 cạnh, vd.\ \emph{SOLO} của Jennie, \emph{APT.} của Rosé), ngược lại cạnh
-của thành viên bị loại (98 cạnh).
+của thành viên bị loại (98 cạnh). Sau đó nhóm \emph{rà soát thủ công} các quan hệ lõi theo từng mẫu lỗi:
+quan hệ cá nhân (đại sứ, ký hợp đồng, rời công ty) bị gán cho cả nhóm thay vì thành viên được sửa bằng luật nhóm/thành viên
+(11 cạnh, vd.\ ``BLACKPINK là đại sứ Chanel'', ``BLACKPINK rời YG''); 46 cạnh
+sai do đồng tham chiếu, nhầm thực thể trùng tên, ``hợp tác'' không phải âm nhạc (đóng phim, quảng cáo, tin đồn), sai chiều
+công ty con hay ``đoạt giải'' tại lễ hội bị loại theo danh sách sửa tay có ghi lý do
+(\texttt{manual\_corrections.csv}); 4 nút trùng (vd.\ \emph{Grammy} / \emph{Grammy Awards}) được gộp. Quan hệ
+\texttt{MEMBER\_OF} được rà toàn bộ: 659 cạnh khớp Wikidata, 49 cạnh còn lại kiểm tra tay đều đúng.
 \begin{table}[h]\centering\small
 \caption{Đồ thị trước (v1, giữa kỳ) và sau làm giàu (v2, cuối kỳ).}\label{tab:enrich}
 \begin{tabular}{lrr}\toprule
 Chỉ số & v1 & v2\\\midrule
-Số nút & 4.429 & 3.772\\
-Số cạnh & 5.658 & 4.521\\
+Số nút & 4.429 & 3.753\\
+Số cạnh & 5.658 & 4.461\\
 Số loại quan hệ & 15 & 16\\
-Cạnh đã kiểm chứng (người, SLM hoặc Wikidata) & 0 & 2.108\\
-Cạnh do SLM trích xuất & 0 & 52\\
-Độ chính xác ước lượng (theo tỷ trọng cạnh) & 81,9\% & 90,5\%\\
+Cạnh đã kiểm chứng (người, SLM hoặc Wikidata) & 0 & 2.063\\
+Cạnh do SLM trích xuất & 0 & 39\\
+Độ chính xác ước lượng (theo tỷ trọng cạnh) & 81,9\% & 90,8\%\\
 \bottomrule\end{tabular}\end{table}

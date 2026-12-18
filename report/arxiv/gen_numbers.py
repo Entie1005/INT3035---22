@@ -177,7 +177,13 @@ xác nhận độc lập. Cuối cùng, lớp bài hát/album được làm sạ
 tên (vd.\ \emph{APT / Apt. / APT.}) được gộp; khi cả nhóm và thành viên cùng ``phát hành'' một tác phẩm, tác phẩm được quy
 cho thành viên nếu thành viên có nhiều bài báo hơn hoặc mọi câu dẫn chứng của nhóm nhắc tới thành viên/``solo''
 (""" + vn(lg.get("released_group_to_member", 0)) + r""" cạnh, vd.\ \emph{SOLO} của Jennie, \emph{APT.} của Rosé), ngược lại cạnh
-của thành viên bị loại (""" + vn(lg.get("released_member_dropped", 0)) + r""" cạnh).
+của thành viên bị loại (""" + vn(lg.get("released_member_dropped", 0)) + r""" cạnh). Sau đó nhóm \emph{rà soát thủ công} các quan hệ lõi theo từng mẫu lỗi:
+quan hệ cá nhân (đại sứ, ký hợp đồng, rời công ty) bị gán cho cả nhóm thay vì thành viên được sửa bằng luật nhóm/thành viên
+(""" + vn(sum(v for k, v in lg.items() if k.startswith("group_member_fix"))) + r""" cạnh, vd.\ ``BLACKPINK là đại sứ Chanel'', ``BLACKPINK rời YG''); """ + vn(lg.get("manual_drop", 0)) + r""" cạnh
+sai do đồng tham chiếu, nhầm thực thể trùng tên, ``hợp tác'' không phải âm nhạc (đóng phim, quảng cáo, tin đồn), sai chiều
+công ty con hay ``đoạt giải'' tại lễ hội bị loại theo danh sách sửa tay có ghi lý do
+(\texttt{manual\_corrections.csv}); 4 nút trùng (vd.\ \emph{Grammy} / \emph{Grammy Awards}) được gộp. Quan hệ
+\texttt{MEMBER\_OF} được rà toàn bộ: 659 cạnh khớp Wikidata, 49 cạnh còn lại kiểm tra tay đều đúng.
 \begin{table}[h]\centering\small
 \caption{Đồ thị trước (v1, giữa kỳ) và sau làm giàu (v2, cuối kỳ).}\label{tab:enrich}
 \begin{tabular}{lrr}\toprule

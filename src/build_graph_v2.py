@@ -139,6 +139,87 @@ def clean_works(out, evid, nodes, log):
                     log["released_member_dropped"] += 1
 
 
+
+GROUP_LEVEL_RELS = ("BRAND_AMBASSADOR", "SIGNED_WITH", "LEFT_COMPANY")
+
+
+def fix_semantics(out, evid, nodes, log):
+    """Sửa lỗi ngữ nghĩa sau khi rà thủ công đồ thị (xem data/enriched/manual_corrections.csv):
+    (a) luật nhóm/thành viên cho quan hệ cá nhân (đại sứ, ký hợp đồng, rời công ty): cạnh của NHÓM bị loại khi một thành
+        viên có cùng quan hệ và (support thành viên lớn hơn hoặc mọi câu dẫn chứng của nhóm nhắc tới thành viên); cạnh
+        nhóm rời công ty bị loại khi nhóm tái ký với chính công ty đó nhiều bài báo hơn;
+    (b) danh sách sửa tay: loại cạnh sai (đồng tham chiếu, nhầm thực thể, không phải hợp tác âm nhạc...) và gộp nút trùng."""
+    members = defaultdict(set)
+    for (s, r, d) in out:
+        if r == "MEMBER_OF":
+            members[d].add(s)
+    aliases = defaultdict(set)
+    for g in read_jsonl(DATA / "gazetteer/entities.jsonl"):
+        if g["id"] in nodes:
+            aliases[g["id"]] |= {a.lower() for a in g["aliases"] + [g["name"]] if len(a) >= 3}
+    for nid in nodes:
+        aliases[nid].add(nodes[nid]["name"].lower())
+
+    def memberish(sent, ms):
+        low = sent.lower()
+        return any(re.search(r"(?<!\w)" + re.escape(a) + r"(?!\w)", low) for m in ms for a in aliases[m]) or \
+            re.search(r"thành viên|\bmember", low)
+    for (g, r, d), e in list(out.items()):
+        if r not in GROUP_LEVEL_RELS or g not in members:
+            continue
+        ms = [m for m in members[g] if (m, r, d) in out]
+        ev = [x["sentence"] for x in evid.get((g, r, d), {}).get("evidence", [])]
+        sup = int(e["support"] or 0)
+        drop = False
+        if ms and (max(int(out[(m, r, d)]["support"] or 0) for m in ms) > sup or (ev and all(memberish(x, ms) for x in ev))):
+            drop = True
+        if r == "LEFT_COMPANY" and int(out.get((g, "RENEWED_CONTRACT", d), {}).get("support") or 0) >= sup:
+            drop = True
+        if not ms and r != "BRAND_AMBASSADOR" and ev and all(memberish(x, members[g]) for x in ev) and \
+                (g, "DEBUTED_UNDER", d) in out:
+            drop = True  # "Taemin (SHINee) rời SM" -> không phải cả nhóm SHINee rời SM
+        if drop:
+            out.pop((g, r, d))
+            log[f"group_member_fix_{r}"] += 1
+
+    by_name = defaultdict(list)
+    for nid, n in nodes.items():
+        by_name[n["name"]].append(nid)
+    fix_file = ENR / "manual_corrections.csv"
+    if not fix_file.exists():
+        return
+    rows = list(csv.DictReader(open(fix_file, encoding="utf-8")))
+    canon = {}
+    for row in rows:
+        if row["action"] == "merge":
+            for a in by_name.get(row["src"], []):
+                for b in by_name.get(row["dst"], [])[:1]:
+                    canon[a] = b
+    if canon:
+        for (s, r, d), e in list(out.items()):
+            if s in canon or d in canon:
+                key = (canon.get(s, s), r, canon.get(d, d))
+                out.pop((s, r, d))
+                if key in out:
+                    out[key]["support"] = str(int(out[key]["support"] or 0) + int(e["support"] or 0))
+                else:
+                    out[key] = dict(e, src=key[0], dst=key[2])
+                    evid[key] = dict(evid.get((s, r, d)) or {"evidence": []}, src=key[0], rel=r, dst=key[2])
+                log["manual_merge_edges"] += 1
+    for row in rows:
+        if row["action"] != "drop":
+            continue
+        srcs = list(out) if row["src"] == "*" else None
+        for key in list(out):
+            s, r, d = key
+            if r != row["rel"] or nodes[d]["name"] != row["dst"] and nodes[s]["name"] != row["dst"]:
+                continue
+            names = {nodes[s]["name"], nodes[d]["name"]}
+            if row["dst"] in names and (srcs is not None or row["src"] in names):
+                out.pop(key)
+                log["manual_drop"] += 1
+
+
 def main():
     nodes = {r["id"]: r for r in csv.DictReader(open(OUT_DIR / "nodes.csv", encoding="utf-8"))}
     edges = {(e["src"], e["rel"], e["dst"]): e for e in csv.DictReader(open(OUT_DIR / "edges.csv", encoding="utf-8"))}
@@ -228,6 +309,7 @@ def main():
     log["new_nodes_not_in_gazetteer"] = sum(1 for n in new_nodes if n.startswith("NEW:"))
 
     clean_works(out, evid, nodes, log)
+    fix_semantics(out, evid, nodes, log)
     used = {k[0] for k in out} | {k[2] for k in out}
     mentions = Counter()
     for k in out:

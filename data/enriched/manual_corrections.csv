@@ -1,0 +1,49 @@
+action,src,rel,dst,reason
+drop,Jisoo,BRAND_AMBASSADOR,Saint Laurent,"""Giọng ca APT."" là Rosé (lỗi đồng tham chiếu)"
+drop,Lisa,BRAND_AMBASSADOR,Tiffany & Co.,câu dẫn chứng nói về nghệ sĩ khác (đồng tham chiếu 'cô')
+drop,Tom Cruise,BRAND_AMBASSADOR,Estée Lauder,câu dẫn chứng nói về một nữ diễn viên khác
+drop,Liu Yifei,BRAND_AMBASSADOR,Dior,"""bản sao Lưu Diệc Phi"" là người khác"
+drop,Bobby,BRAND_AMBASSADOR,Dior,nhầm thực thể: diễn viên Kim Ji Won trùng tên thật của Bobby (iKON)
+drop,Bobby,COLLABORATED_WITH,Kim Soo-hyun,nhầm thực thể Kim Ji Won; chỉ là lời kêu gọi của fan
+drop,Jisoo,BRAND_AMBASSADOR,Bulgari,câu dẫn chứng nói về một nam nghệ sĩ khác
+drop,Jennie,BRAND_AMBASSADOR,Versace,"""bản sao Jennie"" là người khác"
+drop,V,BRAND_AMBASSADOR,Chanel,"câu liệt kê: Jennie - Chanel, V - Celine"
+drop,Stray Kids,BRAND_AMBASSADOR,Tod's,đại sứ là thành viên Han chứ không phải cả nhóm
+drop,Girls' Generation,BRAND_AMBASSADOR,Valentino,đại sứ là thành viên Yoona chứ không phải cả nhóm
+drop,V,COLLABORATED_WITH,Jennie,không có hợp tác âm nhạc (câu nói về người khác)
+drop,BTS,COLLABORATED_WITH,Rosé,câu chỉ so sánh thành tích
+drop,Lee Sang-yi,COLLABORATED_WITH,Kim You-jung,bạn diễn phim truyền hình
+drop,Bang Si-hyuk,COLLABORATED_WITH,Enhypen,sản xuất chương trình sống còn
+drop,BRTHR,COLLABORATED_WITH,Grimes,đạo diễn MV
+drop,BRTHR,COLLABORATED_WITH,Lana Del Rey,đạo diễn MV
+drop,Jeon Ji Hyun,COLLABORATED_WITH,Son Heung Min,cùng dự show thời trang
+drop,Jennie,COLLABORATED_WITH,Teddy Park,tin đồn tình cảm
+drop,Rosé,COLLABORATED_WITH,Teddy Park,quan hệ hợp đồng chứ không phải hợp tác âm nhạc
+drop,Kim Min-gyu,COLLABORATED_WITH,Jung Kook,video thử thách nhảy
+drop,V,COLLABORATED_WITH,Park Hyo-shin,câu dẫn chứng không nhắc tới cặp này
+drop,Nexz,COLLABORATED_WITH,Stray Kids,chỉ cùng diễn trong lễ hội
+drop,Le Sserafim,COLLABORATED_WITH,Illit,câu dẫn chứng nói về KATSEYE
+drop,Raye,COLLABORATED_WITH,Rosalía,câu liệt kê các bản hợp tác của Lisa
+drop,Tyla,COLLABORATED_WITH,Megan Thee Stallion,câu liệt kê các bản hợp tác của Lisa
+drop,Jung Kook,COLLABORATED_WITH,Enhypen,câu dẫn chứng nói về Latto
+drop,NewJeans,COLLABORATED_WITH,Jung Kook,câu liệt kê bảng xếp hạng
+drop,Bruno Mars,COLLABORATED_WITH,Blackpink,hợp tác với Rosé chứ không phải cả nhóm
+drop,Rosalía,COLLABORATED_WITH,Blackpink,hợp tác với Lisa chứ không phải cả nhóm
+drop,Blackpink,COLLABORATED_WITH,Stray Kids,không có bản hợp tác (chỉ xuất hiện cùng)
+drop,Ive,COLLABORATED_WITH,NewJeans,quảng cáo Pepsi
+drop,Taylor Swift,COLLABORATED_WITH,Rosé,"""hợp tác"" trong ngoặc kép, không phải bản thu âm chung"
+drop,Bigi,COLLABORATED_WITH,Paris,anh chị em cùng nhận giải thay cha
+drop,NewJeans,LEGAL_ACTION,250,nhà sản xuất của NewJeans; không có kiện tụng
+drop,NewJeans,LEGAL_ACTION,Beenzino,SLM trích xuất sai
+drop,NewJeans,LEGAL_ACTION,Vana,SLM trích xuất sai
+drop,NewJeans,LEGAL_ACTION,Apple Records,SLM trích xuất sai
+drop,Columbia Records,ACQUIRED_STAKE,Sony Music Entertainment,Columbia là công ty con của Sony
+drop,Hybe,SUBSIDIARY_OF,Big Hit Music,sai chiều (Big Hit Music là công ty con của HYBE)
+drop,Hybe,SUBSIDIARY_OF,Source Music,sai chiều (Source Music là công ty con của HYBE)
+drop,Jennie,WON_AWARD,Coachella,"Coachella là lễ hội, không phải giải thưởng"
+drop,*,WON_AWARD,Paris Fashion Week,"tuần lễ thời trang, không phải giải thưởng"
+drop,*,WON_AWARD,KCON,"lễ hội, không phải giải thưởng"
+merge,Grammy,,Grammy Awards,trùng thực thể
+merge,Coachella 2026,,Coachella,trùng thực thể
+merge,MMA 2023,,Melon Music Awards,trùng thực thể
+merge,MBC Gayo Daejejeon,,Gayo Daejeon,trùng thực thể (lỗi chính tả)
