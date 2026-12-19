@@ -32,7 +32,7 @@
 \pagestyle{fancy}
 \fancyhf{}
 \renewcommand{\headrulewidth}{0pt}
-\fancyhead[C]{\small\itshape Bản thảo (preprint) -- INT3035, Trường Đại học Công nghệ, ĐHQGHN}
+\fancyhead[C]{\small\itshape Báo cáo cuối kỳ INT3035 -- Nhóm 22, Trường Đại học Công nghệ, ĐHQGHN}
 \fancyfoot[C]{\thepage}
 
 \input{numbers.tex}
@@ -144,23 +144,24 @@ tra biên từ và khử nhập nhằng; quan hệ được trích bằng luật
 \label{sec:enrich}
 \begin{figure}[t]
 \centering
-\begin{tikzpicture}[node distance=4mm and 6mm, every node/.style={font=\footnotesize},
-  box/.style={draw, rounded corners=2pt, align=center, minimum height=9mm, text width=24mm, fill=white},
-  llm/.style={box, fill=kpink!12, draw=kpink}, arr/.style={-{Stealth[length=2mm]}, thick, gray!70!black}]
+\begin{tikzpicture}[node distance=7mm and 8mm, every node/.style={font=\footnotesize},
+  box/.style={draw, rounded corners=2pt, align=center, minimum height=10mm, text width=27mm, fill=white},
+  llm/.style={box, fill=kpink!12, draw=kpink}, arr/.style={-{Stealth[length=2.2mm]}, thick, gray!70!black}]
 \node[box] (news) {33.118 bài báo\\5 trang báo};
 \node[box, right=of news] (pre) {Tiền xử lý\\tách câu};
 \node[box, right=of pre] (ner) {NER từ điển\\Aho--Corasick};
 \node[box, right=of ner] (re) {RE luật\\trigger + kiểu};
-\node[box, below=7mm of re] (v1) {Đồ thị v1\\(giữa kỳ)};
-\node[llm, left=of v1] (ver) {SLM kiểm chứng\\YES/NO/REVERSED};
-\node[llm, left=of ver] (ext) {SLM trích xuất\\NER + RE (JSON)};
-\node[box, left=of ext] (link) {Liên kết\\thực thể};
-\node[box, below=7mm of ver, text width=30mm] (v2) {Đồ thị v2 (Neo4j)\\+ chỉ số SNA};
-\node[box, right=of v2] (eval) {Đánh giá\\4 lớp};
-\node[llm, left=of v2, text width=30mm] (app) {Chatbot GraphRAG\\Qwen2.5-7B};
-\draw[arr] (news)--(pre); \draw[arr] (pre)--(ner); \draw[arr] (ner)--(re); \draw[arr] (re)--(v1);
-\draw[arr] (v1)--(ver); \draw[arr] (pre.south) |- ++(0,-3mm) -| (ext.north); \draw[arr] (ext)--(link);
-\draw[arr] (ver)--(v2); \draw[arr] (link.south) |- (v2.west); \draw[arr] (v2)--(eval); \draw[arr] (v2)--(app);
+\node[llm, below=of pre] (ext) {SLM trích xuất\\NER + RE (JSON)};
+\node[box, below=of ner] (link) {Liên kết\\thực thể};
+\node[box, below=of re] (v1) {Đồ thị v1\\(giữa kỳ)};
+\node[box, below=of link, text width=30mm] (v2) {Đồ thị v2 (Neo4j)\\+ chỉ số SNA};
+\node[llm, below=of v1, text width=31mm] (ver) {SLM kiểm chứng\\YES/NO/REVERSED};
+\node[llm, below=of ext] (app) {Chatbot GraphRAG\\Qwen2.5-7B};
+\node[box, below=of v2] (eval) {Đánh giá\\4 lớp};
+\draw[arr] (news)--(pre); \draw[arr] (pre)--(ner); \draw[arr] (ner)--(re);
+\draw[arr] (pre)--(ext); \draw[arr] (ext)--(link); \draw[arr] (link)--(v2);
+\draw[arr] (re)--(v1); \draw[arr] (v1)--(ver); \draw[arr] (ver)--(v2);
+\draw[arr] (v2)--(app); \draw[arr] (v2)--(eval);
 \end{tikzpicture}
 \caption{Kiến trúc K-Graph. Khối hồng là các bước dùng mô hình ngôn ngữ nhỏ Qwen2.5-7B chạy cục bộ.}
 \label{fig:arch}
